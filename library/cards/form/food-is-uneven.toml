@@ -1,0 +1,23 @@
+id = "form.food-is-uneven"
+title = "Food shows how it was cooked, cut and laid down"
+applies = ["prop.food"]
+stages = ["mid"]
+weight = 2
+principle = "Make one piece uneven: a burnt side, a wet side, a cut face with a different inside. Then lay pieces on top of each other so that they sink and lean."
+why = "We judge food by freshness, and freshness shows in differences: crust against crumb, fat against flesh. Even shapes in one colour look like plastic samples."
+
+[check]
+ask = "Can you point to two different surfaces on one piece, and do the pieces rest on each other with weight?"
+by = "reader"
+view = "close view from the side with one lamp behind the food"
+
+[[faults]]
+looks = "It looks like a plastic toy, not tasty."
+words = ["plastic", "toy", "tasty", "food", "fake", "wax", "delicious", "appetising", "rubber"]
+wrong = "One smooth shape with one brown texture and the same shine everywhere."
+right = "Real photo or scan of the cooked dish: raised crust, dull inside, shine only where fat or water is. Vary pieces by turning and by one bite."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a road-trip game cooked the dishes, filmed them and tried turning the real food into 3D data from photos. Unevenness as the sign of freshness is our inference."
+url = "https://www.jp.square-enix.com/ff15/traingallery/ad032.html"

@@ -1,0 +1,23 @@
+id = "process.compare-feature-list"
+title = "Compare with the approved picture feature by feature"
+applies = ["any"]
+stages = ["mid", "finish"]
+weight = 3
+principle = "List what makes the picture (five to ten features). Take the same view of your work, side by side, and answer yes or no for each. Repair the biggest no first."
+why = "The question whether it looks similar always gets yes. Single features (rim has two steps, handle sits high) get honest answers and point to the repair."
+
+[check]
+ask = "With both pictures side by side from the same angle, is every listed feature present in the work?"
+by = "reader"
+view = "approved picture and work, same angle, same size, side by side, with the list"
+
+[[faults]]
+looks = "You say it matches, but it does not."
+words = ["match", "matches", "similar", "missing", "different", "picture", "reference", "forgot", "unlike", "copy"]
+wrong = "Asking whether it looks right, or comparing from another angle."
+right = "Set the camera like the picture, number the features, mark each yes or no with its place, and measure colours instead of guessing them."
+
+[[evidence]]
+grade = "A"
+says = "A program that writes 3D models got closer to the target when it answered its own yes/no questions about the result; another way of giving feedback made more of the hard cases fail."
+url = "https://arxiv.org/html/2410.05340"

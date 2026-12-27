@@ -1,0 +1,28 @@
+id = "model.plant-grows-from-joint"
+title = "Leaves and branches grow out of a joint"
+applies = ["nature.plant"]
+stages = ["mid"]
+weight = 2
+principle = "Build trunk, branch, twig, leaf in that order. Each starts inside the one before, gets thinner and leans towards the light. Group leaves into a few masses with gaps."
+why = "Plants grow, they are not covered. Evenly scattered leaves lose the direction of growth, and the tree becomes a green ball on a stick."
+
+[generic]
+missing = "Which way it grew and how full it is."
+gives = "Leaves spread evenly over a ball."
+say = "The direction of growth, the number of leaf masses, and where the sky shows through."
+
+[check]
+ask = "In the black outline, do you see a few leaf masses with gaps, and does every twig come from a branch?"
+by = "reader"
+view = "black outline from two sides, then a close-up of one joint"
+
+[[faults]]
+looks = "The tree looks like a green ball or a broom."
+words = ["tree", "bush", "ball", "broom", "green", "leaves", "lollipop", "scattered", "plant"]
+wrong = "Scattering leaf cards evenly over a round shape."
+right = "Make the branches first, put leaf clusters at their ends, leave holes for the sky, and bend the clusters under their weight."
+
+[[evidence]]
+grade = "B"
+says = "The makers of plants for an open-world game build each one from components and move tree, branch and leaf as three levels. Building in the order of growth is our inference."
+url = "https://media.gdcvault.com/gdc2018/presentations/gilbert_sanders_between_tech_and.pdf"

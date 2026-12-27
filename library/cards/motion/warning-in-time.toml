@@ -1,0 +1,43 @@
+id = "motion.warning-in-time"
+title = "Make the attack recognisable while it can still be avoided"
+applies = ["clip.body.attack", "effect.marker"]
+stages = ["method", "blockout"]
+weight = 3
+principle = "Find the last moment at which moving still helps. Before it, and with time to react, show a pose or mark that says what is coming and where. Then keep that promise."
+why = "A warning counts from the moment it can be recognised, not from the moment it starts. A louder hit afterwards cannot make the attack fair."
+
+[generic]
+missing = "How long before the hit it must be recognised, and what the player can do."
+gives = "A quick swing with a big flash at the hit."
+say = "The last moment a dodge works, the pose that warns before it, and the safe side."
+
+[check]
+ask = "Cut the clip at the last useful moment: can someone new say what comes, from where, and where it is safe?"
+by = "reader"
+view = "the clip cut at the last moment a dodge still works, from the player's camera, sound off"
+
+[[faults]]
+looks = "The attack does not read. It hits me out of nowhere."
+words = ["read", "reads", "unreadable", "unfair", "sudden", "nowhere", "surprise", "unclear", "telegraph", "dodge", "fast", "warning"]
+wrong = "Adding glow, sound or shake at the hit, or slowing the whole clip."
+right = "Mark the last useful moment on the timeline. Move the whole-body wind-up before it, hold its clearest pose, then strike fast."
+
+[[faults]]
+looks = "I thought I was already hit when it flashed."
+words = ["flash", "early", "confused", "already", "red", "hit"]
+wrong = "The warning uses the same flash or sound as the damage."
+right = "Give ready, strike and over three different looks: gather in, shoot out, sink down."
+
+[[evidence]]
+grade = "B"
+says = "A studio raised the warning mark of one jump attack from 0.75 to 1 second before landing, because its knock-up could last a full second again. One game, not a rule for others."
+url = "https://web.archive.org/web/20170602095423/http://na.leagueoflegends.com/en/news/game-updates/patch/patch-711-notes"
+
+[[evidence]]
+grade = "B"
+says = "In an action game, players took a flash at the screen edge, meant as a warning, for damage. The team replaced it with arrows that point at the enemy."
+url = "https://media.gdcvault.com/gdc2019/presentations/Sheth_Mihir_EvolvingCombat.pdf"
+
+[[fits]]
+id = "fx.truthful-edge"
+why = "The warning says when, the edge says where. Both have to be true."

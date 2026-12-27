@@ -1,0 +1,45 @@
+id = "style.strong-outline-quiet-surface"
+title = "Combination: strong outline, quiet surface"
+applies = ["prop", "character", "nature", "place", "graphic", "screen"]
+stages = ["cohesion"]
+weight = 2
+parts = ["form.frozen-outline", "form.big-medium-small", "style.one-family"]
+principle = "Put the character of a piece into its outline and big shapes, and keep textures broad and calm. Save fine detail for what the player must look at."
+why = "Fine detail everywhere competes with the things that matter in play. A calm surface lets shape, light and colour lead, and still holds up when seen close."
+
+[moves]
+detail = -1
+realism = -1
+
+[refused]
+cost = "Rich surfaces everywhere compete with what matters in play."
+keep = "Keep the rich surface on the few things people look at closely, and calm down what lies around them."
+
+[generic]
+missing = "Where people should look."
+gives = "The same amount of fine texture everywhere."
+say = "The one thing that may be rich, and what stays calm around it."
+
+[check]
+ask = "Shrunk to 64 pixels in grey, is the piece still recognised, and does nothing in its surface flicker or draw the eye first?"
+by = "reader"
+view = "the game picture at normal size and shrunk"
+
+[[faults]]
+looks = "Simple shapes with photo textures: it looks unsure of its style."
+words = ["photo", "realistic", "mixed", "unsure", "noisy", "grainy", "dirty", "style"]
+wrong = "Putting photo or fine noise textures on simplified shapes to make them richer."
+right = "Take the fine noise out, keep two or three broad tone changes per material, and add interest in the outline instead."
+
+[[evidence]]
+grade = "B"
+says = "Valve on Team Fortress 2: leave out fine detail where possible, keep repetition and visual noise low, make outlines distinct. Painted textures also held up better close by than photo ones. One game, its makers' view."
+url = "https://cdn.cloudflare.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf"
+
+[when]
+detail = [-2, 0]
+
+[[clashes]]
+id = "material.roughness-tells"
+why = "Fine scratches and smudges in roughness bring back the noise this combination removes."
+settle = "Keep a different roughness per material, but only broad changes inside one; no fine wear."

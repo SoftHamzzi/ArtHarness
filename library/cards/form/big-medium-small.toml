@@ -1,0 +1,45 @@
+id = "form.big-medium-small"
+title = "One big shape, a few middle ones, small ones in clusters"
+applies = ["prop", "character", "nature", "place", "graphic"]
+stages = ["mid"]
+weight = 3
+principle = "Let one shape dominate, break it with a few unequal middle shapes, and gather the small ones in one or two places. Leave the rest empty."
+why = "The eye needs a first read, a second read and a place to rest. Equal sizes and even spacing give it nothing to start with, which reads as unplanned."
+
+[moves]
+dominance = 1
+
+[refused]
+cost = "People need longer to see what the thing is, and it stands out less."
+keep = "Keep the sizes even, and let one part lead by colour, light or an empty place around it."
+
+[generic]
+missing = "Which shape leads, and what stays empty."
+gives = "Boxes and cylinders of similar size, evenly spread, a bit of detail on every side."
+say = "The one part that leads and by how much, and the side or area that stays empty."
+
+[check]
+ask = "Squint: is there one big shape, a few middle shapes of different size, and a clearly empty area?"
+by = "reader"
+view = "one grey picture, three-quarter view, shrunk to 128 pixels, then full size"
+
+[[faults]]
+looks = "It looks like boxes and cylinders put together. Plain, like a beginner's model."
+words = ["cheap", "primitive", "boxy", "plain", "simple", "beginner", "boring", "empty", "basic", "assembled", "amateur"]
+wrong = "Stacking basic shapes of similar size and stopping there, or splitting everything in equal halves."
+right = "Pick the dominant shape and make it clearly larger. Split what remains unevenly, about 70 to 30, and let shapes cut into each other instead of only touching."
+
+[[faults]]
+looks = "Busy everywhere, I do not know where to look."
+words = ["busy", "noisy", "cluttered", "messy", "crowded", "overloaded"]
+wrong = "Spreading small detail evenly over the whole surface."
+right = "Clear at least half of the surface, then put the small shapes back in one or two groups near the part that is used."
+
+[[evidence]]
+grade = "C"
+says = "A digital artist teaches big, medium and small shapes, uneven splits (70/30 rather than 50/50) and areas without detail. He calls it a guide to break knowingly, and sizes a matter of taste."
+url = "https://artofsoulburn.com/art_lessons/composition_primary_secondary_and_tertiary_shapes/composition_primary_secondary_and_tertiary_shapes.htm"
+
+[[fits]]
+id = "form.detail-has-a-job"
+why = "Asking what each detail does empties the rest areas by itself."

@@ -1,0 +1,42 @@
+id = "ui.one-idea-per-mark"
+title = "One idea fills the mark, the frame only serves it"
+applies = ["graphic"]
+stages = ["blockout"]
+weight = 3
+principle = "Choose one idea and make it the largest shape. Everything that does not help to recognise it goes. A frame stays thin, or takes over a job."
+why = "At play size two ideas become a spot. A rich frame around a small picture shows the frame."
+
+[moves]
+dominance = 0
+
+[generic]
+missing = "The one idea."
+gives = "A centred symbol in an ornate frame with a glow."
+say = "The idea in three words, how much area it fills, and what the frame is for."
+
+[check]
+ask = "At 32 pixels in black, do you recognise one idea, and does it take clearly more area than its frame?"
+by = "reader"
+view = "the mark in black at 32, 64 and 256 pixels"
+
+[[faults]]
+looks = "I see the ornate frame first, not the picture."
+words = ["frame", "ornate", "border", "small", "tiny", "ornament", "oval", "decorative", "fancy", "much"]
+wrong = "Adding ornaments, stars and a second outline to make it valuable."
+right = "Enlarge the picture until it touches the edge zone. Halve the frame. Add value by material and proportion, not by more lines."
+
+[[faults]]
+looks = "What is it supposed to be?"
+words = ["what", "supposed", "recognise", "unclear", "symbol", "idea", "mean"]
+wrong = "Several symbols together: star, arrow, skull."
+right = "Write the idea in three words, draw five black shapes for it, and take the one a stranger names at once."
+
+[[evidence]]
+grade = "C"
+says = "A platform maker's guideline: one simple, recognisable idea per icon, and leave out what does not help."
+url = "https://developer.apple.com/design/human-interface-guidelines/icons"
+
+[[evidence]]
+grade = "A"
+says = "30 people learned icons: how close the picture is to its meaning was crucial at first."
+url = "https://journals.sagepub.com/doi/10.1518/001872007X200102"

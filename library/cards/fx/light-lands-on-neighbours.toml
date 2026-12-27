@@ -1,0 +1,37 @@
+id = "fx.light-lands-on-neighbours"
+title = "A glowing effect must light what stands next to it"
+applies = ["effect"]
+stages = ["finish"]
+weight = 2
+principle = "Let the nearest surfaces show the light of the effect for its bright moment, in its colour and only close by. Judge it with fixed exposure."
+why = "A bright pixel looks like a light only when something receives it. If nothing around it changes, it is a sticker. If the whole room turns white, the effect has no place."
+
+[moves]
+light = 0
+
+[check]
+ask = "With exposure fixed, do only the nearby surfaces get brighter, and can signs and faces still be read?"
+by = "reader"
+view = "the same view before and at the peak, exposure locked"
+
+[[faults]]
+looks = "It looks pasted on top of the picture."
+words = ["pasted", "sticker", "separate", "overlay", "fake", "belong"]
+wrong = "Glow in the material only, which lights nothing around it."
+right = "Add one short, small, shadowless light in the same colour, or brighten the nearest object itself. It ends together with the bright core."
+
+[[faults]]
+looks = "The whole room flashes white."
+words = ["flash", "white", "blinding", "room", "washed", "overexposed"]
+wrong = "Large light range, stacked glow and automatic exposure."
+right = "Lock exposure, cut the range to the nearest surfaces, lower the peak, and let the shape carry the force."
+
+[[evidence]]
+grade = "B"
+says = "The engine manual separates looking bright from giving light. With the engine's bounce light (Lumen) on, it warns that very small or very bright glowing surfaces can cause noise."
+url = "https://dev.epicgames.com/documentation/unreal-engine/using-the-emissive-material-input-in-unreal-engine"
+
+[[evidence]]
+grade = "B"
+says = "Slides of two effects artists (Riot, Blizzard) treat contrast and focal point together and show grey versions in which one small spot is the brightest."
+url = "https://media.gdcvault.com/gdc2017/Presentations/Chamberlin_Keyser_ArtisticPrinciplesVFX.pdf"

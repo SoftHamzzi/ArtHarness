@@ -1,0 +1,38 @@
+id = "light.jobs-and-rest"
+title = "Light the way and the work, let the rest be dark"
+applies = ["place"]
+stages = ["mid"]
+weight = 3
+principle = "Give each light one job: way, danger, place of use, mood. The way and the usable thing get the clearest difference. Keep areas without a job darker and calm."
+why = "Players go where it is bright. If decoration is brighter than the exit, the light tells them something wrong."
+
+[moves]
+light = 0
+contrast = 0
+
+[check]
+ask = "Squinting or blurred, does the brightest area lie on the way or the usable thing, with a calm dark area beside it?"
+by = "reader"
+view = "blurred grey view from the door"
+
+[[faults]]
+looks = "I walked to the bright corner, but there was nothing."
+words = ["bright", "corner", "nothing", "wrong", "attention", "distracts", "guide", "way", "exit"]
+wrong = "Lighting every corner equally nicely."
+right = "Order the lights by job. Turn mood lights down until the way wins in the blurred picture."
+
+[[faults]]
+looks = "Too dark, I see nothing. Or too bright, no fear left."
+words = ["dark", "bright", "see", "visible", "gloom", "black", "dim", "fear"]
+wrong = "Changing the brightness of the whole scene."
+right = "Keep the dark, and set small pools of light along the way so that figures stand in front of a lighter area."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a co-op shooter saw in playtests that players move towards well-lit areas. Too many lights gave no clue where to go, so they took lights away."
+url = "https://www.l4d.com/blog/post.php?id=2129"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a dark puzzle game light a scene by what is important to see, and use light against dark to build unease."
+url = "https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst"

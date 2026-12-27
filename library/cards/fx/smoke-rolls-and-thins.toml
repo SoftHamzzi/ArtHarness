@@ -1,0 +1,38 @@
+id = "fx.smoke-rolls-and-thins"
+title = "Let smoke roll, thin out and take the light of the room"
+applies = ["effect.loop", "effect.burst.explosion"]
+stages = ["finish"]
+weight = 2
+principle = "Let the inside of the smoke change: it rolls, tears and thins while it grows. Keep it darker or lighter than the room by the room's own light, never glowing."
+why = "Smoke is matter that gets thinner as it spreads. If a fixed picture only gets bigger, we see a sticker. If it ignores the lamp beside it, it floats in front of the scene."
+
+[moves]
+realism = 0
+light = 0
+
+[check]
+ask = "Between two frames, does the inner pattern change and thin out, and is the side near the lamp lighter?"
+by = "reader"
+view = "three frames half a second apart, in a dark place and beside one lamp"
+
+[[faults]]
+looks = "It looks like balloons or stickers growing."
+words = ["balloon", "balloons", "sticker", "stickers", "cotton", "puffs", "growing", "cards"]
+wrong = "One still picture scaled up, turning slowly."
+right = "Use a moving sequence or two shapes sliding through each other. Let edges tear away first, and make growth slow down while opacity drops earlier."
+
+[[faults]]
+looks = "The smoke glows in the dark."
+words = ["glows", "glowing", "dark", "bright", "grey", "unlit", "flat"]
+wrong = "Unlit or additive material for smoke and dust."
+right = "Use normal blending with simple lighting, a colour taken from the burnt thing, and one test with all lamps off."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a sea battle game store in the smoke picture how it is lit from several sides, so that it can answer the sun and one point light."
+url = "https://realtimevfx.com/t/smoke-lighting-and-texture-re-usability-in-skull-bones/5339"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a fire and smoke demo expected a repeated picture to be noticed, so they played image sequences and varied size, position, decay and starting frame from sprite to sprite."
+url = "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-6-fire-vulcan-demo"

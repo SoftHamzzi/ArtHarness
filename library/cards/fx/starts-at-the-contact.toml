@@ -1,0 +1,29 @@
+id = "fx.starts-at-the-contact"
+title = "Start the effect at the touch, with sound and light together"
+applies = ["effect.burst", "effect.electric"]
+stages = ["mid"]
+weight = 2
+principle = "Place the first frame on the exact contact point, pointing along the force. Fire picture, light, sound and the reaction of the hit thing from the same event."
+why = "We join things that happen at the same place and time into one cause. An effect that starts beside the contact, or a sound that comes late, becomes a second unrelated event."
+
+[check]
+ask = "In the first frame, does the effect touch the contact point and does the hit thing react in that same moment?"
+by = "reader"
+view = "the frames before, at and after contact, with the sound track if there is one"
+
+[[faults]]
+looks = "The effect hangs in the air next to the thing."
+words = ["hangs", "beside", "offset", "detached", "disconnected", "air", "floating", "misplaced"]
+wrong = "Spawning at the centre or the pivot of the object."
+right = "Use the real hit position and the surface direction. Tilt the shape along the force and let the first pieces come from the surface."
+
+[[faults]]
+looks = "I do not know what hit me or from where."
+words = ["who", "where", "from", "source", "direction", "cause"]
+wrong = "The same round burst for every direction."
+right = "Make the shape longer on the side the force goes to, and let the source react a moment before."
+
+[[evidence]]
+grade = "A"
+says = "In small experiments a clack or a blink between two movements made people see more cause, and they then accepted a delay of about 100 ms. Not a limit for games."
+url = "https://biomotionlab.ca/Text/PP_Guski.pdf"

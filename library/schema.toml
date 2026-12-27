@@ -1,0 +1,256 @@
+# The one definition of a card. The validator, the author guide (CARD.md) and the draft made by `new` all come from here.
+# type: text | number | texts | ranges | steps | record | records.  max: longest text, or most entries in a list.
+# from: the value must be a known area, stage, class, variable or card (see taxonomy.toml).
+
+[card.id]
+type = "text"
+required = true
+max = 48
+help = "area.short-name. It is also the path: form.hand-scale lives in cards/form/hand-scale.toml."
+
+[card.title]
+type = "text"
+required = true
+max = 70
+help = "The rule as an order in plain words."
+
+[card.applies]
+type = "texts"
+required = true
+from = "classes"
+help = "Highest class the rule is true for; everything below inherits it. \"any\" = all classes."
+
+[card.serves]
+type = "texts"
+from = "purposes"
+help = "Only when the rule holds for one purpose (warn, reward ...) and not for the others."
+
+[card.stages]
+type = "texts"
+required = true
+from = "stages"
+help = "The stop where the check is asked: the earliest one at which the mistake can be seen."
+
+[card.weight]
+type = "number"
+required = true
+in = [1, 2, 3]
+help = "How much work the mistake costs: 3 = start again, 2 = redo a stage, 1 = a touch-up. Own rejected rounds add to it."
+
+[card.when]
+type = "ranges"
+from = "variables"
+help = "Only for some tastes: variable = [lowest, highest]. Leave out when the rule holds in every style."
+
+[card.moves]
+type = "steps"
+from = "variables"
+help = "The design variables the rule works on: 1 pushes towards high, -1 towards low, 0 makes either direction look better. This is how craft finds the taste it can strengthen, or stands against."
+
+[card.refused]
+type = "record"
+record = "refused"
+help = "Required when a move is 1 or -1. The person may want the opposite: what it costs, and how to keep their taste and lose least."
+
+[card.generic]
+type = "record"
+record = "generic"
+help = "The generic look, by cause: what the instruction left open, what an AI then makes, what to say instead. Shown before making."
+
+[card.principle]
+type = "text"
+required = true
+max = 220
+help = "What to do, in one or two sentences a beginner understands."
+
+[card.why]
+type = "text"
+required = true
+max = 320
+help = "What the eye or the engine does that makes the rule true."
+
+[card.check]
+type = "record"
+record = "check"
+required = true
+help = "One question that decides."
+
+[card.faults]
+type = "records"
+record = "fault"
+required = true
+max = 4
+help = "What a wrong result looks like, the method that causes it and the method that replaces it."
+
+[card.values]
+type = "records"
+record = "value"
+max = 6
+help = "Starting numbers. A project may override each one in its profile; tools read them from here."
+
+[card.evidence]
+type = "records"
+record = "evidence"
+required = true
+max = 4
+help = "Where it comes from. A library card needs at least one A, B or C."
+
+[card.parts]
+type = "texts"
+max = 6
+from = "cards"
+help = "Only for cards in the style area: the cards that together make this combination."
+
+[card.fits]
+type = "records"
+record = "link"
+max = 4
+help = "Cards that strengthen this one. Write a link on one side only; the other page shows it too."
+
+[card.clashes]
+type = "records"
+record = "link"
+max = 4
+help = "Cards that pull against this one, with `settle`: what to do when both are wanted."
+
+[record.check.ask]
+type = "text"
+required = true
+max = 200
+help = "Answered yes or no. Yes = good."
+
+[record.check.by]
+type = "text"
+required = true
+in = ["script", "reader", "person"]
+help = "script = a tool measures it; reader = a picture-reading model answers with the place in the picture; person = only the person decides."
+
+[record.check.view]
+type = "text"
+required = true
+max = 140
+help = "The picture or file the question is asked about."
+
+[record.check.tool]
+type = "text"
+max = 30
+help = "The script in scripts/ that answers. Required when by = script."
+
+[record.fault.looks]
+type = "text"
+required = true
+max = 140
+help = "What a person sees, in their words, without the cause."
+
+[record.fault.words]
+type = "texts"
+required = true
+max = 12
+help = "Single lower-case words people use for it. `fix` searches these."
+
+[record.fault.wrong]
+type = "text"
+required = true
+max = 160
+help = "The method that causes it."
+
+[record.fault.right]
+type = "text"
+required = true
+max = 220
+help = "The method that replaces it: something to do, not `make it better`."
+
+[record.refused.cost]
+type = "text"
+required = true
+max = 160
+help = "What they give up, in plain words they can weigh. No threat, no jargon."
+
+[record.refused.keep]
+type = "text"
+required = true
+max = 180
+help = "The version that keeps their taste and loses least."
+
+[record.generic.missing]
+type = "text"
+required = true
+max = 120
+help = "What nobody said."
+
+[record.generic.gives]
+type = "text"
+required = true
+max = 120
+help = "The average result that fills the gap."
+
+[record.generic.say]
+type = "text"
+required = true
+max = 160
+help = "The line an instruction needs, as an order to fill in."
+
+[record.value.name]
+type = "text"
+required = true
+max = 40
+help = "short-name, used as <card id>.<name> in a profile."
+
+[record.value.min]
+type = "number"
+help = "Lowest good value."
+
+[record.value.max]
+type = "number"
+help = "Highest good value."
+
+[record.value.unit]
+type = "text"
+required = true
+max = 40
+help = "cm, share, pixels per cm ..."
+
+[record.value.source]
+type = "number"
+required = true
+help = "Number of the evidence entry it comes from, from 1."
+
+[record.evidence.grade]
+type = "text"
+required = true
+in = ["A", "B", "C", "P", "L"]
+help = "A measured (study, standard); B first-hand (the maker of a shipped work or tool, official manual); C taught (teacher, article); P popularity (likes, sales: shows what goes together, never why); L local (own cases, only in a profile)."
+
+[record.evidence.says]
+type = "text"
+required = true
+max = 260
+help = "Only what the source says, in your own words, with its limits. A large step beyond it is named: 'our inference'."
+
+[record.evidence.url]
+type = "text"
+max = 240
+help = "Required for A, B, C and P."
+
+[record.evidence.sample]
+type = "text"
+max = 140
+help = "Required for P: how many works, which number, which date."
+
+[record.link.id]
+type = "text"
+required = true
+max = 48
+from = "cards"
+help = "The other card."
+
+[record.link.why]
+type = "text"
+required = true
+max = 160
+help = "What happens when they meet."
+
+[record.link.settle]
+type = "text"
+max = 180
+help = "Required on a clash: what to do when both are wanted."

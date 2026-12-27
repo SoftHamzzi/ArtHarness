@@ -1,0 +1,50 @@
+id = "motion.object-reacts-to-cause"
+title = "Start a movement because something happened"
+applies = ["character.objecthead", "character.creature", "clip.body"]
+stages = ["blockout"]
+weight = 2
+principle = "Hold a clear rest, show a cause, then let one part answer: cue, turn, settle. Add breathing or a machine cycle only if it does more than the answer."
+why = "A change of speed or direction after an event reads as something deciding. Constant sway has no cause and looks like the wind, however busy."
+
+[moves]
+liveliness = 0
+
+[generic]
+missing = "What the movement answers."
+gives = "An even breathing sway or a scan that never stops."
+say = "The rest pose, what happens, which part answers first and how it settles."
+
+[check]
+ask = "Can you name what the motion responded to?"
+by = "person"
+view = "short silent clip: rest, stimulus, response"
+
+[[faults]]
+looks = "It sways and scans but does not feel alive."
+words = ["sway", "sways", "scan", "idle", "breathing", "alive", "mechanical", "lifeless", "prop"]
+wrong = "A looping idle, the same whatever happens around it."
+right = "Stop the loop. Give it a still rest, then one reaction to a sound or a person, with a held pause before the body follows."
+
+[[faults]]
+looks = "It moves all the time, so I cannot tell what it noticed."
+words = ["constant", "nonstop", "noticed", "random", "restless", "moving", "jitter"]
+wrong = "Several parts moving at once with no order."
+right = "Keep everything else still. Let the part that senses lead, then the hands or trunk a moment later."
+
+[[evidence]]
+grade = "A"
+says = "Ratings of being alive for a single moving shape depended on how strongly it changed speed and direction, on its shape and on whether it pointed along its path."
+url = "https://journals.sagepub.com/doi/10.1068/p3101"
+
+[[evidence]]
+grade = "B"
+says = "A sightless enemy in a horror game cocks its head at a sound before feeling around with long arms."
+url = "https://www.rockpapershotgun.com/little-nightmares-creature-animations"
+
+[[fits]]
+id = "motion.one-thing-moves"
+why = "Stillness around it makes the answer visible."
+
+[[fits]]
+id = "character.non-eye-points-at-something"
+why = "Turning toward the cause is what makes the aim readable."

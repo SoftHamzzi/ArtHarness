@@ -1,0 +1,34 @@
+id = "ui.readable-at-play-size"
+title = "Text and signs must be read at play size and distance"
+applies = ["screen", "graphic"]
+stages = ["blockout"]
+weight = 3
+principle = "Test with the longest real text on the smallest supported screen at normal distance, or in the game from where players stand. Set size first, style after."
+why = "Designs are made large on a good monitor. In play they are small, seen from the side, and only for a moment."
+
+[check]
+ask = "Shown for one second at play size, can someone new repeat the text or say what it means?"
+by = "reader"
+view = "real screen shot at the smallest supported size, longest text, shown for one second"
+
+[[faults]]
+looks = "I cannot read it, the text is tiny."
+words = ["read", "tiny", "small", "text", "letters", "illegible", "unreadable", "blurry", "font", "readable"]
+wrong = "Shrinking the design until everything fits."
+right = "Drop words before shrinking letters. Use a font with open shapes and enough weight, and give important text its own line."
+
+[[values]]
+name = "smallest text on a PC screen"
+min = 18
+unit = "pixels high at 1080 lines"
+source = 1
+
+[[evidence]]
+grade = "C"
+says = "Console maker's guideline: default text at 1080 lines at least 18 pixels high on a PC, 26 on a console. Signs in the world need their own test [our note]."
+url = "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/101"
+
+[[evidence]]
+grade = "A"
+says = "Twenty people, in their 20s and 60s, read at two distances: the smallest readable size grew with distance and age, and people preferred letters larger than they could just read. Read from the abstract."
+url = "https://www.tandfonline.com/doi/full/10.1080/00140139.2011.568635"

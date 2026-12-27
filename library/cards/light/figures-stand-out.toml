@@ -1,0 +1,23 @@
+id = "light.figures-stand-out"
+title = "Keep figures readable in every light of the place"
+applies = ["place", "character.creature", "character.objecthead"]
+stages = ["cohesion"]
+weight = 2
+principle = "Test friend, enemy and pick-up in the darkest, the brightest and the most coloured spot. If one disappears, change the background light first, then the figure's edge."
+why = "A figure is approved in studio light and then lives in a corridor. What counts is the difference to what is behind it."
+
+[check]
+ask = "In the three worst places, can friend, enemy and pick-up be told apart in grey at normal distance?"
+by = "reader"
+view = "the same three figures in the darkest, brightest and most coloured spot, in grey"
+
+[[faults]]
+looks = "I cannot see the monster or my friend in there."
+words = ["monster", "enemy", "friend", "teammate", "silhouette", "see", "visible", "blends", "dark"]
+wrong = "An outline glow around everything."
+right = "Put a slightly lighter wall, fog or lamp behind the places where they appear. Outline only what the rules want to be seen."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a co-op shooter put light-coloured fog and lighter particles behind dark figures in the middle distance, so that their outlines stand out."
+url = "https://cdn.fastly.steamstatic.com/apps/valve/2008/MIGS08_ConnectingVisualsToGameplay.pdf"

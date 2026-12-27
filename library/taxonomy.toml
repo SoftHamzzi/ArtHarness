@@ -1,0 +1,188 @@
+# The only list of areas, stops, design variables, purposes and classes.
+# AREAS are the tree: every card lives in exactly one, chosen by "whose hand fixes it".
+# CLASSES, PURPOSES and VARIABLES are labels on a card, never places. A card is never copied for a second class, purpose or style.
+
+[areas]
+process = "Reference, order of work, reviews. Not here: anything you can see in the result."
+form = "The designed shape: outline, proportion, size, big and small shapes. True even as grey clay."
+model = "How the mesh is built: method, parts, edges, topology, UV. Same shape, different construction."
+material = "What the surface is made of: roughness, metal, texture, wear, texture sharpness."
+color = "Palette, value groups, accents, on any object, screen or room."
+light = "Lamps, exposure, shadow, fog, reflections."
+space = "Where things stand: layout, scale of rooms, dressing, sight lines."
+ui = "Screens and flat graphics: type, icons, layout, signs, cards, logos."
+motion = "Movement over time: timing, weight, camera moves."
+fx = "Effects: bursts, smoke, sparks, magic, screen effects."
+character = "Only what is true for bodies: anatomy, faces, joints, clothing that bends."
+style = "Named combinations across areas, and how one piece sits beside the others."
+
+[stages]
+brief = "Before anything is made: which picture, which size."
+method = "Still before making: how it will be built, and why not the other way."
+blockout = "Big shapes only, grey."
+mid = "All shapes in place, still grey."
+finish = "Surfaces and textures on, seen as the player sees it."
+cohesion = "Beside approved work, in the real scene."
+
+# Design variables: the only words both ledgers share. Taste says where they want one, craft says which rule works on it.
+# Each runs from -2 (low) to 2 (high). `ask` is put to the person with two pictures; it must need no design knowledge.
+# `idea` is the one thing they learn after choosing. `area` is where the cards about it live.
+
+[variables.shape]
+area = "form"
+low = "simplified shapes"
+high = "true to life shapes"
+ask = "Which one would you recognise faster in a crowd?"
+idea = "Leaving things out is a choice: a simple shape is remembered, a true one is believed."
+
+[variables.proportion]
+area = "form"
+low = "real proportions"
+high = "exaggerated proportions"
+ask = "Which one has more character?"
+idea = "Making one part too big on purpose tells people what the thing is about."
+
+[variables.dominance]
+area = "form"
+low = "parts of similar size"
+high = "one part clearly leads"
+ask = "Which one do you understand first?"
+idea = "The eye looks for a leader. When all parts are equal, it does not know where to start."
+
+[variables.detail]
+area = "form"
+low = "few details"
+high = "many details"
+ask = "Which one would you like to look at longer?"
+idea = "Detail is noticed only next to an empty place."
+
+[variables.edge]
+area = "model"
+low = "thin sharp edges"
+high = "wide round edges"
+ask = "Which one would you rather hold?"
+idea = "Real edges are never perfectly sharp. The strip of light on them tells us how solid a thing is."
+
+[variables.highlight]
+area = "material"
+low = "broad soft shine"
+high = "small bright shine"
+ask = "Which one feels right in your game?"
+idea = "We tell metal, rubber and plastic apart mostly by how small and bright the shine is, not by colour."
+
+[variables.realism]
+area = "material"
+low = "flat colour or painted"
+high = "physically real surface"
+ask = "Which one belongs in the world you imagine?"
+idea = "A surface can be real while the shape is simple. These are two separate choices."
+
+[variables.wear]
+area = "material"
+low = "new and clean"
+high = "old and worn"
+ask = "Which one has a better story?"
+idea = "Wear belongs where hands and corners touch. Everywhere at once it is only dirt."
+
+[variables.saturation]
+area = "color"
+low = "muted colours"
+high = "strong colours"
+ask = "Which one would you put in your room?"
+idea = "A strong colour gets its power from the quiet ones around it."
+
+[variables.warmth]
+area = "color"
+low = "cool colours"
+high = "warm colours"
+ask = "Which place would you stay in longer?"
+idea = "Warm next to cool looks warmer than warm alone."
+
+[variables.contrast]
+area = "color"
+low = "close light and dark"
+high = "strong light and dark"
+ask = "Which one is easier to see at once?"
+idea = "Squint: what still stands out is what people see first. That is light and dark, not colour."
+
+[variables.light]
+area = "light"
+low = "even light"
+high = "light from one side"
+ask = "Which one makes you curious?"
+idea = "Light from the side shows the shape. Light from everywhere hides it."
+
+[variables.space]
+area = "space"
+low = "full, close together"
+high = "empty, far apart"
+ask = "Where would you rather be?"
+idea = "Empty space is not missing work. It points at what is left."
+
+[variables.weight]
+area = "motion"
+low = "light and quick"
+high = "heavy and slow"
+ask = "Which one feels better to use?"
+idea = "Weight is timing: heavy things start late and stop late."
+
+[variables.liveliness]
+area = "motion"
+low = "as in real life"
+high = "bouncy, like a cartoon"
+ask = "Which one makes you smile?"
+idea = "A small squash before a movement lets people see it coming."
+
+# What a piece is for: what the player should get from it at that moment. The same thing for another purpose needs another
+# design, in every area. A card carries a purpose only when it holds for that purpose alone.
+[purposes]
+notice = "see that something is there or has changed"
+identify = "know at once what or who it is"
+guide = "know where to go or what to touch"
+warn = "expect danger in time to act"
+confirm = "feel that the action worked"
+reward = "feel glad about what was gained"
+threaten = "feel uneasy or small"
+rest = "calm down, nothing is asked"
+tell = "learn something about the place or its people"
+own = "want to have it and show it to others"
+
+# class = [title, words people use for it]
+[classes]
+"prop" = ["Object, any", ["prop", "object", "asset", "item", "thing"]]
+"prop.handheld" = ["Hand-held object", ["handheld", "hand held", "hand-held"]]
+"prop.handheld.hard" = ["Small hand-held object, hard surfaces", ["hand lamp", "handlamp", "flashlight", "torch", "lantern", "radio", "walkie talkie", "camera", "phone", "scanner", "gadget", "wrench", "drill", "tool", "lighter", "remote"]]
+"prop.handheld.soft" = ["Small hand-held object, soft or round", ["plush", "toy", "pouch", "cup", "bottle"]]
+"prop.weapon" = ["Weapon", ["weapon", "gun", "pistol", "rifle", "sword", "knife", "axe", "grenade"]]
+"prop.furniture" = ["Furniture", ["furniture", "chair", "table", "desk", "sofa", "shelf", "bed", "cabinet", "desk lamp", "floor lamp"]]
+"prop.machine" = ["Machine or appliance", ["machine", "vending machine", "arcade machine", "slot machine", "fridge", "television", "tv", "monitor", "generator", "engine", "console", "till", "atm", "kiosk"]]
+"prop.food" = ["Food", ["food", "bread", "fruit", "meal"]]
+"nature.plant" = ["Plant", ["plant", "tree", "grass", "flower", "bush"]]
+"nature.rock" = ["Rock and ground", ["rock", "stone", "cliff", "ground"]]
+"character.person" = ["Person", ["person", "human", "character", "npc", "player"]]
+"character.creature" = ["Creature", ["creature", "monster", "animal"]]
+"character.objecthead" = ["Person with an object for a head", ["object head", "objecthead", "object head character", "object head monster", "object head creature", "object head person", "tv head", "monitor head", "screen head", "lamp head", "camera head"]]
+"character.wear" = ["Clothes and things worn", ["clothes", "clothing", "hat", "helmet", "backpack", "armor", "armour"]]
+"place.room" = ["Room or interior", ["room", "hotel room", "corridor", "hallway", "interior", "shop", "kitchen", "office", "lobby", "bedroom", "hospital", "hotel"]]
+"place.outdoor" = ["Outdoor place", ["street", "forest", "level", "village", "landscape", "outdoor"]]
+"place.kit" = ["Building parts that repeat", ["kit", "modular", "wall", "floor", "door", "window"]]
+"surface.tiling" = ["Repeating texture or material", ["texture", "material", "tileable"]]
+"screen" = ["Screen, any", ["ui", "interface", "user interface"]]
+"screen.hud" = ["Screen during play", ["hud", "hud element", "health bar", "stamina bar", "crosshair", "minimap", "ammo counter", "objective marker", "button prompt"]]
+"screen.menu" = ["Menu or window", ["menu", "inventory", "settings screen", "title screen"]]
+"graphic.icon" = ["Icon or badge", ["icon", "badge"]]
+"graphic.sign" = ["Sign, label or poster in the world", ["sign", "signboard", "billboard", "label", "poster", "sticker"]]
+"graphic.card" = ["Card or ticket", ["card", "ticket"]]
+"graphic.card.collectible" = ["Collectible card, often with foil", ["collectible card", "trading card", "foil card", "holographic card", "hologram card"]]
+"graphic.logo" = ["Logo or store picture", ["logo", "key art", "capsule", "thumbnail"]]
+"effect" = ["Effect, any", ["effect", "vfx", "particles"]]
+"effect.burst" = ["Effect that happens once", ["impact", "muzzle flash", "hit effect", "break", "shatter"]]
+"effect.burst.explosion" = ["Explosion", ["explosion", "blast"]]
+"effect.electric" = ["Electricity, lightning, energy link", ["spark", "electric spark", "electric arc", "lightning", "electricity"]]
+"effect.loop" = ["Effect that keeps running", ["fire", "smoke", "fog", "rain", "dust", "steam"]]
+"effect.marker" = ["Mark for an area or a danger", ["danger zone", "warning circle", "area marker", "telegraph"]]
+"effect.change" = ["Something appears, vanishes or changes state", ["teleport", "disappear", "vanish", "dissolve", "spawn effect", "pickup effect", "power up"]]
+"clip.body" = ["Body animation", ["walk cycle", "run cycle", "idle", "animation"]]
+"clip.body.attack" = ["Attack or threatening move", ["attack", "attack animation", "lunge", "swing"]]
+"clip.object" = ["Object movement", ["door opening", "lever", "recoil"]]
+"clip.camera" = ["Camera movement", ["camera move", "cutscene", "camera shake"]]

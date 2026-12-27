@@ -1,0 +1,39 @@
+id = "space.usable-looks-usable"
+title = "What can be used must look different from what cannot"
+applies = ["place", "prop.machine"]
+stages = ["method", "mid"]
+weight = 3
+principle = "Give each usable thing one shared sign: handle, light, open slot, worn place. Take that sign away from everything that is only decoration."
+why = "Players test what looks usable. After three dead doors they stop trying, and then they also miss the real one."
+
+[generic]
+missing = "What on it can be used, and how one sees that."
+gives = "Many equal buttons, slots and lights."
+say = "The one usable place, the sign it carries, and what must not carry that sign."
+
+[check]
+ask = "Shown a still, can someone new point to everything that can be used, and to nothing else?"
+by = "reader"
+view = "still from the player's distance, usable things marked afterwards"
+
+[[faults]]
+looks = "I did not know I could use that. Where do I press?"
+words = ["use", "usable", "where", "press", "button", "slot", "handle", "find", "interact", "lever", "insert", "obvious"]
+wrong = "Hiding slot and button in the pattern, and explaining it by a text prompt."
+right = "Free a calm area around the slot, make it hand-sized and lit, turned to the player, and shape it like what goes in."
+
+[[faults]]
+looks = "I tried every door and none opened."
+words = ["door", "doors", "open", "fake", "locked", "decoration", "none", "pretend"]
+wrong = "Decoration with the same handle and light as the real thing."
+right = "Block fakes visibly: boarded, no handle, dark. Keep handle and light for real ones."
+
+[[evidence]]
+grade = "B"
+says = "A level designer calls it a trust contract: what can be used keeps the same shape and colour throughout the game, or players get frustrated."
+url = "https://media.gdcvault.com/gdc2018/presentations/DShaver_Invisible_Intuition_GDC2018.pdf"
+
+[[evidence]]
+grade = "A"
+says = "A computed measure of visual clutter agreed well with how 20 people ranked 25 maps. Not tested in a game."
+url = "https://web.mit.edu/rruth/www/Papers/RosenholtzEtAlCHI2005Clutter.pdf"

@@ -1,0 +1,42 @@
+id = "color.roles-before-hues"
+title = "Give each colour a job and a share before choosing it"
+applies = ["place", "screen", "graphic", "prop", "character"]
+stages = ["mid"]
+weight = 2
+principle = "Write the roles first: ground, large second, small accent, signal. Give each a rough share and one meaning. Keep the signal colour free of everything else."
+why = "Colours that go well together do not automatically show what matters. If the signal colour also decorates, the signal is gone."
+
+[moves]
+saturation = 0
+
+[generic]
+missing = "Which colour carries what."
+gives = "Orange against blue, or purple neon over everything."
+say = "Ground, second, accent and signal, each with its share and its source in the picture."
+
+[check]
+ask = "Can you name the job of every strong colour, and does the signal colour appear nowhere without its meaning?"
+by = "reader"
+view = "game picture reduced to five colours, with their shares"
+
+[[faults]]
+looks = "Too many colours, it looks like a toy shop."
+words = ["colours", "colors", "colourful", "colorful", "rainbow", "garish", "loud", "toy", "gaudy"]
+wrong = "Choosing a nice colour for each thing by itself."
+right = "Reduce to ground, second and one accent. Take the strongest colour away wherever it has no job."
+
+[[faults]]
+looks = "Orange and blue, purple neon: it looks generated."
+words = ["orange", "blue", "purple", "neon", "teal", "generated", "gradient", "cyberpunk"]
+wrong = "Taking the palette that fits every mood word."
+right = "Take the ground colour from the real thing on the chosen picture, and let the accent come from the material or the signal."
+
+[[evidence]]
+grade = "A"
+says = "48 people judged colour pairs: harmony, liking the pair, and liking the front colour on its ground are three different judgements."
+url = "https://palmerlab.berkeley.edu/pdf/Schloss&Palmer(2011).pdf"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a co-op shooter saw players move to well-lit areas, so they cut stray lights and placed warm glows and headlights where players should go. A reserved signal colour is our inference."
+url = "https://www.l4d.com/blog/post.php?id=2129"

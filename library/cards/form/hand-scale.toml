@@ -1,0 +1,51 @@
+id = "form.hand-scale"
+title = "Size the grip from a real hand"
+applies = ["prop.handheld", "prop.weapon"]
+stages = ["blockout"]
+weight = 2
+principle = "Decide which part the hand closes around and give that part the thickness and length of a real handle first. Scale the rest from it."
+why = "Players know hand size better than any other measure. A grip that is too thick or too thin makes the whole object read as a toy or as a giant's tool, however good the detail is."
+
+[moves]
+proportion = -1
+
+[refused]
+cost = "The object may read as a toy or as made for another body."
+keep = "Exaggerate everything the hand does not touch, and keep the grip at the size of the game's own hands."
+
+[check]
+ask = "Is the part the hand closes around inside the grip values, after the project's own hand size is applied?"
+by = "reader"
+view = "the width per band in cm printed by outline.py, at the height of the grip"
+
+[[faults]]
+looks = "It looks like a toy, or too big for the hand."
+words = ["toy", "huge", "giant", "tiny", "scale", "size", "thick", "thin", "big", "small"]
+wrong = "Scaling the finished object by eye until its total height looks right."
+right = "Set grip thickness and length in cm first, put a hand or a 4 cm cylinder beside it in every picture, then size the body around the grip."
+
+[[values]]
+name = "grip-thickness"
+min = 3.2
+max = 5.1
+unit = "cm, whole-hand grip"
+source = 1
+
+[[values]]
+name = "grip-length"
+min = 10.2
+max = 15.2
+unit = "cm, whole-hand grip"
+source = 1
+
+[[values]]
+name = "pinch-thickness"
+min = 0.6
+max = 1.3
+unit = "cm, held with fingertips"
+source = 1
+
+[[evidence]]
+grade = "A"
+says = "US safety guide for real hand tools: single handles 1.25 to 2 inches thick for power, 0.25 to 0.5 for precision; for high force usually 4 to 6 inches long. A cartoon hand needs the project's own numbers [our note]."
+url = "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf"

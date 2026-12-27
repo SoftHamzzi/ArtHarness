@@ -1,0 +1,27 @@
+id = "fx.pack-fits-in-place"
+title = "Test a ready effect in your scene before trusting it"
+applies = ["effect"]
+stages = ["method"]
+weight = 2
+principle = "Put it in your scene at real size, once lit and once dark, beside doing nothing. Decide: use, adapt, learn how it is built, or refuse. Never by its name or shop video."
+why = "A shop video is made with its own light, distance and speed. The method inside can be good even when the look is wrong for you, and the other way round."
+
+[check]
+ask = "In your own scene, do its size, speed, shape and light answer fit, and is it better than no effect?"
+by = "reader"
+view = "your scene three times: nothing, ready effect in light, ready effect in the dark"
+
+[[faults]]
+looks = "It looks like it came from another game."
+words = ["another", "different", "pack", "stock", "asset", "bought", "default"]
+wrong = "Dropping in a pack effect because its name fits."
+right = "Compare in place. If only the method is good, keep the structure and replace shape, colour and timing with your own."
+
+[[evidence]]
+grade = "B"
+says = "The engine maker's course on its example effects says to use them as they are, adapt them, or open them up as reference."
+url = "https://dev.epicgames.com/community/learning/courses/qXe/unreal-engine-niagara-examples-pack"
+
+[[fits]]
+id = "fx.shape-without-glow"
+why = "The grey test without glow shows quickly whether a pack effect has a shape of its own."

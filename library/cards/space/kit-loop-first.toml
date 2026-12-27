@@ -1,0 +1,32 @@
+id = "space.kit-loop-first"
+title = "Prove the corner and a closed loop before more pieces"
+applies = ["place.kit", "place.room"]
+stages = ["method"]
+weight = 3
+principle = "Build grey first: straight piece, inner and outer corner, T, end and door. Lay a loop that comes back to itself. Write the grid, floor height and pivot down, then dress."
+why = "Straight pieces always fit. The gaps show at corners, junctions and steps, and they return in every room that is built from the same set."
+
+[check]
+ask = "Does the grey loop close on the grid with no gap, no overlap and no jumping ledge at any junction?"
+by = "reader"
+view = "the grey loop from above, and each junction at eye height"
+
+[[faults]]
+looks = "There are gaps where the walls meet, and the trim just stops."
+words = ["gap", "gaps", "crossing", "junction", "corner", "trim", "stops", "seam", "misaligned", "hole"]
+wrong = "Finishing wall and floor pieces first and patching the junctions later."
+right = "Make end and corner pieces for every strip (trim, rail, pipe) in grey, and test the loop again after each change."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a large fantasy game: agree on the kit's footprint first, then test it by loops and stacks. Sizes that are not multiples of each other stop a loop from closing."
+url = "http://blog.joelburgess.com/2013/04/skyrims-modular-level-design-gdc-2013.html"
+
+[[evidence]]
+grade = "B"
+says = "The same studio later recommends standard transitions between kits and helper markers for placing them."
+url = "https://media.gdcvault.com/gdc2016/Presentations/Burgess_Joel_Modular%20Level%20Design.pdf"
+
+[[fits]]
+id = "model.sweep-one-profile"
+why = "Ledges and trims run through the junction as one profile."

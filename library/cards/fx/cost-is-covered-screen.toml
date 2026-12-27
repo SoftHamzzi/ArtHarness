@@ -1,0 +1,28 @@
+id = "fx.cost-is-covered-screen"
+title = "Slow effects: cut covered screen, not only the count"
+applies = ["effect"]
+stages = ["cohesion"]
+weight = 2
+principle = "Measure how much of the screen the see-through pictures cover and how often they overlap. Trim empty edges, shorten the tail and use fewer, better shapes."
+why = "A see-through picture is paid for at every pixel it covers, also where it is nearly empty. Ten large smoke cards near the camera cost more than a thousand small sparks."
+
+[check]
+ask = "Is the frame time still inside the budget with the effect filling the view and several of them at once?"
+by = "person"
+view = "a frame time recording: none, one close up, several overlapping, on the weakest machine"
+
+[[faults]]
+looks = "The game stutters when several go off."
+words = ["stutter", "stutters", "slow", "lag", "fps", "frame", "performance", "heavy"]
+wrong = "Lowering the particle number and leaving the large cards."
+right = "Look from close by. Cut card size to the visible shape, reduce overlap, end nearly invisible frames, and drop the decoration first on weak machines."
+
+[[evidence]]
+grade = "A"
+says = "A hardware vendor's test: 46.9 million particle pixels ran at 25 frames per second; the same scene with particles drawn at a quarter of the width and height (3.5 million, plus 2 million to combine) at 51. Old hardware."
+url = "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-23-high-speed-screen-particles"
+
+[[evidence]]
+grade = "B"
+says = "The engine manual measures a shooter sample and separates the work of the processor from overlapping pixels."
+url = "https://dev.epicgames.com/documentation/en-us/unreal-engine/measuring-performance-in-niagara"

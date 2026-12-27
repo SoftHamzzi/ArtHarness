@@ -1,0 +1,32 @@
+id = "motion.poses-before-curves"
+title = "Set the key poses first, then the speed between them"
+applies = ["clip.body", "clip.object"]
+stages = ["blockout"]
+weight = 2
+principle = "Set start, wind-up, contact and settle as still poses and hold them. Only then shape the speed between them, with fast and slow parts of different length."
+why = "Movement is understood from its extreme poses and from how unevenly the speed changes. Even speed reads as a machine, the same soft curve everywhere as syrup."
+
+[moves]
+liveliness = 0
+weight = 0
+
+[generic]
+missing = "The two or three poses that must be seen."
+gives = "A smooth, even movement from start to end."
+say = "The key poses, how long each is held, and where the movement is fastest."
+
+[check]
+ask = "Shown only the held poses, do you understand the action, and does the speed between them change unevenly?"
+by = "reader"
+view = "the held key poses in a row, then a clip with positions marked at equal times"
+
+[[faults]]
+looks = "It moves like a robot, or like in syrup."
+words = ["robot", "robotic", "stiff", "syrup", "smooth", "even", "linear", "mechanical", "lifeless"]
+wrong = "Straight or identical soft interpolation between start and end."
+right = "Pose first. Then stay long in the wind-up, cross the middle in few frames, arrive hard and settle a little."
+
+[[evidence]]
+grade = "B"
+says = "The animator of a fast action game times a move with as few key poses as possible, then adds frames before or after them, never in between."
+url = "https://www.gamedeveloper.com/production/art-design-deep-dive-using-a-3d-pipeline-for-2d-animation-in-i-dead-cells-i-"

@@ -1,0 +1,23 @@
+id = "motion.recovery-says-over"
+title = "Show clearly when the attack is over"
+applies = ["clip.body.attack"]
+stages = ["mid"]
+weight = 2
+principle = "After the strike, let the body show that it cannot hit now: weight too far forward, weapon stuck, head down. Hold that pose for the whole safe time."
+why = "Players answer when they believe it is safe. If the body snaps back at once, or keeps its dangerous pose, they cannot learn the rhythm."
+
+[check]
+ask = "In the pose after the strike, does the body look unable to hit, for as long as the rules say it is safe?"
+by = "reader"
+view = "strip: strike, first safe frame, last safe frame, next idle"
+
+[[faults]]
+looks = "I never know when I may hit back."
+words = ["when", "back", "counter", "safe", "opening", "punish", "rhythm", "recover"]
+wrong = "Blending straight from the strike to idle."
+right = "Add an after-pose with the weight in the wrong place, hold it while it is safe, and rise visibly before the next danger."
+
+[[evidence]]
+grade = "C"
+says = "A designer's breakdown: every attack has anticipation, attack and recovery, and the timing of each defines the gameplay. The readable after-pose is our inference."
+url = "http://gdkeys.com/keys-to-combat-design-1-anatomy-of-an-attack"

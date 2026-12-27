@@ -1,0 +1,39 @@
+id = "character.face-one-level"
+title = "Keep all parts of a face equally real"
+applies = ["character"]
+stages = ["mid"]
+weight = 2
+principle = "Eyes, skin, hair and shape get the same level of simplification. If one becomes more realistic, bring the others along or bring it back."
+why = "A face with real skin and drawn eyes feels ill or dead. It is the mismatch that disturbs, more than being realistic or not."
+
+[when]
+realism = [-2, 2]
+
+[moves]
+realism = 0
+
+[check]
+ask = "Covering eyes, skin and hair in turn, does each part look as realistic as the others?"
+by = "reader"
+view = "face from the front in game light; then eyes, skin and hair cut out next to each other"
+
+[[faults]]
+looks = "The face is creepy, like a doll or a dead person."
+words = ["creepy", "doll", "dead", "uncanny", "face", "eyes", "lifeless", "waxy", "staring"]
+wrong = "Raising only the skin texture, or placing glossy real eyes in a simple head."
+right = "Pick one level from the approved picture. Simplify the most realistic part first, usually skin pores or eyes."
+
+[[evidence]]
+grade = "A"
+says = "365 people rated objects, animals and people made part real, part computer-modelled. Animals and people became less familiar, colder and eerier by the mix; objects did not."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024669/"
+
+[[evidence]]
+grade = "A"
+says = "In tests with very few heads, shape was the main factor in how realistic a face looked, material in how appealing. A realistic material on a cartoon shape was liked least."
+url = "https://eduardzell.com/publication/siga2015/sigasia_2015.pdf"
+
+[[clashes]]
+id = "style.one-family"
+why = "A creature that is meant to disturb can use this mismatch on purpose."
+settle = "Use it for one feature of one creature, and write it down as wanted."

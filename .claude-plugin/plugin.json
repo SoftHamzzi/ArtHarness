@@ -1,0 +1,6 @@
+{
+  "name": "art-harness",
+  "version": "0.1.0",
+  "license": "AGPL-3.0-only",
+  "description": "Art direction for game work with an AI agent: catches the wrong method early and explains the right one."
+}

@@ -1,0 +1,42 @@
+id = "character.non-eye-points-at-something"
+title = "Give a head without eyes a direction people can read"
+applies = ["character.objecthead", "character.creature"]
+stages = ["method", "blockout"]
+weight = 3
+principle = "Give the head a clear front: a lens, recess, slit or uneven opening. Aim it at one real target and let it change from idle to locked."
+why = "People can follow a gaze even in objects, but only if they see a face there. A light or four equal corners has no front, so nobody knows who is being watched."
+
+[moves]
+dominance = 0
+
+[generic]
+missing = "Which way it looks, and how anyone can tell."
+gives = "A glowing panel that faces the camera the same way all the time."
+say = "The part that shows front, what it aims at, and the change when it has noticed."
+
+[check]
+ask = "Seen from a third position with two people present, can you name which one the head is attending to?"
+by = "person"
+view = "two targets in frame, observer off to the side, no caption or dialogue"
+
+[[faults]]
+looks = "It is a light, but I cannot tell if it is looking at me."
+words = ["light", "glow", "looking", "look", "watching", "eyes", "lens", "bright", "screen"]
+wrong = "A bright source with no directional change, or permanent glare."
+right = "Put an uneven opening or lens on one side. Turn or shift it toward one of two targets and hold it, the same target for every player."
+
+[[faults]]
+looks = "It only ever stares straight out of the picture."
+words = ["stare", "staring", "front", "camera", "forward", "straight", "facing", "direction"]
+wrong = "Face art made for the front view only, or aimed at each viewer's camera."
+right = "Aim at a target in the world. Draw side and back views, and make idle look clearly different from aiming."
+
+[[evidence]]
+grade = "A"
+says = "Cabinet and outlet pictures shifted attention by their implied gaze only for people who saw them as faces. Still pictures, not a game."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC4129381"
+
+[[evidence]]
+grade = "A"
+says = "Aligning a triangle's implied gaze with its movement raised ratings of being alive but did not clearly improve noticing a chase."
+url = "https://pubmed.ncbi.nlm.nih.gov/40596283"

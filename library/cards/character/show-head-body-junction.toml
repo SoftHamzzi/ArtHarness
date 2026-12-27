@@ -1,0 +1,46 @@
+id = "character.show-head-body-junction"
+title = "Show where the object head joins the body"
+applies = ["character.objecthead"]
+stages = ["method", "blockout"]
+weight = 2
+principle = "Decide what carries the head and where it turns: a socket, a buried pivot, spread support or a clear gap. Draw side and back with the head turned, and give the head real depth."
+why = "A front picture hides the join. In motion an undefined neck reads as a sign stuck on, or a box somebody could lift off."
+
+[moves]
+shape = 0
+
+[generic]
+missing = "What holds the head, where it pivots and what it looks like from the side."
+gives = "A flat front panel on an ordinary neck, hidden under a collar or scarf."
+say = "The support, the pivot, the depth compared with the shoulders, and the back of the head."
+
+[check]
+ask = "Can you point to where this head turns relative to the shoulders, and name its material from the side?"
+by = "reader"
+view = "neutral-lit profile with the head turned, no markings"
+
+[[faults]]
+looks = "It is a person with a sign stuck on their neck."
+words = ["sign", "stuck", "neck", "panel", "cardboard", "flat", "billboard", "paste"]
+wrong = "Copying the front rectangle, bevelling it and hiding the join under a scarf."
+right = "Draw the junction and turn it in profile. Say what bears or hangs the head; shape collar and outline around it; give edge and back their own forms."
+
+[[faults]]
+looks = "It is a box somebody could take off."
+words = ["removable", "helmet", "mask", "monitor", "shell", "box", "prop", "detached"]
+wrong = "Sizing the shell around a hidden human face and leaving body and movement as before."
+right = "Decide whether a person is inside. If not, show one clue in structure or movement that a costume could not give."
+
+[[evidence]]
+grade = "C"
+says = "An illustrator found the angled view easier once front and side designs were settled, and that how a mechanical head's volume is drawn decides whether it looks like cardboard."
+url = "https://note.com/light_aster877/n/n93f5ce31ea51"
+
+[[evidence]]
+grade = "C"
+says = "A costume maker measures the head in height, width and depth, then scales the whole shell from the depth. A limit of costumes, not of creatures [our note]."
+url = "https://note.com/compass_guri/n/n6646c9aa10af"
+
+[[fits]]
+id = "character.bend-before-detail"
+why = "The head turn is one of the extreme poses; the join is tested there."

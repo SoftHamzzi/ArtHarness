@@ -1,0 +1,31 @@
+id = "motion.one-thing-moves"
+title = "Let one thing move and keep the rest still"
+applies = ["screen", "effect.loop", "place"]
+stages = ["cohesion"]
+weight = 2
+principle = "Choose the one movement people should follow. Slow, shrink or stop the others while it plays, and give idle movement clear pauses."
+why = "Something that starts to move takes attention by itself. When everything sways, blinks and floats, nothing can call."
+
+[moves]
+liveliness = 0
+
+[check]
+ask = "In ten seconds of normal play, does only the thing that matters start a movement that catches the eye?"
+by = "reader"
+view = "ten seconds of the scene or screen with nothing important happening, then with it"
+
+[[faults]]
+looks = "Everything wobbles and blinks, it makes me nervous."
+words = ["wobble", "wobbles", "blinks", "blinking", "moving", "restless", "nervous", "pulsing", "animated"]
+wrong = "Giving every element its own idle animation to make it lively."
+right = "Switch all idle movement off. Bring back the one that has a job, then at most one slow one far from it."
+
+[[evidence]]
+grade = "A"
+says = "In search experiments a suddenly appearing item captured attention. That movements starting together compete in the same way is our inference."
+url = "https://pubmed.ncbi.nlm.nih.gov/6238122/"
+
+[[evidence]]
+grade = "C"
+says = "Console maker's guideline: moving and blinking decoration distracts some players, so let it be paused or removed."
+url = "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117"

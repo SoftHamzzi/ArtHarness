@@ -1,0 +1,28 @@
+id = "space.repeat-bones-vary-marks"
+title = "Repeat the building, vary what people remember"
+applies = ["place"]
+stages = ["finish"]
+weight = 2
+principle = "Repeat walls, doors and grid openly. In every room change one large thing people remember: use, light, a blocked way, a big object. Small turned props do not count."
+why = "Repeating is what buildings do. It gets tiring when the remembered thing repeats: the same stain, the same fallen chair."
+
+[check]
+ask = "Looking at five rooms side by side, does each have one large thing the others do not have?"
+by = "reader"
+view = "contact sheet: the same view of five rooms"
+
+[[faults]]
+looks = "Every room looks the same."
+words = ["same", "repeats", "repeating", "repetitive", "copy", "identical", "again", "samey", "rooms"]
+wrong = "Turning and recolouring the same small props."
+right = "Keep the shell, change one of: activity, light, access, landmark. Use each special object only once in sight."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a large fantasy game noticed that players reacted sooner to repeated detail pieces than to repeated broad architecture."
+url = "http://blog.joelburgess.com/2013/04/skyrims-modular-level-design-gdc-2013.html"
+
+[[clashes]]
+id = "style.one-family"
+why = "Variation must not break the family."
+settle = "Vary use and light, keep materials and edges the same."

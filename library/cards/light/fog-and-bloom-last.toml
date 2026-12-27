@@ -1,0 +1,31 @@
+id = "light.fog-and-bloom-last"
+title = "Add fog and bloom last, or not at all"
+applies = ["place", "effect.loop"]
+stages = ["finish"]
+weight = 2
+principle = "Get shape, light and dark right with fog, bloom and filters off. Then add each one for a named reason: distance, damp air, heat. Take it back until it is hardly noticed."
+why = "Fog and glow lay the same soft grey over everything. They hide missing shapes and take away the darkest and the brightest value the picture needs."
+
+[moves]
+light = 0
+
+[check]
+ask = "With fog, bloom and filters off, does the scene still work, and is black still black with them on?"
+by = "reader"
+view = "the same view with and without, side by side"
+
+[[faults]]
+looks = "Everything is milky and washed out."
+words = ["milky", "washed", "haze", "hazy", "fog", "foggy", "soft", "blurry", "bloom", "grey", "faded"]
+wrong = "Making mood by thick fog and strong bloom."
+right = "Switch them off, repair light and dark, then add thin fog only behind the main thing and bloom only on real lamps."
+
+[[evidence]]
+grade = "C"
+says = "The engine manual: bloom imitates a camera and eye effect of bright places. It does not light anything."
+url = "https://dev.epicgames.com/documentation/unreal-engine/bloom-in-unreal-engine"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a co-op shooter added light-coloured fog for one named reason: testers could not see enemies coming in the distance."
+url = "https://www.l4d.com/blog/post.php?id=2129"

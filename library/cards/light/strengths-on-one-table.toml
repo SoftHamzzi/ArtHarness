@@ -1,0 +1,28 @@
+id = "light.strengths-on-one-table"
+title = "Set all light strengths together, exposure locked"
+applies = ["place"]
+stages = ["finish"]
+weight = 2
+principle = "Lock exposure. List every light with unit and strength, also the ones carried or lit by effects. Set them against each other in one view, then allow automatic exposure little."
+why = "Automatic exposure hides mistakes: it brightens a dark room and darkens it when a torch enters. Each lamp alone looks right and together they fight."
+
+[check]
+ask = "With exposure locked, do hand light, ceiling lamps and effects keep the intended order of brightness?"
+by = "reader"
+view = "table of lights, plus three views: normal, hand light on, effect on"
+
+[[faults]]
+looks = "One lamp burns a white ring into everything."
+words = ["torch", "flashlight", "burns", "white", "ring", "hot", "overexposed", "blinding", "washed"]
+wrong = "Setting each light by eye in a different scene, with different units."
+right = "Use one unit for all. Compare the strongest with the weakest, lower the outlier, soften the edge of the cone."
+
+[[evidence]]
+grade = "C"
+says = "The engine manual explains the units in which different lamps can be compared."
+url = "https://dev.epicgames.com/documentation/unreal-engine/using-physical-lighting-units-in-unreal-engine"
+
+[[evidence]]
+grade = "C"
+says = "The engine manual describes how automatic exposure adapts to brightness, and how to fix it for checks."
+url = "https://dev.epicgames.com/documentation/unreal-engine/auto-exposure-in-unreal-engine"

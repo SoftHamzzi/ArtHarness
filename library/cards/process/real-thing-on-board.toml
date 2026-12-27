@@ -1,0 +1,28 @@
+id = "process.real-thing-on-board"
+title = "Collect photos of the real thing before drawing it"
+applies = ["any"]
+stages = ["brief"]
+weight = 2
+principle = "Write the exact name of the thing. Find three to six photos of real ones from different sides, mark one as the leader, and write what you did not know before."
+why = "From memory you draw the symbol, not the thing: the kitchen, the street lamp. The surprising facts (how it is fixed, where it is worn) make it believable."
+
+[generic]
+missing = "Which real one: type, age, place."
+gives = "The symbol of the thing, as in a picture book."
+say = "The exact real thing with its photo, and three facts that surprised you."
+
+[check]
+ask = "Are there photos of the exact real thing from at least two sides, with a leader and three facts marked on them?"
+by = "reader"
+view = "the reference board"
+
+[[faults]]
+looks = "It is an idea of the thing, not the thing."
+words = ["wrong", "inaccurate", "unrealistic", "real", "actual", "symbol", "idea", "typical", "believable"]
+wrong = "Working from the word, or from pictures of other games."
+right = "Search for the exact type, year and maker or place. Take proportions from one leading photo and facts from the others."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a road-trip game cooked the real dishes, filmed them and tried to scan them before making the game food."
+url = "https://www.jp.square-enix.com/ff15/traingallery/ad032.html"

@@ -1,0 +1,34 @@
+id = "ui.card-is-a-printed-object"
+title = "Design a card as a printed thing in the hand"
+applies = ["graphic.card"]
+stages = ["method"]
+weight = 3
+principle = "Decide which decision the front serves, and give the picture the largest area. Border, picture, name and value each get their own step. The back carries the family."
+why = "A flat coloured rectangle with a symbol is a gift voucher. A card one wants to keep has layers, an edge, a border that frames and a picture with its own scene."
+
+[generic]
+missing = "What the picture shows, and what makes this card worth keeping."
+gives = "One flat colour, a symbol in the middle, a thin rounded border."
+say = "The scene on it, the border steps, the kind of paper, and the one special surface."
+
+[check]
+ask = "At hand size, do you see picture, name and value in this order, and are border, thickness and layers visible?"
+by = "reader"
+view = "card at real hand size in the game, front, back and tilted"
+
+[[faults]]
+looks = "It looks like a gift voucher, not like a card to collect."
+words = ["voucher", "ticket", "coupon", "flat", "plain", "rectangle", "pictogram", "cheap", "boring"]
+wrong = "One background colour, a symbol in the middle and text below."
+right = "Give the picture its own scene that breaks the border at one point. Add an inner line, a slightly raised name plate and a thin visible edge."
+
+[[faults]]
+looks = "I cannot tell the cards apart in my hand."
+words = ["apart", "tell", "same", "hand", "similar", "which", "quickly"]
+wrong = "Difference only in text or colour."
+right = "Vary the outline of the picture, put value and kind at the corner that stays visible in the fan."
+
+[[evidence]]
+grade = "C"
+says = "A design studio's packaging series: one recurring line leads to the product facts, the type is restrained, and uncoated paper signals quality."
+url = "https://www.pentagram.com/work/waitrose-partners-no1"

@@ -1,0 +1,48 @@
+id = "fx.shape-without-glow"
+title = "Give the effect a shape that survives without glow"
+applies = ["effect"]
+stages = ["blockout"]
+weight = 3
+principle = "Build the core as an uneven shape with a direction: a torn edge, a lean, a taper. Judge it in grey with bloom off. Add glow last, as a thin edge."
+why = "A soft round picture facing the camera reads as a ball, whatever its colour. Glow and stacking then push it to white and wipe out the little shape there was."
+
+[moves]
+light = 0
+contrast = 0
+
+[generic]
+missing = "Which shape and direction the core has."
+gives = "A round soft disc with a lot of glow."
+say = "The outline of the core in one line: torn, forked, leaning, tapered, and where it points."
+
+[check]
+ask = "With glow and colour off, do you see an uneven shape with a direction, not a round soft ball?"
+by = "reader"
+view = "first frame and peak in grey, bloom off, on a light and on a dark background"
+
+[[faults]]
+looks = "It is only a soft round glow that grows and fades."
+words = ["white", "ball", "balls", "round", "circle", "orb", "blob", "default", "basic"]
+wrong = "Engine default picture: a round soft disc, white tint, many copies stacked with additive blending."
+right = "Replace the disc with a torn, directional mask. Use few copies turned differently, normal blending for the body, and additive only for the small hottest part."
+
+[[faults]]
+looks = "I only see a bright glow, no shape."
+words = ["glow", "bright", "glare", "washed", "blown", "overexposed", "bloom"]
+wrong = "Raising brightness and bloom to make it stronger."
+right = "Turn bloom off, darken the edge of the shape, and keep the brightest value for one small spot."
+
+[[evidence]]
+grade = "B"
+says = "Slides of two effects artists (Riot, Blizzard) give shape and contrast chapters of their own and show effects in grey. That glow cannot replace an outline is our inference."
+url = "https://media.gdcvault.com/gdc2017/Presentations/Chamberlin_Keyser_ArtisticPrinciplesVFX.pdf"
+
+[[evidence]]
+grade = "B"
+says = "The engine's sprite renderer uses plain white when particles carry no colour. That an unfinished effect therefore looks like a white disc is our inference."
+url = "https://dev.epicgames.com/documentation/unreal-engine/niagara-renderers?application_version=4.27#spriterenderer"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a fire demo gave up additive blending: it saturated the colours and made the flames look like a cartoon."
+url = "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-6-fire-vulcan-demo"

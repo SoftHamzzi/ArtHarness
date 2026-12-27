@@ -1,0 +1,31 @@
+id = "material.wear-has-a-cause"
+title = "Put dirt and wear only where something causes it"
+applies = ["prop", "place", "surface", "character.wear"]
+stages = ["finish"]
+weight = 2
+principle = "For every mark, name its cause: hands, feet, water, sun, sliding parts. Place it there, let it run out softly, and keep protected places clean."
+why = "Wear tells how a thing is used. Even dirt on all edges says only that a filter was used, and it takes the contrast between clean and dirty away."
+
+[moves]
+wear = 0
+
+[generic]
+missing = "How old it is and who uses it how."
+gives = "Scratches on every edge and stains spread evenly."
+say = "Its age, the hand or water that marks it, and what stayed clean."
+
+[check]
+ask = "Can you name the cause of each visible mark, and is at least one protected area clean?"
+by = "reader"
+view = "close view with each mark numbered, next to a photo of a used real one"
+
+[[faults]]
+looks = "It is dirty everywhere, like an old filter."
+words = ["dirty", "dirt", "scratches", "scratched", "rust", "worn", "grunge", "filter", "edges", "everywhere", "old"]
+wrong = "Edge wear and grunge from an automatic mask, equal on all sides."
+right = "Start clean. Add touch marks at the handle, scuffs at foot height, runs below screws. Then stop."
+
+[[evidence]]
+grade = "A"
+says = "41 surface samples were measured while drying, gathering dust and changing in other ways: each process has its own course over time. Differences from place to place were shown in renderings only."
+url = "https://www.cs.columbia.edu/~bosun/images/research/egnp06/download/dbrdf.pdf"

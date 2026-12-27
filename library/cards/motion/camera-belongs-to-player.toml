@@ -1,0 +1,39 @@
+id = "motion.camera-belongs-to-player"
+title = "The camera may comment, but the player keeps the aim"
+applies = ["clip.camera"]
+stages = ["method"]
+weight = 3
+principle = "Use shake, tilt and zoom rarely, small and short, and return exactly to the player's own view. The moment must be understood with all of them off."
+why = "The view is the player's body. Movement they did not make takes away control and makes some of them sick, and repeated shake hides what it should stress."
+
+[generic]
+missing = "How the player should feel it, and what they do at that moment."
+gives = "Screen shake, blur and a slow zoom on every event."
+say = "The one event that may move the camera, how far, how long, and the switch for it."
+
+[check]
+ask = "With shake, sway and blur at zero, is everything still understood, and does the aim end where the player left it?"
+by = "reader"
+view = "the same clip with camera effects off and on, with the aim point marked"
+
+[[faults]]
+looks = "The shaking makes me sick."
+words = ["shake", "shaking", "sick", "nausea", "dizzy", "motion", "bobbing", "sway"]
+wrong = "Shaking the whole view for every hit, and stacking the shakes."
+right = "Let the hit thing react first. Keep one short shake for the biggest events, limit it when several arrive, and give players a switch."
+
+[[faults]]
+looks = "I lose control when that happens."
+words = ["control", "forced", "takes", "aim", "turned"]
+wrong = "Turning or moving the player's view to show something."
+right = "Bring the eye with light, sound or movement in the world, and leave the view to the player."
+
+[[evidence]]
+grade = "C"
+says = "Console maker's guideline: avoid camera shake, bobbing and blur or let players switch them off, and let them turn off automatic camera movement."
+url = "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117"
+
+[[evidence]]
+grade = "A"
+says = "32 people watched a simulated walk with a strongly swaying picture for about 17 minutes; two had to stop early because they felt too sick. A strong passive test, not a limit for games."
+url = "https://publications.tno.nl/publication/34606587/yP0Sml/toet-2008-cybersickness.pdf"

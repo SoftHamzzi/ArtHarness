@@ -1,0 +1,46 @@
+id = "material.roughness-tells"
+title = "Tell materials apart by shine, not only by colour"
+applies = ["prop", "place", "character.wear", "surface"]
+stages = ["finish"]
+weight = 3
+principle = "Give each material its own roughness, make metal fully metal and everything else not, and vary roughness where hands, dust or wear would change it."
+why = "People recognise metal, rubber or plastic by how sharp the reflection is. If only the colour changes, every part looks like the same plastic."
+
+[moves]
+highlight = 0
+wear = 0
+
+[generic]
+missing = "What each part is made of and how it has been used."
+gives = "One even, slightly shiny plastic in different colours."
+say = "For each part: the material, how sharp its shine is, and the one place use has changed it."
+
+[check]
+ask = "With colour removed, can you still tell the materials apart by their highlights?"
+by = "reader"
+view = "the finished object in black and white, under the game's light and one moving light"
+
+[[faults]]
+looks = "Everything looks like the same plastic."
+words = ["cheap", "plastic", "plasticky", "same", "flat", "lifeless", "dead", "toy", "uniform"]
+wrong = "One roughness for the whole object, with materials separated by colour only."
+right = "List the materials, give each a clearly different roughness, then add one or two broad changes from use: smoother where touched, rougher in corners."
+
+[[faults]]
+looks = "The metal looks grey and dusty, or the paint looks like foil."
+words = ["metal", "foil", "grey", "gray", "chrome", "dull", "paint"]
+wrong = "Half-metal values, or painted metal marked as metal."
+right = "Metal is 1 where bare metal shows and 0 everywhere else, paint included. Put the variation into roughness."
+
+[[evidence]]
+grade = "B"
+says = "Unreal documentation: roughness maps carry the physical variation of a surface; metallic is 0 or 1 for pure surfaces, and in between only for mixed ones such as corroded or dusty metal."
+url = "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine"
+
+[[evidence]]
+grade = "B"
+says = "Marmoset's guide: reflectivity hardly changes within a material, so surface variation should generally go in the roughness or gloss map. Accurate materials also matter in stylized work."
+url = "https://marmoset.co/posts/physically-based-rendering-and-you-can-too/"
+
+[when]
+realism = [-1, 2]

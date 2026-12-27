@@ -1,0 +1,51 @@
+id = "fx.explosion-in-order"
+title = "Build an explosion from flash, body, pieces and smoke in turn"
+applies = ["effect.burst.explosion"]
+stages = ["method", "mid"]
+weight = 3
+principle = "First a very short small flash at the source, then an uneven hot mass that pushes out fast and darkens, then pieces on their own arcs, then smoke that slows and thins."
+why = "The light, the burning gas and the soot are different things with different lengths. When one bright ball plays all three, it looks like a sun or a balloon."
+
+[moves]
+weight = 0
+
+[generic]
+missing = "What bursts, how big it is in metres, and where the force goes."
+gives = "A round orange ball with a ring and many sparks."
+say = "The source, its reach in metres, the main direction, and what is left lying there."
+
+[check]
+ask = "In the strip, is the flash gone first, does the hot mass turn dark and uneven, and do pieces and smoke end later?"
+by = "reader"
+view = "strip: first frame, peak, two frames of fall, last trace; grey and colour"
+
+[[faults]]
+looks = "It is an orange ball that swells and disappears."
+words = ["orange", "ball", "balloon", "sun", "sphere", "cartoon", "swells", "fireball"]
+wrong = "One round fire sprite scaled up, or many of them stacked with additive blending."
+right = "Two or three uneven lobes at different angles, dark cracks between them, brightness falling much faster than size, then unlit smoke over the same shape."
+
+[[faults]]
+looks = "There is no force behind it. It looks like a firework."
+words = ["weak", "force", "firework", "fireworks", "sparkle", "power", "punch", "small"]
+wrong = "Evenly spread glowing dots, or a clean shock ring as decoration."
+right = "Send most of the mass along one direction or away from the ground, let things nearby move and light up at the same moment, and give the heavy pieces weight."
+
+[[evidence]]
+grade = "A"
+says = "Measurements of a small real fireball follow how its cloud of particles and soot evolves. That flash, hot mass and smoke end at different times on screen is our simplification."
+url = "https://www.sandia.gov/research/publications/details/toward-quantitative-imaging-of-soot-in-an-explosively-generated-fireball-2022-01-01/"
+
+[[evidence]]
+grade = "B"
+says = "Slides of two effects artists (Riot, Blizzard) draw an explosion's intensity as a curve that starts at its highest and falls. The order flash, body, pieces, smoke is ours."
+url = "https://media.gdcvault.com/gdc2017/Presentations/Chamberlin_Keyser_ArtisticPrinciplesVFX.pdf"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a fire demo found that additive blending saturated the colours until flames looked like a cartoon, and switched to alpha blending. Their flame shapes came from filmed fire."
+url = "https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-6-fire-vulcan-demo"
+
+[[fits]]
+id = "fx.truthful-edge"
+why = "The visible mass and the real reach have to agree."

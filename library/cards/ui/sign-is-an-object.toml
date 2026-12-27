@@ -1,0 +1,43 @@
+id = "ui.sign-is-an-object"
+title = "Build a sign as a thing that hangs there"
+applies = ["graphic.sign"]
+stages = ["method"]
+weight = 3
+principle = "Decide first: who put it up, from which material, how it is fixed, whether it is painted, printed, cut out or lit, and from where it is read. Then draw the face."
+why = "Signs in games are often a picture on a board. Real ones have thickness, screws, a margin and a cable, and these tell which place it is."
+
+[generic]
+missing = "Who put it up, and how it was made and fixed."
+gives = "A wooden board with a centred picture, or pink neon letters."
+say = "Owner, material, fixing, printed or cut or lit, and the distance from which it is read."
+
+[check]
+ask = "Can you name its material, its fixing and the way the letters are made, and is it readable from where it matters?"
+by = "reader"
+view = "sign in the scene from the place where it is read, and from the side at close range"
+
+[[faults]]
+looks = "It looks like a picture glued onto a board."
+words = ["glued", "flat", "picture", "board", "sticker", "printed", "pasted", "fake", "signboard", "poster"]
+wrong = "A generated picture filling the whole face of a box."
+right = "Leave a margin. Give frame, face and letters their own thickness and shine, add fixing and a little droop, then place it."
+
+[[faults]]
+looks = "Nobody from this place would have put up that sign."
+words = ["new", "belong", "clean", "place", "modern", "fits", "old", "foreign"]
+wrong = "Finished on its own, in its own wood and colours."
+right = "Take material and age from the wall it hangs on, and one accent from its owner."
+
+[[evidence]]
+grade = "C"
+says = "A design studio's work for a department store: room numbers work like an address for finding a place."
+url = "https://www.pentagram.com/work/harrods"
+
+[[evidence]]
+grade = "C"
+says = "A property company's sign manual names material and fixings for its signs and asks that they can be read from the expected distance."
+url = "https://www.segro.com/media/cg1bzscs/segro-wayfinding-signage-manual-nov25.pdf"
+
+[[fits]]
+id = "space.visible-support"
+why = "A sign needs a bracket, chain or screw one can see."

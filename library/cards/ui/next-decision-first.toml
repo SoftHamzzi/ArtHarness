@@ -1,0 +1,39 @@
+id = "ui.next-decision-first"
+title = "Show what the next decision needs, hide the rest"
+applies = ["screen"]
+stages = ["method"]
+weight = 3
+principle = "Write the decision of this moment (heal, reload, run, buy) and the one value it needs. Give that value one place and one meaning. Everything else waits until asked."
+why = "Everything always visible means searching while something attacks. A bar that means two things is read wrong exactly when it matters."
+
+[generic]
+missing = "Which decision the player makes from it."
+gives = "Bars, a mini map and counters in all four corners."
+say = "The decision, the one value it needs, when it appears and when it goes."
+
+[check]
+ask = "In the most stressful moment, does each visible element serve the next decision, and has each exactly one meaning?"
+by = "reader"
+view = "screen shot of the most stressful second, elements numbered"
+
+[[faults]]
+looks = "Too much on the screen, I do not look at it at all."
+words = ["much", "cluttered", "clutter", "busy", "crowded", "overloaded", "everything", "small"]
+wrong = "Making a box for every value the game knows."
+right = "List decisions, not values. Show permanently only what is needed every few seconds, the rest when it changes or on a key."
+
+[[faults]]
+looks = "I thought this bar was my health."
+words = ["bar", "health", "hunger", "stamina", "mean", "means", "meaning", "confused", "which", "mixed"]
+wrong = "One bar or colour for two values."
+right = "One element per value. Different place and shape, not only another colour."
+
+[[evidence]]
+grade = "B"
+says = "The interface lead of an online shooter: a screen full of icons was hard to read at a glance, so each slot shows the equipped item and the rest is nested inside."
+url = "https://media.gdcvault.com/gdc2016/Presentations/Candland_David_Tenacious_Design_and.pdf"
+
+[[evidence]]
+grade = "A"
+says = "Shooter study: the best place for information changed with the task, no single display won everywhere."
+url = "https://www.csit.carleton.ca/~rteather/pdfs/Entertainment-Computing-HUDS.pdf"

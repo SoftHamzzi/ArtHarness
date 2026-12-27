@@ -1,0 +1,32 @@
+id = "process.picture-before-mesh"
+title = "Agree on one picture and one size before making anything"
+applies = ["any"]
+stages = ["brief"]
+weight = 3
+principle = "Show two or three pictures, let the person pick one, and write its size: longest side in cm, or pixels on the player's screen. Make nothing before that."
+why = "A picture is cheap to refuse and finished work is not. Without a chosen picture every later comment is about taste, and nobody can say what the result should be compared with."
+
+[generic]
+missing = "Which picture, and what in it must not be lost."
+gives = "The average of every picture the words fit."
+say = "The one chosen picture, its size (cm, or pixels on screen), and the thing in it they would be sad to lose."
+
+[check]
+ask = "Did the person choose this exact picture, and is its size written down (cm, or pixels on screen)?"
+by = "person"
+view = "the reference picture with its size next to it"
+
+[[faults]]
+looks = "It is well made, but it is not what I imagined."
+words = ["imagined", "wanted", "different", "direction", "dull", "boring"]
+wrong = "Building from a sentence, or from several pictures that disagree."
+right = "Go back to pictures: two or three clearly different options, one question (which one?), then build only that one."
+
+[[evidence]]
+grade = "B"
+says = "A weapon artist who worked on a strategy game: designs are often approved long before modelling starts, and each weapon opens with a blockout that settles the shape language."
+url = "https://80.lv/articles/creating-highly-detailed-weapons-for-games"
+
+[[fits]]
+id = "form.frozen-outline"
+why = "The chosen picture is the one whose outline gets frozen."

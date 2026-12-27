@@ -1,0 +1,40 @@
+id = "ui.contrast-on-worst-background"
+title = "Check contrast on the worst background"
+applies = ["screen", "graphic"]
+stages = ["finish"]
+weight = 2
+principle = "Measure text and symbols against the lightest, darkest and busiest picture they appear on. If one fails, put a calm area under them instead of outlining the letters more."
+why = "A display floats over a changing picture. What was readable over the dark hall disappears over the bright door."
+
+[check]
+ask = "Do text and icons reach the contrast below on the lightest, darkest and busiest frame?"
+by = "person"
+view = "three worst frames with the measured contrast ratio"
+
+[[faults]]
+looks = "The letters vanish on a bright wall."
+words = ["vanish", "letters", "contrast", "bright", "background", "faint", "pale", "buttons", "blends"]
+wrong = "Testing on one dark screen shot, or adding glow and shadow to letters."
+right = "A quiet half-dark plate behind the group, or a real gap in the art. Letters clearly lighter or darker than their button."
+
+[[values]]
+name = "contrast of normal text"
+min = 4.5
+unit = "to 1"
+source = 1
+
+[[values]]
+name = "contrast of large text"
+min = 3
+unit = "to 1"
+source = 1
+
+[[evidence]]
+grade = "A"
+says = "Web accessibility standard: text at least 4.5 to 1 against its background, large text 3 to 1. Made for web pages, a starting point for games."
+url = "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+
+[[evidence]]
+grade = "B"
+says = "The interface lead of a horror game: the inventory display floating in the world had to be tuned again for bright snow."
+url = "https://inventinginteractive.com/2013/07/10/interview-dino-ignacio-dead-space/"

@@ -1,0 +1,39 @@
+id = "fx.truthful-edge"
+title = "Let the visible edge be the real edge"
+applies = ["effect.burst.explosion", "effect.marker", "clip.body.attack"]
+stages = ["blockout"]
+weight = 3
+principle = "Draw the reach the rules use, seen from the player's height. Nothing outside it may look dangerous, and nothing dangerous-looking may stay when the danger is over."
+why = "Players learn distance from what they see. If a glow reaches further than the harm, or smoke stays after it, they learn the wrong distance and call the hit unfair."
+
+[generic]
+missing = "How far it really reaches and when it ends."
+gives = "A big glow, larger than the harm, that fades slowly."
+say = "The reach in metres, the moment it starts and ends, and what stays that is harmless."
+
+[check]
+ask = "Do the visible edge and the real reach agree on every side, and does the dangerous look end with the danger?"
+by = "reader"
+view = "game view with the real reach drawn as a line: at the start, during, and just after"
+
+[[faults]]
+looks = "I was hit although I stood outside it."
+words = ["unfair", "outside", "range", "radius", "distance", "hitbox", "reach", "edge"]
+wrong = "Making the picture by eye and the reach by number, and never laying one over the other."
+right = "Show the reach as a debug line while making it. Scale the core to that line, and let the soft fringe fade inside it."
+
+[[faults]]
+looks = "I cannot tell when it is safe again."
+words = ["safe", "over", "lingering", "still", "after", "residue", "ended"]
+wrong = "Letting glow, fire or smoke fade out slowly after the harm stopped."
+right = "Cut the bright, moving part at the moment the harm ends. What remains is dark, still and low, like soot or cooling pieces."
+
+[[evidence]]
+grade = "B"
+says = "The makers of a large online game: a big ground circle promises that an ability can be dodged more easily than is realistic, so effects should match the real hit area."
+url = "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+
+[[evidence]]
+grade = "B"
+says = "An action game team keeps loud effects for strong skills and lets weaker ones sink back, so that crowded fights stay readable."
+url = "https://news.blizzard.com/en-us/article/23746639/diablo-iv-quarterly-updatedecember-2021#DanielBriggs"

@@ -1,0 +1,39 @@
+id = "fx.cause-then-swap"
+title = "Show the cause, hide only the swap, leave a trace"
+applies = ["effect.change"]
+stages = ["method", "mid"]
+weight = 2
+principle = "When something appears or vanishes, show the cause first, cover only the one moment of exchange, and leave a small trace at the exact place."
+why = "A sudden arrival pulls the eye, a silent disappearance does not. Without a cause and a trace it reads as an error of the game."
+
+[generic]
+missing = "Why it appears or goes, and what stays behind."
+gives = "A flash and a ring of particles, then the thing is there."
+say = "The cause, the exact moment of exchange, and the trace that is left."
+
+[check]
+ask = "Can a viewer say what vanished or came, where, and what caused it, and is the cover gone right after the exchange?"
+by = "reader"
+view = "the clip at normal speed from the player's distance, then the frames around the exchange"
+
+[[faults]]
+looks = "It just pops in, like a bug."
+words = ["pops", "pop", "popping", "bug", "glitch", "suddenly", "teleport"]
+wrong = "Switching the object on or off in one frame."
+right = "Give it a visible start (it folds, burns, is pulled, is delivered), swap under the densest moment, then let the last bits fall at that place."
+
+[[faults]]
+looks = "There is so much smoke that I lost what was happening."
+words = ["smoke", "curtain", "lost", "covers", "hides", "who", "cloud"]
+wrong = "Covering the whole scene to hide the exchange."
+right = "Cover only the object, for the few frames of the exchange. Keep hands, faces and the way out visible."
+
+[[evidence]]
+grade = "A"
+says = "In search experiments a letter that appeared abruptly captured attention and was processed with an advantage over letters that came out of an existing shape. A laboratory task."
+url = "https://pubmed.ncbi.nlm.nih.gov/6238122/"
+
+[[evidence]]
+grade = "A"
+says = "Without attention people may not perceive objects at all; the study extends this to unexpected events in moving scenes. Read from the abstract."
+url = "https://pubmed.ncbi.nlm.nih.gov/10694957/"

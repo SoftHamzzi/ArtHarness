@@ -1,0 +1,28 @@
+id = "ui.menu-shows-state-and-way-back"
+title = "A menu shows where I am, what is set and the way back"
+applies = ["screen.menu"]
+stages = ["mid"]
+weight = 2
+principle = "On each page show at once: title, selected element, its present value, and the key that goes back. Selected and switched on look different."
+why = "Someone in a menu wants to get out of it soon. If selection, state and way back are not visible, they try, and change what they did not want to change."
+
+[check]
+ask = "In a still, can you name the page, the selected element, its value and the key to go back?"
+by = "reader"
+view = "still of every page with one selected and one switched-on element"
+
+[[faults]]
+looks = "I do not know what is selected or whether it is on."
+words = ["selected", "selection", "highlighted", "active", "toggle", "state", "which", "back", "stuck"]
+wrong = "One brighter colour for selected, active and hovered."
+right = "Selected: frame or arrow. Switched on: filled mark with a word. Hovered: slightly lighter. Test all three together."
+
+[[evidence]]
+grade = "C"
+says = "Console maker's guideline: focus moves in a predictable, logical order, and the ways to select and go back stay the same on every screen."
+url = "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/112"
+
+[[evidence]]
+grade = "C"
+says = "A design system's guideline: a switch acts at once, and in its default size it carries a text that says its state."
+url = "https://carbondesignsystem.com/components/toggle/usage/"

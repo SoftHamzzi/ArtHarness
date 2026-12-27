@@ -1,0 +1,36 @@
+id = "form.one-odd-proportion"
+title = "Exaggerate one proportion, the one that carries the job"
+applies = ["prop", "character"]
+stages = ["blockout"]
+weight = 2
+principle = "Compare with the real thing, then push exactly one proportion clearly: the part that shows what it does. Keep the others close to real."
+why = "Copying all measures gives a correct but forgettable object. Pushing everything gives a toy. One clear choice is what people remember and recognise from far away."
+
+[moves]
+proportion = 0
+
+[generic]
+missing = "Which part may be too big, too long or too thin."
+gives = "Average measures, or everything round and thick."
+say = "The one part to exaggerate, how much, and why it is that one."
+
+[check]
+ask = "Beside the real thing, can you name the one part that was enlarged or shrunk, and is it the part that matters?"
+by = "reader"
+view = "black outline next to the outline of the real thing at the same height"
+
+[[faults]]
+looks = "It is correct but boring. I would not remember it."
+words = ["boring", "dull", "forgettable", "plain", "ordinary", "bland", "character", "charm"]
+wrong = "Copying the reference measure by measure, or adding small details to make it interesting."
+right = "Pick the part that does the work and try it at three sizes. Choose with the person, then calm the rest."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a team shooter designed each class with its own body proportions and outline, so that players can identify it quickly. Pushing just one proportion is our inference."
+url = "https://cdn.cloudflare.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a dark puzzle game exaggerate a feature, such as a teacher's long neck, or start from how the enemy works; one of the two dominates the design."
+url = "https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst"

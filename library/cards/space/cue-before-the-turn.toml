@@ -1,0 +1,33 @@
+id = "space.cue-before-the-turn"
+title = "Put the sign or landmark before the choice"
+applies = ["place", "graphic.sign"]
+stages = ["blockout"]
+weight = 3
+principle = "Walk the way backwards from the goal. At every fork place something visible before one has to turn: light, an opening, a sign or a landmark that is unique."
+why = "A sign behind the fork comes too late, and three equal doors are a guess. People need the reason to turn while they can still choose."
+
+[generic]
+missing = "What the player sees at each fork."
+gives = "Equal doors with a glowing arrow."
+say = "For every fork, what is seen three steps before, and what makes this place different from the last."
+
+[check]
+ask = "From each point of choice, can someone new say where the goal lies, without a marker on the screen?"
+by = "reader"
+view = "view from three steps before every fork, at walking height"
+
+[[faults]]
+looks = "I always get lost, everything looks the same."
+words = ["lost", "lose", "where", "direction", "navigate", "confusing", "maze", "same", "find", "way"]
+wrong = "Adding arrows or a screen marker after the level is finished."
+right = "Make each fork different first: light on the right way, one landmark visible from afar, then a sign before the turn."
+
+[[evidence]]
+grade = "A"
+says = "In real buildings with signs, people walked about 13 percent faster, with half the wrong turns, than without. Signs did not make a complicated plan simple."
+url = "https://journals.sagepub.com/doi/abs/10.1177/0013916591235002"
+
+[[evidence]]
+grade = "B"
+says = "A level designer shows how openings, light and framing pull players along without words."
+url = "https://media.gdcvault.com/gdc2018/presentations/DShaver_Invisible_Intuition_GDC2018.pdf"

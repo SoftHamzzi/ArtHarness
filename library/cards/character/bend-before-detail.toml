@@ -1,0 +1,28 @@
+id = "character.bend-before-detail"
+title = "Bend the grey body before adding detail"
+applies = ["character"]
+stages = ["mid"]
+weight = 3
+principle = "Put the grey body into its four most extreme poses. Repair shape and edge loops at shoulders, hips, elbows and knees until the volume holds. Detail comes after."
+why = "A body that looks good standing can collapse when it moves. Every detail made before that is made again."
+
+[check]
+ask = "In the most extreme poses, do shoulders, hips, elbows and knees keep their thickness without pinching?"
+by = "reader"
+view = "the four most extreme poses in grey, from front and side"
+
+[[faults]]
+looks = "The arm collapses like a paper tube when it bends."
+words = ["bend", "bends", "collapse", "pinch", "elbow", "knee", "shoulder", "twisted", "deform", "tube"]
+wrong = "Finishing sculpt and texture in the standing pose first."
+right = "Pose early. Add loops around the joint, more on the outside of the bend, and place the joint inside the volume."
+
+[[evidence]]
+grade = "C"
+says = "The tool's manual puts a clean new surface with chosen edge flow between sculpting and animation."
+url = "https://docs.blender.org/manual/en/5.3/modeling/meshes/retopology.html"
+
+[[evidence]]
+grade = "A"
+says = "A benchmark of model agents counts broken topology and missing usable structure as failures of their own, separate from how the picture looks."
+url = "https://arxiv.org/html/2612.19785"

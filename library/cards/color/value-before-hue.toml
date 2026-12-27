@@ -1,0 +1,37 @@
+id = "color.value-before-hue"
+title = "Get it to work in grey before choosing colours"
+applies = ["place", "prop", "character", "screen", "graphic"]
+stages = ["mid"]
+weight = 3
+principle = "Turn the picture grey. The thing that matters needs the strongest difference between light and dark, its surroundings the smallest. Only then choose colours."
+why = "The eye finds edges and shapes by light and dark. Different colours of equal lightness melt together, above all in the dark, at a distance and for colour-blind players."
+
+[moves]
+contrast = 0
+
+[check]
+ask = "In the grey picture at play size, is the thing that matters found first, and do important edges stay visible?"
+by = "reader"
+view = "game picture in grey, normal size and shrunk to a quarter"
+
+[[faults]]
+looks = "I cannot see it, although the colour is different."
+words = ["see", "visible", "blends", "lost", "dark", "hidden", "disappears", "muddy", "unclear", "camouflage"]
+wrong = "Making it more saturated."
+right = "Keep the hue and change the lightness, of the thing or the area behind it. Check again in grey."
+
+[[faults]]
+looks = "Everything is the same grey-brown."
+words = ["muddy", "grey", "brown", "flat", "dull", "monotone", "samey"]
+wrong = "Middle lightness for all materials."
+right = "Give large areas three clearly different steps: dark, middle, light. Put the smallest step on the thing that matters."
+
+[[evidence]]
+grade = "A"
+says = "Thresholds for seeing striped patterns depend on their contrast and on how fine the stripes are. Measured with gratings, not with game scenes."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC1351748/"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a co-op shooter show an early dark scene with too many areas of contrast, simplified its light, and set light fog behind dark figures."
+url = "https://cdn.fastly.steamstatic.com/apps/valve/2008/MIGS08_ConnectingVisualsToGameplay.pdf"

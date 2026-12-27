@@ -1,0 +1,28 @@
+id = "ui.real-words-in-layers"
+title = "Set real text in a layer, never inside the picture"
+applies = ["graphic", "screen"]
+stages = ["method"]
+weight = 2
+principle = "Keep picture, frame, symbol and text as separate layers. Set text with a real font from the final list, leave room for the longest language, and proofread it."
+why = "Text painted into a generated picture has wrong letters, cannot be translated, and has to be drawn again for each change."
+
+[check]
+ask = "Is every word a real font in its own layer, spelled right, with the longest translation still fitting?"
+by = "reader"
+view = "layer list, plus the version with the longest text"
+
+[[faults]]
+looks = "The letters are nonsense."
+words = ["letters", "nonsense", "gibberish", "spelling", "text", "misspelled", "wrong", "words", "garbled"]
+wrong = "Letting an image model draw the finished sign or card with text."
+right = "Use the picture only as background without letters. Set text on top, then give it wear with the same mask as the board."
+
+[[evidence]]
+grade = "A"
+says = "A study on pictures with text: image models can write wrong or unreadable letters; a model that first plans where each letter goes did better."
+url = "https://arxiv.org/html/2305.10855#A17"
+
+[[evidence]]
+grade = "B"
+says = "The interface lead of an online shooter advises about 40 percent extra space for text, because languages differ in length."
+url = "https://media.gdcvault.com/gdc2016/Presentations/Candland_David_Tenacious_Design_and.pdf"

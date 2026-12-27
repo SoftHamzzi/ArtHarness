@@ -1,0 +1,46 @@
+id = "form.identify-without-the-front"
+title = "Keep the figure recognisable from the side and back"
+applies = ["character"]
+stages = ["blockout", "cohesion"]
+weight = 2
+principle = "Judge side and back views at the real playing distance and in the dim spots. Put identity into outline, posture and broad values, not only into the front."
+why = "Players mostly see others from odd angles and far away. There the face and fine marks are gone; only the large shape and its contrast with the background are left."
+
+[moves]
+detail = 0
+
+[generic]
+missing = "What tells it apart when the front is not visible."
+gives = "A rich front face over a back that could be anyone."
+say = "What identifies it from the side and from behind, at the distance of play."
+
+[check]
+ask = "In a side or rear frame at play distance, can someone pick this figure out from plausible others?"
+by = "person"
+view = "lowest quality setting, side and back at play distance, among similar figures"
+
+[[faults]]
+looks = "I can see something, but not what it is."
+words = ["something", "what", "see", "shape", "dark", "vanishes", "dot", "glow", "unclear"]
+wrong = "Raising the brightness of a small face while body and back melt into the dark."
+right = "Compare the back against the local background first. Widen or break the outline, lift contrast behind it, and only then add light to the face."
+
+[[faults]]
+looks = "From behind it is just a man in a suit."
+words = ["behind", "back", "rear", "side", "profile", "anyone", "suit", "same"]
+wrong = "Putting all the character into the front and drawing the back as a default body."
+right = "Draw the back and side with the head hidden and give them one mass, lean or gap that only this figure has."
+
+[[evidence]]
+grade = "B"
+says = "In one co-op shooter testers could not see enemies at mid and far range in dim areas and were mobbed; light-coloured fog made them visible."
+url = "https://www.l4d.com/blog/post.php?id=2129"
+
+[[evidence]]
+grade = "A"
+says = "When other shapes stand close, people can detect something off-centre and still not identify it. Laboratory letters; it gives no game distance."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC7804496"
+
+[[fits]]
+id = "character.garment-changes-body-outline"
+why = "A garment shape is one of the few things the back view keeps."

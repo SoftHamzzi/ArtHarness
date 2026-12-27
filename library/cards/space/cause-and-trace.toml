@@ -1,0 +1,29 @@
+id = "space.cause-and-trace"
+title = "Tell a story by a cause and what it left"
+applies = ["place"]
+serves = ["tell", "threaten"]
+stages = ["mid"]
+weight = 2
+principle = "Choose one event. Show its cause, what it changed, and what people did afterwards, at three places one passes in this order. Leave the middle to be guessed."
+why = "Skulls, blood and notes only say that something bad happened. Traces that fit together let the player find it out alone."
+
+[generic]
+missing = "What happened before the player came."
+gives = "Blood, notes and candles."
+say = "One event, its cause, its trace, and what somebody did about it."
+
+[check]
+ask = "Can someone new tell from pictures only what happened, in which order, without a text?"
+by = "reader"
+view = "three stills in walking order"
+
+[[faults]]
+looks = "It is only decoration, it tells me nothing."
+words = ["story", "decoration", "tells", "meaning", "meaningless", "lore", "blood", "skulls", "notes", "cliche"]
+wrong = "Adding horror props or letters to read."
+right = "Remove the props. Make one change that costs somebody effort: a barricade from inside, a bed moved, a path worn into the dust."
+
+[[evidence]]
+grade = "B"
+says = "Two designers describe spaces in which players put cause and result together themselves."
+url = "https://www.worch.com/files/gdc/What_Happened_Here_Web.txt"

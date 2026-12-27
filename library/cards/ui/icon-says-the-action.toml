@@ -1,0 +1,33 @@
+id = "ui.icon-says-the-action"
+title = "An icon shows what will happen"
+applies = ["graphic.icon", "screen.hud"]
+stages = ["mid"]
+weight = 2
+principle = "Draw the thing or its change as concretely as it can be at small size. Only well-known signs may be abstract. Test without a label, then add the word where a mistake is costly."
+why = "An abstract sign has to be learned. While learning, players guess, and a pretty sign with the wrong guess is worse than a word."
+
+[generic]
+missing = "The action it stands for."
+gives = "A thin line symbol, or a glossy object with a glow."
+say = "The action, the moment that shows it, and the word if a mistake is costly."
+
+[check]
+ask = "Shown without its label, do new people name the right action, not only the object?"
+by = "person"
+view = "icons at real size without labels, shown to someone new"
+
+[[faults]]
+looks = "I do not know what this symbol means."
+words = ["symbol", "icon", "means", "mean", "meaning", "understand", "unclear", "abstract", "guess"]
+wrong = "Choosing an elegant symbol and explaining it in a tooltip."
+right = "Show the typical moment: hand and slot, bottle and drop. For unusual actions add a word."
+
+[[evidence]]
+grade = "A"
+says = "Symbols were rated for concreteness, complexity, meaningfulness, familiarity and closeness of meaning. How concrete and how complex they are were unrelated; the other ratings go together."
+url = "https://eprints.bournemouth.ac.uk/10165/1/Measuring_symbol_and_icon_characteristics_mcdougall__curry_%26_debruijn_1999.pdf"
+
+[[evidence]]
+grade = "A"
+says = "30 people learned icons: how close the picture is to its meaning was crucial at first, familiarity was important later."
+url = "https://journals.sagepub.com/doi/10.1518/001872007X200102"

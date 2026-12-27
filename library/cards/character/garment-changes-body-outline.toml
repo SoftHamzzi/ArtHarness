@@ -1,0 +1,42 @@
+id = "character.garment-changes-body-outline"
+title = "Give the clothes one shape that tells this body apart"
+applies = ["character.person", "character.objecthead", "character.wear"]
+stages = ["blockout"]
+weight = 2
+principle = "Choose one large garment mass or posture that follows how the body is used: a shoulder, hem, sleeve or cloak. Keep the rest plain, and simpler the busier the head."
+why = "With the face hidden or unusual, outline and posture carry identity. Badges and fabric texture vanish at a distance."
+
+[moves]
+proportion = 0
+
+[generic]
+missing = "Which part of the clothes or posture is this character's own."
+gives = "A regular suit or jacket on a mannequin stance."
+say = "The one garment shape or posture, why the body needs it, and what stays plain."
+
+[check]
+ask = "With the head painted out, can you tell this body from an ordinary worker beside it?"
+by = "reader"
+view = "black side silhouettes, both at the same height, head, face and props hidden"
+
+[[faults]]
+looks = "That jacket could be on anybody."
+words = ["jacket", "clothes", "outfit", "suit", "anybody", "ordinary", "mannequin", "plain"]
+wrong = "Dressing a standard body in a standard uniform and adding badge, tie or texture."
+right = "Hide the head and compare with a plain worker. Change one large shape or how the body stands until they differ, then add trim."
+
+[[faults]]
+looks = "The clothes and the head both shout."
+words = ["busy", "crowded", "layers", "ornaments", "chains", "overdesigned", "competing"]
+wrong = "Layered ornaments under a head that is already complicated."
+right = "Let one lead: simple clothes under a busy head, deliberate tailoring under a plain, tight one."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a team shooter shaped body proportions, shoes, hats and folds so that each class had its own outline, and inner folds supported it."
+url = "https://cdn.cloudflare.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf"
+
+[[evidence]]
+grade = "C"
+says = "An illustrator decides first whether head or outfit leads: simpler clothes under large, busy heads such as a traffic light, a jacket or suit with a compact head such as a camera."
+url = "https://www.lemon8-app.com/@momotare0913/7473339049814966790?region=jp"

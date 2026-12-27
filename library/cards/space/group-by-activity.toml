@@ -1,0 +1,39 @@
+id = "space.group-by-activity"
+title = "Furnish by what people do there, in groups"
+applies = ["place"]
+stages = ["method", "mid"]
+weight = 3
+principle = "Write who does what here. For each activity put together the thing, its light, its support and the way to it. Leave empty floor between groups."
+why = "A place is remembered by what happened there. One of each piece along the walls is a shop catalogue, with nothing to look at first and no reason to go anywhere."
+
+[generic]
+missing = "Who does what in it, and what was just happening."
+gives = "One bed, one table, one lamp, evenly along the walls."
+say = "Two or three activities, the things each one needs, and the floor that stays empty."
+
+[check]
+ask = "Can you name the activity of each group, and is there clearly empty space between the groups?"
+by = "reader"
+view = "room from above and from the door, groups circled"
+
+[[faults]]
+looks = "The room feels empty, just furniture along the walls."
+words = ["empty", "bare", "bland", "lifeless", "soulless", "furniture", "walls", "nothing", "boring", "sterile"]
+wrong = "One of each kind, evenly spread, at the same distance."
+right = "Two or three groups of different size: a large one that is used now, a small one, one that was left. Put the rest away."
+
+[[faults]]
+looks = "Things lie around for no reason."
+words = ["random", "scattered", "clutter", "messy", "props", "around", "reason", "lonely"]
+wrong = "Scattering small things until the floor is full."
+right = "Attach each thing to a person and an action. A lamp stands by the chair someone reads in, never alone in the middle."
+
+[[evidence]]
+grade = "B"
+says = "Two designers explain how objects in relation tell what happened, and players put the story together themselves."
+url = "https://www.worch.com/files/gdc/What_Happened_Here_Web.txt"
+
+[[evidence]]
+grade = "A"
+says = "In ratings of one drawn living room, the amount of furniture changed how organised and how large it seemed; the arrangement had no significant effect there."
+url = "https://journals.sagepub.com/doi/10.1177/001872088202400511"

@@ -1,0 +1,85 @@
+# Translator: what a person without design training may mean by a word.
+# A reading is a question to put to them, never an answer. Every word needs readings of at least two different kinds,
+# because the obvious one is often wrong: "plastic" can mean an even soft shine, and can also mean "nothing in it was chosen".
+# kind: look = one design variable (with variable and step), made = the generic look of unguided work, feeling = a mood or memory.
+
+[[word]]
+words = ["metal", "metallic", "steel", "iron", "tinny"]
+readings = [
+  { kind = "look", plain = "small, hard, bright shine", variable = "highlight", step = 2 },
+  { kind = "look", plain = "cold colours", variable = "warmth", step = -2 },
+  { kind = "feeling", plain = "it feels cold and unfriendly" },
+]
+
+[[word]]
+words = ["cheap", "amateur", "beginner", "unfinished"]
+readings = [
+  { kind = "made", plain = "nobody decided what matters in it" },
+  { kind = "look", plain = "the corners are thin and sharp like paper", variable = "edge", step = -2 },
+  { kind = "look", plain = "all parts are the same size", variable = "dominance", step = -2 },
+]
+
+[[word]]
+words = ["generic", "ai", "soulless", "bland", "boring", "plastic"]
+readings = [
+  { kind = "made", plain = "it could be from anyone, nothing in it was chosen" },
+  { kind = "look", plain = "everything has the same soft shine", variable = "highlight", step = -1 },
+  { kind = "look", plain = "nothing stands out from the rest", variable = "contrast", step = -2 },
+]
+
+[[word]]
+words = ["cute", "adorable", "charming"]
+readings = [
+  { kind = "look", plain = "a big head or main part on a small body", variable = "proportion", step = 2 },
+  { kind = "look", plain = "round, soft edges", variable = "edge", step = 2 },
+  { kind = "feeling", plain = "it reminds them of something from their childhood" },
+]
+
+[[word]]
+words = ["heavy", "solid", "sturdy", "chunky"]
+readings = [
+  { kind = "look", plain = "wide edges, thick parts", variable = "edge", step = 2 },
+  { kind = "look", plain = "it moves slowly and stops late", variable = "weight", step = 2 },
+  { kind = "feeling", plain = "it feels trustworthy" },
+]
+
+[[word]]
+words = ["premium", "expensive", "luxury", "elegant"]
+readings = [
+  { kind = "look", plain = "few details and a lot of calm surface", variable = "detail", step = -2 },
+  { kind = "look", plain = "small, controlled highlights", variable = "highlight", step = 1 },
+  { kind = "feeling", plain = "it looks as if someone took great care" },
+]
+
+[[word]]
+words = ["cozy", "cosy", "warm", "homely"]
+readings = [
+  { kind = "look", plain = "warm colours", variable = "warmth", step = 2 },
+  { kind = "look", plain = "things stand close together", variable = "space", step = -2 },
+  { kind = "feeling", plain = "it reminds them of a certain place" },
+]
+
+[[word]]
+words = ["clean", "simple", "minimal"]
+readings = [
+  { kind = "look", plain = "few details", variable = "detail", step = -2 },
+  { kind = "look", plain = "no dirt or scratches", variable = "wear", step = -2 },
+  { kind = "look", plain = "a lot of empty space", variable = "space", step = 2 },
+  { kind = "feeling", plain = "they can see at once what to do" },
+]
+
+[[word]]
+words = ["lifeless", "dead", "stiff", "flat"]
+readings = [
+  { kind = "look", plain = "light comes from everywhere, so the shape does not show", variable = "light", step = -2 },
+  { kind = "look", plain = "it does not move like a living thing", variable = "liveliness", step = -2 },
+  { kind = "made", plain = "nothing in it was chosen by someone" },
+]
+
+[[word]]
+words = ["scary", "creepy", "eerie"]
+readings = [
+  { kind = "look", plain = "light from one side, the rest dark", variable = "light", step = 2 },
+  { kind = "look", plain = "a lot of empty space around one thing", variable = "space", step = 2 },
+  { kind = "feeling", plain = "something normal that is slightly wrong" },
+]

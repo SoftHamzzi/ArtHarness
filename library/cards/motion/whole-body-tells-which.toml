@@ -1,0 +1,37 @@
+id = "motion.whole-body-tells-which"
+title = "Tell attacks apart by the whole body, not the hand"
+applies = ["clip.body.attack"]
+stages = ["blockout"]
+weight = 2
+principle = "Give each attack its own body outline in the wind-up: lean, head, shoulders and feet turn to where it will go. No two attacks share a wind-up unless a feint is wanted."
+why = "We read intent from head and trunk before the hand moves. From some metres away, in the dark or beside others, only the large outline is left."
+
+[moves]
+liveliness = 0
+
+[check]
+ask = "Shown only the black outlines of the wind-ups, can someone new tell which attack each one is and its direction?"
+by = "reader"
+view = "the wind-up pose of every attack as black outlines from the player's distance"
+
+[[faults]]
+looks = "All its attacks look the same until they hit."
+words = ["same", "attacks", "similar", "identical", "guess", "which", "confusing"]
+wrong = "One idle pose, with only the arm or a coloured glow changed."
+right = "Change the large shape: crouched against stretched, turned left against right, head low against high. Then add hand and face."
+
+[[faults]]
+looks = "It waves and twitches, so nothing seems to be a warning."
+words = ["twitch", "twitching", "wobble", "waving", "noise", "idle", "restless"]
+wrong = "Constant random movement on every limb to look alive."
+right = "Let it move with a purpose or stand still. Stillness before the attack makes the wind-up visible."
+
+[[evidence]]
+grade = "A"
+says = "People could predict where a dart lands from film of the throw; seeing head and trunk with the arm helped. Better for their own throws only in later trials."
+url = "https://www.bas.uni-muenchen.de/~jmh/lehre/sem/ws0708/venice07/hoolevenice07/knoblichflach_psycholsci_12_2001.pdf"
+
+[[evidence]]
+grade = "B"
+says = "A co-op shooter gives its bosses their own sounds, such as distant footsteps or sobbing, that announce them before they are seen. An outline per attack is our inference."
+url = "https://cdn.fastly.steamstatic.com/apps/valve/2009/GDC2009_ReplayableCooperativeGameDesign_Left4Dead.pdf"

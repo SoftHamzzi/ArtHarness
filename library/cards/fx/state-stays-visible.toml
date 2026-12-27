@@ -1,0 +1,28 @@
+id = "fx.state-stays-visible"
+title = "Show a lasting state on the thing itself"
+applies = ["effect.change", "effect.electric"]
+stages = ["method"]
+weight = 2
+principle = "If something stays changed (on, broken, locked, empty), change the object for as long as the state lasts. The flash only marks the moment of change."
+why = "People looking elsewhere miss even large short events. Somebody who arrives late, or was busy, can only read what is still there."
+
+[check]
+ask = "In a still picture taken long after the change, can you tell the new state from the old one?"
+by = "reader"
+view = "two still pictures: before, and ten seconds after the change"
+
+[[faults]]
+looks = "I missed it, and now I cannot tell whether it is on."
+words = ["missed", "late", "state", "status", "unsure", "changed", "off"]
+wrong = "Putting all the information in one flash."
+right = "Leave a steady sign on the object: lamp out, lever down, panel hanging open, cracked surface. Keep the flash short and small."
+
+[[evidence]]
+grade = "A"
+says = "Without attention people may not perceive even objects and events in front of them. Read from the abstract."
+url = "https://pubmed.ncbi.nlm.nih.gov/10694957/"
+
+[[evidence]]
+grade = "A"
+says = "In a shooter study, information shown on the thing in use helped for some tasks, such as ammunition on the weapon. Not the best place for every kind of information."
+url = "https://www.csit.carleton.ca/~rteather/pdfs/Entertainment-Computing-HUDS.pdf"

@@ -1,0 +1,27 @@
+id = "process.judge-in-place"
+title = "Look at it in its real place while it is still grey"
+applies = ["prop", "graphic", "character.creature", "place.kit", "effect"]
+stages = ["blockout"]
+weight = 3
+principle = "Put the grey version where it will be used: next to the player, in the hand, on that wall, at that distance and in that light. Decide size and shape there."
+why = "Alone on a grey background everything looks fine. Size, readability and disturbance only show between the neighbours, and there they are still cheap to change."
+
+[check]
+ask = "Is there a picture from the player's camera with the grey piece in its place next to a person or hand?"
+by = "reader"
+view = "player's camera, normal field of view, grey piece in the real scene"
+
+[[faults]]
+looks = "It looked good in the picture but wrong in the game."
+words = ["game", "place", "wrong", "scene", "bigger", "smaller", "size", "scale", "huge", "tiny", "there"]
+wrong = "Judging turntables and close-ups on an empty background."
+right = "Bring a grey block into the scene first. Compare three sizes next to a person, choose one, then model."
+
+[[evidence]]
+grade = "B"
+says = "A level designer has players test simple block spaces and changes the layout there, again and again, before the art is made."
+url = "https://media.gdcvault.com/gdc2018/presentations/DShaver_Invisible_Intuition_GDC2018.pdf"
+
+[[fits]]
+id = "fx.pack-fits-in-place"
+why = "The same test for ready-made pieces."

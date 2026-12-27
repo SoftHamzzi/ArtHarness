@@ -1,0 +1,53 @@
+id = "character.role-becomes-habit"
+title = "Show the job as a habit and its result, not as a costume"
+applies = ["character"]
+stages = ["brief", "blockout"]
+weight = 3
+principle = "Write what this character keeps trying to put right, show it as a repeated action with a visible result, and draw what they do when refused."
+why = "Suit, badge and a screen with a list name a job, but anyone can wear them. What is done again and again, and what it leaves behind, makes one individual."
+
+[moves]
+liveliness = 0
+
+[generic]
+missing = "What the character does about the job, again and again."
+gives = "A person in work clothes with a badge or a screen, standing."
+say = "What they keep putting right, the action, its visible result, and what they do when refused."
+
+[check]
+ask = "From two unlabelled clips, can someone new say what this character repeatedly tries to put right?"
+by = "person"
+view = "two clips without labels: normal work and an interruption"
+
+[[faults]]
+looks = "It is a person in a costume. I only know the job from the badge."
+words = ["costume", "badge", "suit", "uniform", "job", "office", "worker", "person"]
+wrong = "Saying the job with clothes, a title and a list on a screen, over an unchanged idle."
+right = "Hide badge and screen. Act the job as a repeated action whose result stays in the scene: a chair put back, a paper stamped."
+
+[[faults]]
+looks = "It is covered in gadgets, and I still do not know what it does."
+words = ["covered", "equipment", "tray", "gadgets", "screens", "cluttered", "devices"]
+wrong = "Adding trays, lights and panels to explain what the character does."
+right = "Test the action without the displays. Bring back only the one cue that shows which act is meant."
+
+[[faults]]
+looks = "It has one expression in every picture."
+words = ["expression", "personality", "soulless", "same", "emotion", "flat", "lifeless"]
+wrong = "Changing only an icon or a colour between states."
+right = "Keep the object. Change pose, distance, hold and release on one clear action, for success and for refusal."
+
+[[evidence]]
+grade = "B"
+says = "The maker of a story game kept a whip from an earlier animal-tamer idea for a manager enemy and rewrote a ruler's design after its dialogue made it funny."
+url = "https://toby.fangamer.com/interviews/chapter2_concept"
+
+[[evidence]]
+grade = "B"
+says = "A TV series press kit sets apart a guardian who steps in, a chaos virus with changing mood masks and a virus built to take over."
+url = "http://www.inwap.com/mf/reboot/alliance/Details.html"
+
+[[evidence]]
+grade = "B"
+says = "A cinema campaign shows film piracy as a camera-headed man in a black suit who is caught by a lamp-headed man. Showing the job as a repeated habit is our inference."
+url = "https://www.advertimes.com/20260901/article556080"

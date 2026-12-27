@@ -1,0 +1,42 @@
+id = "fx.five-moments"
+title = "Plan five moments, each layer with its own end"
+applies = ["effect"]
+stages = ["method"]
+weight = 3
+principle = "Draw before, first frame, peak, fall and last trace, each with its time in milliseconds. Give size, brightness and opacity separate curves, and let each layer end at its own time."
+why = "Real events do not grow and fade as one thing. The flash is over while pieces still fly, and dust stays after them. That order tells the eye what happened."
+
+[moves]
+weight = 0
+
+[generic]
+missing = "What happens first, what is the peak, and what stays."
+gives = "Everything appears at once, swells and fades together."
+say = "Five moments with their times: before, first frame, peak, fall, last trace."
+
+[check]
+ask = "In the strip, do the parts peak and end at different times, and is the first frame already clear?"
+by = "reader"
+view = "five frames in a row with their times, then the clip at normal speed"
+
+[[faults]]
+looks = "It just puffs up and fades away. It feels weak and soft."
+words = ["puff", "weak", "soft", "fades", "fade", "blob", "mushy", "limp", "slow"]
+wrong = "One curve moves size, brightness and opacity together, from zero to full to zero."
+right = "Start near full size in the first frames, let the bright part end first, let the body slow down and thin out, and let the heavy bits land last."
+
+[[faults]]
+looks = "It is over before I see it, or it hangs around forever."
+words = ["short", "long", "lingers", "forever", "quick", "missed"]
+wrong = "Choosing one length for the whole effect."
+right = "Keep the part with the news as long as the player needs it, and cut the decoration behind it. Test at normal speed, not in slow motion."
+
+[[evidence]]
+grade = "B"
+says = "An effects lead on a shooter (Gears of War 4) plans an effect as key poses with timing, uses slow-motion film to study structure, and sees the energy of real fire at normal speed."
+url = "https://media.gdcvault.com/gdc2018/presentations/Lyndon_Michael_ZipThwackPing.pdf"
+
+[[evidence]]
+grade = "B"
+says = "Slides of two effects artists (Riot, Blizzard) draw effects as intensity over time: a missile stays level, an explosion drops, a blinking light spikes. The five moments are our own cut."
+url = "https://media.gdcvault.com/gdc2017/Presentations/Chamberlin_Keyser_ArtisticPrinciplesVFX.pdf"

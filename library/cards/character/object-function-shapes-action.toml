@@ -1,0 +1,46 @@
+id = "character.object-function-shapes-action"
+title = "Make the head change what the character can do"
+applies = ["character.objecthead"]
+stages = ["brief"]
+weight = 3
+principle = "Choose an object whose own function makes an action possible or harder. Draw that action with the head doing the work, and what others do about it."
+why = "An object brings what people know it does. If the story never uses that, it is a hat: swap it for a box and nothing changes."
+
+[moves]
+proportion = 0
+
+[generic]
+missing = "What this object lets the character do, or stops them doing."
+gives = "An ordinary body with a television or lamp set on the neck."
+say = "The object, the one thing only it can do or ruins, and how others react to that."
+
+[check]
+ask = "In an uncaptioned contact pose, can you point to the part of the head that makes this action possible or harder?"
+by = "reader"
+view = "three-quarter grey pose at the moment of contact, no caption"
+
+[[faults]]
+looks = "That move would work on any monster."
+words = ["any", "monster", "generic", "swap", "head", "gimmick", "decoration", "boring"]
+wrong = "Choosing the head for its look, then giving it a stock attack or a stock job."
+right = "Replace the head with a plain box in the list of moves. If nothing changes, pick a function or a flaw the box cannot have."
+
+[[faults]]
+looks = "It is a normal person with a thing for a head."
+words = ["normal", "person", "object", "tv", "lamp", "camera", "hat", "costume"]
+wrong = "Writing the job or the theme on a stock head instead of using what the object does."
+right = "List what the object does, breaks and attracts. Pick one and draw an encounter that only this head can have."
+
+[[evidence]]
+grade = "B"
+says = "A maker of animated films began with an axe for a face, then drew encounters that used it, such as climbing a wall with the head. One artist's method."
+url = "https://new-new.jp/en/journals/interview-with-kaneko-isaku-one-of-the-first-selected-artists-of-the-new-new-project"
+
+[[evidence]]
+grade = "B"
+says = "The same artist's exhibition text: a magnifying-glass person burns a photo by accident, and others plan to use his convex lens."
+url = "https://www.tamabi.ac.jp/topics/joshuten/2022"
+
+[[fits]]
+id = "form.one-odd-proportion"
+why = "The part of the head that changes the action is the one to push."

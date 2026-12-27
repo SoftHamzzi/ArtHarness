@@ -1,0 +1,18 @@
+# Facts about this project. No taste here (that is taste.jsonl, written by taste.py) and no general rules (those are cards).
+
+name = ""
+language = ""        # the language you use with the person
+engine = ""          # "" = none
+play_view = ""       # how players see things: camera, distance, screen size
+decides = ""         # who says that a piece is finished
+
+[budget]             # only numbers the person or the engine team gave
+# "prop.handheld" = "3000 triangles, one 1024 texture"
+
+[limits]
+cards_per_stop = 3        # full cards printed at once
+rounds_per_method = 2     # failed rounds before the method must change
+
+# Own numbers in place of a card's starting value: "<card id>.<value name>" = { min = ..., max = ... }
+[values]
+# "form.hand-scale.grip-thickness" = { min = 4.0, max = 6.0 }

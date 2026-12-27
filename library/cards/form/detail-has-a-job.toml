@@ -1,0 +1,35 @@
+id = "form.detail-has-a-job"
+title = "Every screw, seam and vent does something"
+applies = ["prop.handheld", "prop.weapon", "prop.machine", "prop.furniture"]
+stages = ["mid"]
+weight = 2
+principle = "Add a detail only if you can say what it does: hold, open, cool, grip, show, protect. Put it where that job needs it."
+why = "Real objects pay for every part, so people have never seen details without a reason. Random ones look invented even to someone who cannot explain it."
+
+[moves]
+detail = 0
+
+[generic]
+missing = "What each detail is for."
+gives = "Bolts, vents and lines scattered to look technical."
+say = "Three to five jobs (power, switch, opening, grip) and the detail each one gets. Nothing else."
+
+[check]
+ask = "Point at any five details: does each have a job, and is it where that job needs it?"
+by = "reader"
+view = "a grey close-up of the busiest side"
+
+[[faults]]
+looks = "Bolts and vents everywhere, but it would never work."
+words = ["fake", "random", "greeble", "pointless", "unbelievable", "cheap", "generated", "ai", "nonsense"]
+wrong = "Scattering bolts, lines and panels to fill space."
+right = "List the jobs first (power, switch, opening, grip, hanging). One detail per job, screws only where two parts meet, delete the rest."
+
+[[evidence]]
+grade = "B"
+says = "A weapon artist on a shipped game: details on real objects exist for a reason. Screws hold panels, vents remove heat, rough areas give grip; detail thrown on to look cool is the common mistake."
+url = "https://80.lv/articles/creating-highly-detailed-weapons-for-games"
+
+[[fits]]
+id = "model.build-from-parts"
+why = "Real parts bring their own seams and screws."

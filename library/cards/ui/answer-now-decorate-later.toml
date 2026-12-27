@@ -1,0 +1,28 @@
+id = "ui.answer-now-decorate-later"
+title = "Answer the press at once, animate afterwards"
+applies = ["screen"]
+stages = ["mid"]
+weight = 2
+principle = "Change something on the pressed element in the same frame, and let the state be true. Movement may follow, short and possible to interrupt. Nobody waits for it."
+why = "People feel the time between finger and answer. A beautiful movement that blocks the next press feels like a slow game."
+
+[check]
+ask = "Pressing five times quickly, does each press show at once, and does no animation make you wait?"
+by = "person"
+view = "screen recording with visible key presses, frame by frame"
+
+[[faults]]
+looks = "The menu feels slow."
+words = ["slow", "sluggish", "laggy", "delay", "wait", "response", "menu", "unresponsive"]
+wrong = "Fading in the whole window before it takes input."
+right = "Take input from the first frame. Show the pressed state at once, and let the rest slide in within it."
+
+[[evidence]]
+grade = "A"
+says = "With direct touch, the smallest delay differences people could tell apart were on average about 11 ms when dragging and 69 ms when tapping, far below most devices of that time."
+url = "https://cliftonforlines.com/papers/2015_FastEnough.pdf"
+
+[[evidence]]
+grade = "A"
+says = "Animated changes between diagrams helped people follow, when they were simple and in steps."
+url = "https://idl.cs.washington.edu/files/2007-AnimatedTransitions-InfoVis.pdf"

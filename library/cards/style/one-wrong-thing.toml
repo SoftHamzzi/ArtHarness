@@ -1,0 +1,27 @@
+id = "style.one-wrong-thing"
+title = "For unease, make one thing wrong and the rest right"
+applies = ["place", "character.creature"]
+serves = ["threaten", "notice"]
+stages = ["mid"]
+weight = 2
+principle = "Build the place completely believable. Then break one expectation: something missing, repeated, displaced or of wrong size. Give it no light and no sound of its own."
+why = "Unease starts when nearly everything fits. If everything is strange, it is a fantasy world and nobody looks for the mistake."
+
+[moves]
+dominance = 0
+
+[check]
+ask = "Is there exactly one break of the expected, and does everything around it look normal?"
+by = "reader"
+view = "the place without and with the break, side by side"
+
+[[faults]]
+looks = "It is not creepy, only dark."
+words = ["creepy", "scary", "dark", "uneasy", "unsettling", "horror", "tense", "eerie", "spooky"]
+wrong = "Darkness, blood and fog everywhere."
+right = "Turn the light up again. Remove the props and choose one break a person finds only on the second look."
+
+[[evidence]]
+grade = "A"
+says = "In an experiment, missing, repeated, displaced or wrongly sized things made pictures of places more uncanny."
+url = "https://alexanderdiel.owlstown.net/publications/25845.pdf"

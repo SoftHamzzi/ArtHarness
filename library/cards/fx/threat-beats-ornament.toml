@@ -1,0 +1,28 @@
+id = "fx.threat-beats-ornament"
+title = "When effects meet, the danger stays readable"
+applies = ["effect"]
+stages = ["cohesion"]
+weight = 2
+principle = "Rank them: danger I can still avoid, then what happened to me or a teammate, then rewards, then mood. When they overlap, the lower ones get smaller, darker or shorter."
+why = "Shapes close together disturb each other, above all at the edge of the view. Everything at full strength means the one that matters is lost."
+
+[check]
+ask = "With every effect running at once, can you still point to the danger and the safe side within one second?"
+by = "reader"
+view = "a busy frame: several players, a threat, a reward and smoke together, at play size"
+
+[[faults]]
+looks = "Too much is going on, I cannot see the enemy."
+words = ["chaos", "busy", "crowded", "overwhelming", "enemy", "visibility", "clutter", "mess"]
+wrong = "Tuning each effect alone until it looks great."
+right = "Record the busiest scene. Lower size, brightness and length of the least important effect first, and never touch the warning."
+
+[[evidence]]
+grade = "A"
+says = "Letters at the edge of the view become much harder to identify when others stand close. The needed gap grows with the distance from where one looks."
+url = "https://pubmed.ncbi.nlm.nih.gov/15669917/"
+
+[[evidence]]
+grade = "B"
+says = "An action game team gives strong skills the loudest effects and lets weaker ones sink back, so that fights with many players and monsters stay readable."
+url = "https://news.blizzard.com/en-us/article/23746639/diablo-iv-quarterly-updatedecember-2021#DanielBriggs"

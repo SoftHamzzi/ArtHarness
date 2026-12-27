@@ -1,0 +1,43 @@
+id = "fx.job-before-look"
+title = "Write what the effect must tell before how it looks"
+applies = ["effect"]
+stages = ["brief"]
+weight = 3
+principle = "Write one line first: who must learn what, where and by when, and which wrong idea they must not get. Pick shape, light and sound only after that."
+why = "A warning, a hit and a reward need opposite designs: early and clear, short and local, slow and pretty. Without the job, every effect turns into the same pretty burst."
+
+[generic]
+missing = "What the player should know because of it."
+gives = "One pretty burst that says neither danger nor success."
+say = "Who must learn what, where, by when, and the wrong idea it must not give."
+
+[check]
+ask = "Does the brief say who must learn what, by when, and which wrong idea the effect must not give?"
+by = "reader"
+view = "the written brief of the effect, before any picture of it"
+
+[[faults]]
+looks = "Pretty, but I do not know what just happened."
+words = ["pretty", "meaningless", "confusing", "unclear", "decoration", "unsure", "generic"]
+wrong = "Starting from a look (glow, particles, colour) or from the name of the effect."
+right = "Write who, what, where, by when. Then list what already tells them that. The effect adds only the part that is missing."
+
+[[faults]]
+looks = "I cannot tell a warning from a reward."
+words = ["same", "alike", "similar", "identical", "warning", "reward", "tell"]
+wrong = "One burst for every event, with only colour and size changed."
+right = "Give each job its own first sign: a warning grows and points, a hit starts at the contact, a reward shows the thing you got."
+
+[[evidence]]
+grade = "B"
+says = "The makers of a large online game put clear gameplay before looks: what threatens and where must be readable, and more dangerous effects may draw more attention. One game, seen from above."
+url = "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+
+[[evidence]]
+grade = "A"
+says = "A study of shooter displays found none that is best for everything: it depended on the information (ammo, health, weapon, way finding). Its authors let task and game world decide."
+url = "https://www.csit.carleton.ca/~rteather/pdfs/Entertainment-Computing-HUDS.pdf"
+
+[[fits]]
+id = "fx.try-nothing-first"
+why = "Knowing the job shows whether anything is missing at all."

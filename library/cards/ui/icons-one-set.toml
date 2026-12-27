@@ -1,0 +1,37 @@
+id = "ui.icons-one-set"
+title = "Draw icons as one set on one sheet"
+applies = ["graphic.icon"]
+stages = ["finish"]
+weight = 2
+principle = "Fix for all: view angle, line width, corner, share of filled area, light side and size in the frame. Look at them together and repair the one that jumps out."
+why = "One by one each icon is fine. Side by side, different weights look like different importance."
+
+[moves]
+edge = 0
+
+[check]
+ask = "On the sheet, do all icons look equally heavy, and does none jump out without a reason?"
+by = "reader"
+view = "all icons on one sheet, real size, on light and on dark ground"
+
+[[faults]]
+looks = "They look like from different games."
+words = ["different", "set", "match", "inconsistent", "mixed", "style", "odd", "jumps"]
+wrong = "Making them one by one, or taking them from several sources."
+right = "Draw three very different ones first, write down the rules, then redraw the rest by them."
+
+[[faults]]
+looks = "There is a thin gap between shape and outline."
+words = ["gap", "outline", "line", "edge", "halo", "fill", "border", "offset"]
+wrong = "Placing outline and fill as two layers of different size."
+right = "Build the outline from the shape itself, then check at real size on light and dark ground."
+
+[[evidence]]
+grade = "B"
+says = "The interface designer of a large shooter shows icons developed as families with common rules."
+url = "https://media.gdcvault.com/gdc2016/Presentations/Candland_David_Tenacious_Design_and.pdf"
+
+[[evidence]]
+grade = "C"
+says = "A platform maker's guideline: the same size, level of detail, line weight and perspective across an app's icons, and simple shapes."
+url = "https://developer.apple.com/design/human-interface-guidelines/icons"

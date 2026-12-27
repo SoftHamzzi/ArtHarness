@@ -1,0 +1,34 @@
+id = "fx.flash-limits"
+title = "Limit how often and how much of the screen flashes"
+applies = ["effect", "screen", "clip.camera"]
+stages = ["finish"]
+weight = 3
+principle = "Stay at or under three flashes in any one second for the whole picture together, and keep large saturated red from flashing. Test the final picture with a flash analyser."
+why = "Fast flashing over a large part of the view can trigger seizures. Several effects that are fine alone can add up. A low count alone does not make it safe."
+
+[check]
+ask = "Did a flash analyser pass a recording of the worst moment, with all effects, screen signals and camera light together?"
+by = "person"
+view = "the analyser report for ten seconds of the busiest scene at full quality"
+
+[[faults]]
+looks = "The flicker hurts my eyes."
+words = ["flicker", "flickering", "strobe", "strobing", "blinking", "blinding", "headache", "epilepsy"]
+wrong = "Fast blinking to show danger or damage, each effect judged alone."
+right = "Replace blinking by one change that stays: lamp out, steady red, moving bar. Speed up the sound instead of the light."
+
+[[values]]
+name = "flashes"
+max = 3
+unit = "flashes in any one second"
+source = 1
+
+[[evidence]]
+grade = "A"
+says = "Web accessibility standard: no more than three flashes in any one second, or flashes small or weak enough to stay below its thresholds. Saturated red has its own. Written for web pages."
+url = "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+
+[[evidence]]
+grade = "C"
+says = "Console maker's guideline: look at how often, how large and how strong it flashes, also at long weaker flashing, and check with an analysis tool."
+url = "https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-118-photosensitivity"

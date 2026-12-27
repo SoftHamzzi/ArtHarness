@@ -1,0 +1,39 @@
+id = "fx.arc-has-two-ends"
+title = "Give an electric arc two ends and uneven branches"
+applies = ["effect.electric"]
+stages = ["blockout"]
+weight = 2
+principle = "Fix the arc at the source and at what it jumps to. Draw a thin main path, thick to thin, with a few unequal side branches that die early."
+why = "Electricity goes from somewhere to somewhere. Without ends it is a bush of light, and with equal branches or thickness it is a rope or a snowflake."
+
+[generic]
+missing = "From where to where the current jumps, and why."
+gives = "Orange grinder sparks, or a round blue flash."
+say = "The two ends, what is broken there, and what stays visible between two jumps."
+
+[check]
+ask = "With glow off, can you point to both ends, and is the line thin, tapered and unevenly branched?"
+by = "reader"
+view = "one still frame in grey with bloom off, on dark and on light ground"
+
+[[faults]]
+looks = "It looks like a blue rope, or like a star."
+words = ["rope", "star", "tube", "blue", "thick", "snowflake", "lightning"]
+wrong = "A wavy ribbon of one thickness, or lines shooting out in all directions."
+right = "Two anchors, one main path with sharp uneven kinks, thinner towards the end, two or three short branches, and a new path every few frames."
+
+[[faults]]
+looks = "It looks like a welder or a grinder."
+words = ["welder", "grinder", "grinding", "firework", "sparks", "orange", "shower"]
+wrong = "Using hot metal sparks for an electric event."
+right = "Lead with the arc between two points. Add at most a few falling hot bits when metal really melts."
+
+[[evidence]]
+grade = "A"
+says = "A weather service describes how lightning grows: a branched path in steps, contact, then one bright stroke along the main path. At the scale of a storm, not of a plug."
+url = "https://www.noaa.gov/jetstream/lightning/how-lightning-is-created/jetstream-max-lightning-process-keeping-in-step"
+
+[[evidence]]
+grade = "B"
+says = "Slides of two effects artists (Riot, Blizzard) set scattered streaks beside one clear shape that marks the area hit. Two ends for an arc is our inference."
+url = "https://media.gdcvault.com/gdc2017/Presentations/Chamberlin_Keyser_ArtisticPrinciplesVFX.pdf"

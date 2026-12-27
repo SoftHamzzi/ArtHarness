@@ -1,0 +1,23 @@
+id = "space.visible-support"
+title = "Show what every thing stands on or hangs from"
+applies = ["place", "prop.furniture", "graphic.sign"]
+stages = ["mid"]
+weight = 2
+principle = "Everything needs a visible reason not to fall: foot, bracket, cable, shelf, nail. Sink or press it slightly into what carries it, with a contact shadow."
+why = "We know without thinking what stands where. A thing that floats two centimetres or is fixed to nothing disturbs at once, even when nobody can name it."
+
+[check]
+ask = "For each thing, can you point to what carries it, with no gap and a dark contact line?"
+by = "reader"
+view = "low view along the floor and along the wall, neutral light"
+
+[[faults]]
+looks = "It floats. It does not sit in the room."
+words = ["floats", "floating", "hovering", "sits", "ground", "contact", "pasted", "gravity", "attached"]
+wrong = "Placing by coordinates with the pivot in the middle."
+right = "Set it on the surface, turn it a little, add the foot or bracket, and look from low down against the light."
+
+[[evidence]]
+grade = "A"
+says = "In experiments, floating or misplaced things held the gaze longer once people looked at them. There was no evidence that they are noticed from the corner of the eye."
+url = "https://pubmed.ncbi.nlm.nih.gov/19757963/"

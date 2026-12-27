@@ -1,0 +1,50 @@
+id = "model.method-per-part"
+title = "Choose the building method for each part, and say why"
+applies = ["prop", "character"]
+stages = ["method"]
+weight = 3
+principle = "List the parts and write one method for each: one continuous skin for soft or grown shapes, a profile run along a line for rims and pipes, separate parts for bolted things."
+why = "The method decides which faults are possible. Stacked boxes never become a soft body, and one melted skin never becomes a machine. Polishing cannot repair the wrong start."
+
+[generic]
+missing = "Which part is one skin, which is bent, which is bolted on."
+gives = "Basic shapes pushed into each other."
+say = "A parts list with one method each: one skin, run along a line, or separate part."
+
+[check]
+ask = "Does every part have a named method that fits how the real thing is made (grown, moulded, bent, bolted)?"
+by = "reader"
+view = "the parts list next to the picture, then the grey shape from three sides"
+
+[[faults]]
+looks = "It still looks like stuck-together blocks."
+words = ["blocks", "blocky", "stuck", "stacked", "boxes", "lego", "assembled", "joined", "primitive"]
+wrong = "Gluing basic shapes together and smoothing where they meet."
+right = "For soft or moulded things use one skin with the large bends in it. Keep separate parts only where the real thing has a gap or a screw."
+
+[[faults]]
+looks = "I asked for the same change three times and it is still there."
+words = ["again", "same", "still", "times", "repeated", "keep", "keeps"]
+wrong = "Moving points and adding bevels on the old mesh every time."
+right = "Write the complaint and the present method next to each other. If the method cannot give the shape, start the part again with another one."
+
+[[faults]]
+looks = "It looks melted, the edges are mush."
+words = ["melted", "mush", "soapy", "clay", "blob", "lumpy", "swollen"]
+wrong = "One heavily smoothed or remeshed skin for a hard machine."
+right = "Split it at the real joints and give flat areas flat faces with small rounded edges."
+
+[[evidence]]
+grade = "B"
+says = "Slides of a vehicle pipeline at a large studio give each kind of detail its own method: modelled body shapes, shared baked kits for small parts, floating decals for bolts and vents."
+url = "https://media.gdcvault.com/GDC+2021/33713_GDC-2021-MatthewTJohns-ND.pdf"
+
+[[evidence]]
+grade = "A"
+says = "A theory with experiments: people recognise objects from a few simple volumes and how they are joined. It is about recognising, not about making models."
+url = "https://cim.mcgill.ca/~siddiqi/COMP-558-2012/rbc.pdf"
+
+[[evidence]]
+grade = "C"
+says = "The modelling tool's manual: automatic remeshing gives an even surface that usually bends badly, so a clean surface over a sculpt is a manual step of its own."
+url = "https://docs.blender.org/manual/en/5.3/modeling/meshes/retopology.html"

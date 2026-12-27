@@ -1,0 +1,42 @@
+id = "material.foil-follows-the-picture"
+title = "Put foil only where the picture wants to shine"
+applies = ["graphic.card.collectible"]
+stages = ["method", "finish"]
+weight = 3
+principle = "Draw a mask: which shapes are foil, which stay matte. Name and face stay matte. Give the foil a fine pattern, so that colour moves over it when the card tilts."
+why = "Real foil is ink over metal. When the whole card has a rainbow, it looks like a wet film, and nobody can read or love the picture."
+
+[moves]
+highlight = 0
+
+[generic]
+missing = "Which shapes are foil, and what it does when tilted."
+gives = "A rainbow gradient over the whole card."
+say = "The mask, the pattern of the foil, and what is seen at three tilts."
+
+[check]
+ask = "At three tilts, does the shine move and change only inside the masked shapes, and can name and face always be read?"
+by = "reader"
+view = "card tilted left, straight and right under one lamp, plus the mask"
+
+[[faults]]
+looks = "Just a rainbow over the whole card."
+words = ["rainbow", "gradient", "whole", "foil", "holographic", "hologram", "shiny", "film", "cheap", "effect"]
+wrong = "A colour gradient laid over everything, additive, fixed to the picture."
+right = "Mask it. Drive the colour by view and tilt angle, break it by a fine pattern, darken the ink below, and leave matte rest areas."
+
+[[faults]]
+looks = "The shine does not move when I tilt it."
+words = ["move", "tilt", "static", "fixed", "dead", "still", "stuck"]
+wrong = "Painting the reflection into the picture."
+right = "Calculate it from the angle between view, card and light, and test it in the hand under a moving lamp."
+
+[[evidence]]
+grade = "B"
+says = "The artist of a digital card game's golden cards first cuts the picture into masks, then uses them to say where each effect shows."
+url = "https://playhearthstone.com/en-us/blog/18053404/"
+
+[[evidence]]
+grade = "C"
+says = "A shader tutorial: the foil takes its colour from a repeating rainbow picture looked up by view direction, and is masked or weakened in parts so that the card stays readable."
+url = "https://www.cyanilux.com/tutorials/holofoil-card-shader-breakdown/"

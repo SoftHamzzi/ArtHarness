@@ -1,0 +1,33 @@
+id = "style.relations-not-labels"
+title = "Turn a style name into five relations before using it"
+applies = ["any"]
+stages = ["brief"]
+weight = 2
+principle = "For form, surface, light, colour and movement write one relation that can be seen, such as warm small lamps against a cold large room. Add one thing that would break it."
+why = "A label like retro or cute brings its average picture with it. Relations can be checked, and they survive when the subject changes."
+
+[generic]
+missing = "What the style word means in this work."
+gives = "The average picture of the label."
+say = "Five relations: form, surface, light, colour, movement, and the one thing that would break it."
+
+[check]
+ask = "Are there five visible relations and one forbidden thing instead of a style name?"
+by = "reader"
+view = "the written brief"
+
+[[faults]]
+looks = "It is typical retro (or cute, or cyberpunk), a cliche."
+words = ["cliche", "typical", "style", "retro", "cute", "generic", "label", "stereotype", "seen", "generated"]
+wrong = "Giving the style name to the image model or the artist, and taking what comes."
+right = "Take three chosen pictures, write what they have in common in relations, and delete the label."
+
+[[evidence]]
+grade = "B"
+says = "The artists of a narrative game kept the mood of the concept painting by feel and did not sample its colours."
+url = "https://blog.camposanto.com/post/100680711679/i-asked-twitter-if-anyone-had-questions-about-the"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a team shooter wrote their style down as rules for outline, light, colour and detail, taken from old illustrations."
+url = "https://cdn.cloudflare.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf"

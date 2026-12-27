@@ -1,0 +1,54 @@
+id = "model.edge-width"
+title = "Give every visible edge a width"
+applies = ["prop", "place"]
+stages = ["mid"]
+weight = 3
+principle = "Round or cut every edge the player can see, wide enough to show as a thin line of light at play distance, and keep the large faces shading flat."
+why = "Real edges are never perfectly sharp, so they catch light. That thin highlight shows shape and material; without it an object looks like folded paper."
+
+[moves]
+edge = 1
+highlight = 0
+
+[refused]
+cost = "Objects look thinner and more computer-made, most of all up close."
+keep = "Keep the edges visually thin: the smallest width that still shows a line of light at play distance."
+
+[generic]
+missing = "How wide the edges are."
+gives = "Perfect corners, or the same tiny bevel on everything."
+say = "Edge width in mm for held parts, for body parts and for thin parts."
+
+[check]
+ask = "At play distance, do the main edges show a thin line of light while the large faces stay evenly shaded?"
+by = "reader"
+view = "a grey picture with one side light, at the size the player sees"
+
+[[faults]]
+looks = "Like paper or cardboard. Hard, computer-made corners."
+words = ["cheap", "paper", "cardboard", "sharp", "razor", "cg", "hard", "corner", "corners", "edges", "plastic"]
+wrong = "Corners left at zero width, or a bevel too thin to be seen from where the player stands."
+right = "Bevel visible edges, wider on parts that are held or worn. Judge the width in the play-distance picture, not in the close-up."
+
+[[faults]]
+looks = "Flat faces have strange dark gradients or look dented."
+words = ["gradient", "gradients", "dented", "smudge", "shading", "dirty", "swollen", "pillow"]
+wrong = "Smooth shading across the bevel with ordinary averaged normals."
+right = "Keep the bevel, then weight the normals by face area so the large faces win (Blender: Weighted Normal, or Harden Normals in Bevel)."
+
+[[evidence]]
+grade = "B"
+says = "Blender manual: the Weighted Normal modifier builds custom normals, for example by face area, and can make chosen faces look very flat."
+url = "https://docs.blender.org/manual/en/5.0/modeling/modifiers/normals/weighted_normal.html"
+
+[[evidence]]
+grade = "B"
+says = "A weapon artist on a shipped game warns against edges so tight that they look super sharp, and tells you to zoom out to the real game view."
+url = "https://80.lv/articles/creating-highly-detailed-weapons-for-games"
+
+[when]
+realism = [-1, 2]
+
+[[fits]]
+id = "material.roughness-tells"
+why = "The edge highlight is where a difference in roughness is seen first."

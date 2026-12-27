@@ -1,0 +1,28 @@
+id = "material.grain-follows-the-cut"
+title = "Turn the grain with every board and part"
+applies = ["prop", "place", "surface"]
+stages = ["finish"]
+weight = 2
+principle = "Know how the material was cut, woven or rolled. Turn the pattern with each part, show the cut end where it is cut, and keep one real size for the whole scene."
+why = "Pattern that runs straight across two boards shows one printed sheet. Pattern of the wrong size makes a table look like a toy."
+
+[generic]
+missing = "Which wood or fabric, and how it was cut."
+gives = "The same brown grain all over, straight across the joints."
+say = "The real material, the direction per part, and how wide the pattern is in cm."
+
+[check]
+ask = "At each joint, does the grain change direction or shift, and does its size fit the real board next to a hand?"
+by = "reader"
+view = "close view of two joints and one cut end, with a hand or ruler for size"
+
+[[faults]]
+looks = "Plain brown wood. It looks printed."
+words = ["wood", "brown", "plank", "printed", "texture", "grain", "tile", "repeating", "wallpaper", "planks"]
+wrong = "One wood picture laid over the whole object by a box projection."
+right = "One turned and shifted piece of the picture for each board, end grain on cut ends, and small tone differences between boards."
+
+[[evidence]]
+grade = "A"
+says = "1,000 real samples in nine kinds, such as wood and fabric, were scanned as maps, because shine and direction change from point to point. Turning the grain per part is our inference."
+url = "https://svbrdf.github.io/publications/OpenSVBRDF/database.pdf"

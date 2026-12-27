@@ -1,0 +1,28 @@
+id = "model.cloth-hangs-from-points"
+title = "Cloth hangs from where it is held"
+applies = ["character.wear", "prop.furniture", "prop.handheld.soft"]
+stages = ["mid"]
+weight = 2
+principle = "Mark where the cloth is held (seams, hooks, shoulders, table edge). Let folds start there and get wider away from it. Give it a hem with thickness."
+why = "Folds are the picture of pulling. Folds that start nowhere look like carved plaster, and a cloth without a hem looks like paint."
+
+[check]
+ask = "Does each big fold start at a held point, and can you see a hem with thickness?"
+by = "reader"
+view = "front and side in grey, held points marked"
+
+[[faults]]
+looks = "The curtain looks like wood or plaster."
+words = ["curtain", "cloth", "fabric", "plaster", "stiff", "carved", "folds", "wavy", "hard", "blanket"]
+wrong = "A wavy plane with equal waves, or noise pushed into a flat sheet."
+right = "Pin the held points, let it fall by simulation or by hand, keep three or four unequal large folds and delete small wrinkles."
+
+[[evidence]]
+grade = "B"
+says = "Slides on the wind in one action game treat anchors, the points where cloth is held, as a topic of their own beside wind, springs and collisions."
+url = "https://media.gdcvault.com/GDC+2021/Rockenbeck-Bill-Blowing+from+the+West.pdf"
+
+[[evidence]]
+grade = "C"
+says = "The tool's manual: cloth can be pinned at chosen points, strongly or weakly, and pulled together by sewing springs, as at a cloak's clasp."
+url = "https://docs.blender.org/manual/en/5.0/physics/cloth/settings/shape.html"

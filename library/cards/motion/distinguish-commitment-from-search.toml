@@ -1,0 +1,47 @@
+id = "motion.distinguish-commitment-from-search"
+title = "Give the moment it commits its own cue"
+applies = ["character.objecthead", "character.creature", "clip.body.attack"]
+serves = ["warn", "threaten"]
+stages = ["blockout"]
+weight = 3
+principle = "Searching and attacking must differ in body shape, timing and sound. At the start of danger, change one clear weight or outline relation, from waiting to acting."
+why = "If every move looks aggressive, people stop reading them; if danger looks like idling, they walk in. A mood on a face they cannot read is not enough."
+
+[moves]
+weight = 0
+
+[generic]
+missing = "What changes when it stops looking and starts coming."
+gives = "The same pose with a red glow or a louder sound."
+say = "The search pose, the commit pose, its onset and what happens next."
+
+[check]
+ask = "With sound and colour off, can you tell when it stops searching and starts coming for someone?"
+by = "person"
+view = "gameplay clip that has both searching and committing"
+
+[[faults]]
+looks = "I thought it was still joking when it got me."
+words = ["joking", "suddenly", "surprised", "playful", "same", "unfair", "noticed", "danger"]
+wrong = "Using one posture and one sound for play, search and attack."
+right = "Draw search and commit side by side. Change the large shape and the rhythm, hold the change a moment, and make the next action agree with it."
+
+[[faults]]
+looks = "It is angry all the time."
+words = ["aggressive", "angry", "always", "tense", "loud", "frantic", "nonstop"]
+wrong = "Making every motion aggressive so that nobody doubts it is dangerous."
+right = "Keep quiet, readable poses while it is not committed. Save the hard onset for the moment that changes what the player should do."
+
+[[evidence]]
+grade = "B"
+says = "A horror studio expected cautious curiosity toward unclear robots; testers rushed in or missed them, so the team made docile and aggressive ones clearly differ."
+url = "https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters"
+
+[[evidence]]
+grade = "A"
+says = "Actors with covered faces showed emotions that viewers recognised better in motion than in peak stills, even as sparse points of light."
+url = "https://journals.sagepub.com/doi/10.1068/p5096"
+
+[[fits]]
+id = "motion.warning-in-time"
+why = "This says when it starts to mean it; that one says how long before the hit."

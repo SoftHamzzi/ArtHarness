@@ -1,0 +1,39 @@
+id = "model.sweep-one-profile"
+title = "Run rims, pipes and mouldings as one profile along one line"
+applies = ["prop.machine", "prop.furniture", "prop.handheld.hard", "place.kit"]
+stages = ["method"]
+weight = 3
+principle = "Draw the cross-section once, draw the path once with all its corners, and run the section along it. Joints and ends are part of the same line."
+why = "A trim is one bent or pressed strip. Made of single pieces it gets steps at the corners, changing width and highlights that jump, and every repair adds another."
+
+[check]
+ask = "Following the rim once around, does width and highlight run on without a step at corners and joints?"
+by = "reader"
+view = "the whole rim in one picture with one lamp, and close-ups of each corner"
+
+[[faults]]
+looks = "The rim breaks at every corner."
+words = ["flow", "flows", "border", "rim", "frame", "corner", "corners", "broken", "joint", "seam", "trim"]
+wrong = "One rounded box for each side, pushed together at the corners."
+right = "One closed path, one section, corner radius larger than the section is deep. Check on the outer corner that the section does not fold into itself."
+
+[[faults]]
+looks = "The pipes and cables look like cut sausages."
+words = ["cable", "cables", "pipe", "pipes", "wire", "hose", "straight", "sausage"]
+wrong = "Straight cylinders with a ball at each bend."
+right = "One path with real bends and slack, fixed at clamps, ending inside a socket."
+
+[[evidence]]
+grade = "C"
+says = "The tool's manual describes exactly this step: a profile curve run along a path curve to make a mesh."
+url = "https://docs.blender.org/manual/en/5.1/modeling/geometry_nodes/curve/operations/curve_to_mesh.html"
+
+[[evidence]]
+grade = "B"
+says = "A studio's trim technique: one shared strip layout with its own normal map structure served a whole open world. Running a rim as one line is our inference."
+url = "https://www.gdcvault.com/play/1022324/The-Ultimate-Trim-Texturing-Techniques"
+
+[[clashes]]
+id = "model.build-from-parts"
+why = "That card splits a thing into parts, this one forbids splitting a rim."
+settle = "Split where the real thing has a joint; inside one strip never."

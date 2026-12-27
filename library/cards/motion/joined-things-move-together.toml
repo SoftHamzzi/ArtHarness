@@ -1,0 +1,34 @@
+id = "motion.joined-things-move-together"
+title = "Things that touch move as one until they let go"
+applies = ["clip.object", "clip.body"]
+stages = ["mid"]
+weight = 2
+principle = "Name what drives what (hand, handle, door) and move the second from the first. Seat things fully, then stop with a small settle."
+why = "We see cause when the second thing starts exactly where and when the first touches it. A gap or a delay at the joint makes both look like ghosts."
+
+[check]
+ask = "At the first touch, the middle and the release, is there no gap or overlap between driver and driven thing?"
+by = "reader"
+view = "close-ups of the joint at first touch, the middle and release"
+
+[[faults]]
+looks = "The lid opens but its handle stays in the air."
+words = ["hangs", "apart", "loose", "separate", "disconnected", "joint", "gap", "attached"]
+wrong = "Animating both parts on their own and hoping they match."
+right = "Attach one to the other at the real contact point, animate only the driver, and add a short late movement for the loose part."
+
+[[faults]]
+looks = "It ends up in the wrong place, half inside the other part."
+words = ["snap", "snaps", "inside", "clipping", "position", "slot", "half", "misplaced"]
+wrong = "Typing in the end position and never looking at it from close by."
+right = "Set the end pose by eye from two sides, seat it fully, then animate backwards from there."
+
+[[evidence]]
+grade = "A"
+says = "In small experiments people saw less cause the longer the delay between two movements was."
+url = "https://biomotionlab.ca/Text/PP_Guski.pdf"
+
+[[evidence]]
+grade = "A"
+says = "Small changes to a throw looked fine with only the ball changed; larger ones needed gesture and ball changed together."
+url = "https://people.rennes.inria.fr/Ludovic.Hoyet/Documents/Articles/SCA2012.pdf"

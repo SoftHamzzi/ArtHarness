@@ -1,0 +1,28 @@
+id = "style.simple-shape-true-surface"
+title = "Combination: simple shapes, truthful surface"
+applies = ["prop", "place"]
+stages = ["cohesion"]
+weight = 2
+parts = ["form.big-medium-small", "material.roughness-tells", "light.belongs-to-a-lamp"]
+principle = "Keep outline and big shapes simplified, and let light, shine and contact behave as in reality. Leave out small detail, not physics."
+why = "Simplified form gives character, believable light gives presence. If both are simplified it looks like a toy, if both are real it gets expensive and ordinary."
+
+[when]
+detail = [-2, 0]
+realism = [0, 2]
+
+[check]
+ask = "Is every shape simplified equally, while shine and shadows behave like the real materials?"
+by = "reader"
+view = "game view, then the same view in grey without textures"
+
+[[faults]]
+looks = "It looks like cheap plastic toys."
+words = ["plastic", "toy", "toys", "mobile", "cheap", "childish", "flat"]
+wrong = "Simple shapes with one shine and one even light for everything."
+right = "Leave the shapes. Separate three shine classes, let one real lamp lead, and set contact shadows."
+
+[[evidence]]
+grade = "A"
+says = "With very few heads tested, shape was the main factor for realism and material for appeal. A counter-case: a realistic material on a cartoon head was liked least, so keep this off faces [our advice]."
+url = "https://eduardzell.com/publication/siga2015/sigasia_2015.pdf"

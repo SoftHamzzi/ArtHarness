@@ -1,0 +1,52 @@
+id = "character.threat-is-behaviour"
+title = "Decide what the creature does to you before its shape"
+applies = ["character.creature", "character.objecthead"]
+serves = ["threaten", "warn", "identify"]
+stages = ["brief"]
+weight = 3
+principle = "Write one line: how it finds you, how it gets you, and the one body part that does it. That part becomes the largest or strangest shape. The rest stays calm."
+why = "Teeth, spikes and red eyes only say monster. Fear comes from understanding what this body can do to me, and from one thing in it that is wrong."
+
+[moves]
+dominance = 0
+
+[generic]
+missing = "What it does to the player, and with what."
+gives = "A cute round lump with teeth, or spikes and red eyes everywhere."
+say = "How it finds you, how it gets you, and the one part that does it."
+
+[check]
+ask = "Shown the grey body for three seconds, can someone new say how it will catch them, and point to the part that does it?"
+by = "reader"
+view = "grey body from the player's height at the distance of first sight, shown for three seconds"
+
+[[faults]]
+looks = "It is cute, not scary."
+words = ["cute", "scary", "scared", "friendly", "toy", "harmless", "adorable", "funny", "threat", "fear"]
+wrong = "A round compact body with big eyes and a mascot face, and teeth added on top."
+right = "Start from the action: what reaches, opens, folds or waits. Give this part the biggest mass or length, hide or shrink the face, then test the outline."
+
+[[faults]]
+looks = "Just another monster with spikes."
+words = ["spikes", "generic", "typical", "monster", "teeth", "claws", "horns", "boring"]
+wrong = "Covering the body with spikes, scales and glowing eyes."
+right = "Remove everything that does not serve the one action. Keep a large plain area around the feature that does."
+
+[[evidence]]
+grade = "B"
+says = "Makers of a dark puzzle game start a monster either from one feature to exaggerate or from how it should work as an enemy; that then dominates the design."
+url = "https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst"
+
+[[evidence]]
+grade = "A"
+says = "61 studies together: curved shapes are preferred, a medium effect that depends on the kind of object. Whether pointed shapes read as a threat is mixed and open."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794/"
+
+[[evidence]]
+grade = "B"
+says = "Makers of a co-op shooter gave each special enemy one overwhelming ability that answers a gameplay problem."
+url = "https://cdn.fastly.steamstatic.com/apps/valve/2009/GDC2009_ReplayableCooperativeGameDesign_Left4Dead.pdf"
+
+[[fits]]
+id = "form.one-odd-proportion"
+why = "The part that does it is the one to exaggerate."

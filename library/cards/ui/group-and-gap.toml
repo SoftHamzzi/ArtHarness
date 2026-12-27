@@ -1,0 +1,26 @@
+id = "ui.group-and-gap"
+title = "Join what belongs together with space, not boxes"
+applies = ["screen"]
+stages = ["mid"]
+weight = 2
+principle = "Put things read together close to each other, and leave clearly more space to the next group. Use few alignment lines. Take away frames that only repeat the gap."
+why = "Distance is read before text. When all gaps are equal, people have to read everything to find out what belongs together."
+
+[moves]
+space = 0
+
+[check]
+ask = "Blurred until no text can be read, do you still see the right number of groups?"
+by = "reader"
+view = "the screen blurred, then sharp"
+
+[[faults]]
+looks = "It looks messy, all pushed together."
+words = ["messy", "cramped", "crowded", "together", "cluttered", "alignment", "spacing", "disorder", "unorganised", "tight"]
+wrong = "A frame around every element, all with the same gap."
+right = "Remove the frames. Halve the gap inside a group, double it between groups, and align to at most three lines."
+
+[[evidence]]
+grade = "A"
+says = "Neighbours that stand too close disturb recognising a shape, more so further from where one looks. Space between groups on a screen is our inference."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC2772078/"

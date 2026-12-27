@@ -1,0 +1,33 @@
+id = "style.only-here"
+title = "Name what only this work would have"
+applies = ["any"]
+stages = ["cohesion"]
+weight = 3
+principle = "Cover the title and ask what could stand unchanged in any other game. Keep it if it carries the known. Then make one thing come from this world's own rule."
+why = "Correct craft with the average choice is still average. What people remember follows from the idea of this work, not from more effects."
+
+[generic]
+missing = "What only this world would have."
+gives = "A well-made example of the kind."
+say = "One feature that follows from a rule of this world and from nothing else."
+
+[check]
+ask = "Can you name one visible thing here that would make no sense in another game?"
+by = "person"
+view = "the piece next to three of the same kind from other games, titles covered"
+
+[[faults]]
+looks = "Well made, but it could be from any game."
+words = ["generic", "soul", "soulless", "any", "forgettable", "average", "original", "special", "unique", "personality"]
+wrong = "Adding decoration, glow or a logo to make it special."
+right = "Go back to the rule of this world: who made it, for what, with what they had. Change function or proportion because of it."
+
+[[evidence]]
+grade = "A"
+says = "Three studies of consumer products: people like a design for being new and for being typical, and the two pull against each other. One own step on known ground is our inference."
+url = "https://pubmed.ncbi.nlm.nih.gov/12648393"
+
+[[evidence]]
+grade = "A"
+says = "A study of stories written with AI ideas: single stories were rated better, but they were more alike."
+url = "https://www.science.org/doi/10.1126/sciadv.adn5290"

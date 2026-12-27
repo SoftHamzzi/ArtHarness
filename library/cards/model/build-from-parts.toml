@@ -1,0 +1,41 @@
+id = "model.build-from-parts"
+title = "Build made objects from the parts they are made of"
+applies = ["prop.handheld.hard", "prop.weapon", "prop.machine", "prop.furniture"]
+stages = ["method"]
+weight = 3
+principle = "List the real parts (shell halves, lens ring, handle, switch), model each as its own closed mesh, and fit them like an assembler would."
+why = "Manufactured things have crisp joints because parts meet there. One continuous mesh smears those joints, and no texture brings them back."
+
+[moves]
+edge = 0
+
+[generic]
+missing = "How the real thing is put together."
+gives = "One smooth lump, or one block with lines painted on it."
+say = "The list of real parts, and which one overlaps which."
+
+[check]
+ask = "Does the plan list the real parts, and does every part end where the real one ends?"
+by = "reader"
+view = "the part list, then the grey model with one flat colour per part"
+
+[[faults]]
+looks = "Edges look melted, parts flow into each other like clay or soap."
+words = ["melted", "soft", "blobby", "clay", "soap", "fused", "mushy", "generated", "ai", "lumpy"]
+wrong = "One generated, sculpted or remeshed surface for the whole object."
+right = "Keep that mesh only to measure from. Rebuild each part from simple solids with its own edges, and leave a real gap or overlap where parts meet."
+
+[[faults]]
+looks = "It looks like one block with lines drawn on it."
+words = ["block", "solid", "flat", "painted", "lines", "plain"]
+wrong = "One box with grooves in the texture where parts should meet."
+right = "Split the block where the real object comes apart, move each part in or out a little, and keep grooves for true panel lines only."
+
+[[evidence]]
+grade = "B"
+says = "A weapon artist on a shipped game models separate components machined to fit, as in real life, because the workflow is more logical and the result looks more authentic. For the game all is merged at the end, except parts that move."
+url = "https://80.lv/articles/creating-highly-detailed-weapons-for-games"
+
+[[fits]]
+id = "model.edge-width"
+why = "Separate parts give each edge its own width and highlight."

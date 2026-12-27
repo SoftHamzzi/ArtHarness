@@ -1,0 +1,48 @@
+id = "fx.matter-keeps-its-motion"
+title = "Let the material decide how it breaks and falls"
+applies = ["effect.burst", "effect.loop"]
+stages = ["method", "mid"]
+weight = 3
+principle = "Name what it is made of, watch the real thing, and copy its order: how pieces leave, turn, land and rest. Take pieces and dust from that material."
+why = "People know from daily life how glass, wood, paper and dust move. One burst for everything tells them that nothing real broke."
+
+[moves]
+weight = 0
+realism = 0
+
+[generic]
+missing = "What it is made of and how that breaks."
+gives = "One burst of small glowing dots."
+say = "The material, its three kinds of pieces (big, small, dust), and where each comes to rest."
+
+[check]
+ask = "Can someone name the broken material from the grey clip alone, and do the heavy pieces fall and come to rest?"
+by = "reader"
+view = "a grey clip at normal speed, then a strip of six frames"
+
+[[faults]]
+looks = "I cannot tell if that was wood or glass."
+words = ["wood", "glass", "same", "confetti", "powder", "generic", "particles"]
+wrong = "One particle burst for all, with only the colour changed."
+right = "Per material: glass gives thin slivers that turn and glint, wood long splinters along the grain, ceramic thick chunks, paper drifts sideways, metal hot streaks."
+
+[[faults]]
+looks = "The pieces float or vanish in the air."
+words = ["float", "floating", "vanish", "weightless", "light", "gravity", "hover"]
+wrong = "No gravity, one lifetime, and fading before landing."
+right = "Throw pieces along the hit, let them bounce once and lie still, remove them later and out of sight. Only fine dust may hang, and it stays low."
+
+[[evidence]]
+grade = "A"
+says = "High-speed pictures of grinding sparks show hot bits that burst, some several times. Measured on carbon steel."
+url = "https://www.jstage.jst.go.jp/article/stem/83/3/83_95/_article"
+
+[[evidence]]
+grade = "A"
+says = "Tests on notched wooden beams: in most of them cracks ran along the grain. Long splinters rather than cubes is our inference."
+url = "https://silvafennica.fi/pdf/212"
+
+[[evidence]]
+grade = "A"
+says = "Falling strips flutter from side to side or tumble, depending on size and weight. Measured on plastic, brass and steel strips in still fluid; paper is our transfer."
+url = "https://carretero.sdsu.edu/teaching/M-638/lectures/falling_paper1.pdf"

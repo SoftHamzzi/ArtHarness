@@ -1,0 +1,31 @@
+id = "motion.body-carries-the-weight"
+title = "Let the body show the weight before the hand moves"
+applies = ["clip.body"]
+stages = ["blockout"]
+weight = 3
+principle = "Move hips and trunk first: lean against the load, bend, then lift. Let light, loose parts follow and stop later. The thing carried and the body share one timing."
+why = "We judge weight from how a body works against it, not from the size of the object. If hips stay still while hands lift, the box is empty."
+
+[moves]
+weight = 0
+
+[check]
+ask = "With the object hidden, can you tell from the body alone whether it is heavy or light?"
+by = "reader"
+view = "a side view outline clip, object hidden, heavy and light version next to each other"
+
+[[faults]]
+looks = "It feels weightless, like a puppet."
+words = ["weightless", "floaty", "puppet", "light", "heavy", "weight", "slides", "drift"]
+wrong = "Animating only hand and object, or scaling the speed of one clip."
+right = "Start with hips and feet. Shift the weight over the foot, let the spine follow, then the hand. For heavy: longer start, smaller path, later stop."
+
+[[evidence]]
+grade = "A"
+says = "From film in which only bright patches on a lifter and the box could be seen, people judged the box's weight well, with a spread of 3.8 kg. Read from the abstract."
+url = "https://www.semanticscholar.org/paper/Visual-perception-of-lifted-weight.-Runeson-Frykholm/e051f1f8cbfc0133fae1f480432a7220ca04a76a"
+
+[[evidence]]
+grade = "A"
+says = "Small changes to a throw looked fine with only the ball changed; larger ones needed body and ball changed together. Eleven people in the first test."
+url = "https://people.rennes.inria.fr/Ludovic.Hoyet/Documents/Articles/SCA2012.pdf"
