@@ -51,6 +51,7 @@ Surfaces and textures on, seen as the player sees it.
 - [ ] With exposure locked, do hand light, ceiling lamps and effects keep the intended order of brightness? (reader, [light.strengths-on-one-table](../card/light.strengths-on-one-table.md))
 - [ ] At each joint, does the grain change direction or shift, and does its size fit the real board next to a hand? (reader, [material.grain-follows-the-cut](../card/material.grain-follows-the-cut.md))
 - [ ] With the lamp moved to the other side, do all shadows and highlights move with it? (reader, [material.no-light-in-paint](../card/material.no-light-in-paint.md))
+- [ ] On every big surface of one material, can you point at a broad change of colour or shine that the real thing has? (reader, [material.one-material-still-varies](../card/material.one-material-still-varies.md))
 - [ ] Can you name the cause of each visible mark, and is at least one protected area clean? (reader, [material.wear-has-a-cause](../card/material.wear-has-a-cause.md))
 - [ ] Looking at five rooms side by side, does each have one large thing the others do not have? (reader, [space.repeat-bones-vary-marks](../card/space.repeat-bones-vary-marks.md))
 - [ ] In the overlay with the last version, did only the named part move, and is the old version still kept? (reader, [process.one-change-overlay](../card/process.one-change-overlay.md))
@@ -103,10 +104,12 @@ Beside approved work, in the real scene.
 | It is not creepy, only dark. | [style.one-wrong-thing](../card/style.one-wrong-thing.md) |
 | Everything looks like the same plastic. | [material.roughness-tells](../card/material.roughness-tells.md) |
 | The metal looks grey and dusty, or the paint looks like foil. | [material.roughness-tells](../card/material.roughness-tells.md) |
+| It stays flat however I change the colour. | [material.roughness-tells](../card/material.roughness-tells.md) |
 | Everything is milky and washed out. | [light.fog-and-bloom-last](../card/light.fog-and-bloom-last.md) |
 | One lamp burns a white ring into everything. | [light.strengths-on-one-table](../card/light.strengths-on-one-table.md) |
 | Plain brown wood. It looks printed. | [material.grain-follows-the-cut](../card/material.grain-follows-the-cut.md) |
 | There is a shadow where there should be none. | [material.no-light-in-paint](../card/material.no-light-in-paint.md) |
+| It looks like one-colour plastic, like a toy. | [material.one-material-still-varies](../card/material.one-material-still-varies.md) |
 | It is dirty everywhere, like an old filter. | [material.wear-has-a-cause](../card/material.wear-has-a-cause.md) |
 | You fixed this but now the other thing is broken. | [process.one-change-overlay](../card/process.one-change-overlay.md) |
 | Every room looks the same. | [space.repeat-bones-vary-marks](../card/space.repeat-bones-vary-marks.md) |

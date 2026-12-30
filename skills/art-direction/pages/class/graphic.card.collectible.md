@@ -12,6 +12,7 @@ Before anything is made: which picture, which size.
 Still before making: how it will be built, and why not the other way.
 
 - [ ] At three tilts, does the shine move and change only inside the masked shapes, and can name and face always be read? (reader, [material.foil-follows-the-picture](../card/material.foil-follows-the-picture.md))
+- [ ] Does the plan say whether the colour is reflected, passed through or cast on a receiver, and on which surface it is seen? (reader, [material.name-where-the-rainbow-lives](../card/material.name-where-the-rainbow-lives.md))
 - [ ] At hand size, do you see picture, name and value in this order, and are border, thickness and layers visible? (reader, [ui.card-is-a-printed-object](../card/ui.card-is-a-printed-object.md))
 - [ ] Is every word a real font in its own layer, spelled right, with the longest translation still fitting? (reader, [ui.real-words-in-layers](../card/ui.real-words-in-layers.md))
 
@@ -55,6 +56,7 @@ Beside approved work, in the real scene.
 | It is typical retro (or cute, or cyberpunk), a cliche. | [style.relations-not-labels](../card/style.relations-not-labels.md) |
 | Just a rainbow over the whole card. | [material.foil-follows-the-picture](../card/material.foil-follows-the-picture.md) |
 | The shine does not move when I tilt it. | [material.foil-follows-the-picture](../card/material.foil-follows-the-picture.md) |
+| The same rainbow is on the glass, the foil and the light behind them. | [material.name-where-the-rainbow-lives](../card/material.name-where-the-rainbow-lives.md) |
 | It looks like a gift voucher, not like a card to collect. | [ui.card-is-a-printed-object](../card/ui.card-is-a-printed-object.md) |
 | I cannot tell the cards apart in my hand. | [ui.card-is-a-printed-object](../card/ui.card-is-a-printed-object.md) |
 | The letters are nonsense. | [ui.real-words-in-layers](../card/ui.real-words-in-layers.md) |

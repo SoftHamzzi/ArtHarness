@@ -10,6 +10,7 @@ CRAFT `material.no-light-in-paint` | stop: finish | for: prop, character, place,
   - Wrong method: Taking a photo or a generated picture as colour texture without cleaning it.
   - Instead: Even out the light in the picture, delete highlights, and give depth back with shape and roughness.
 
+**Fits with** `material.one-material-still-varies`: The change belongs to the material; light and shadow still come from the engine.
 **Clashes with** `style.strong-outline-quiet-surface`: Some drawn styles paint light on purpose. Both wanted: Then paint it on every piece from the same side, and keep the scene light soft.
 
 **Evidence**

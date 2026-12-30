@@ -7,31 +7,31 @@ For reading without Python. Choose the class; its page has the questions per sto
 
 ## Classes
 
-- [Object, any](class/prop.md): 15 card(s) for it
-- [Hand-held object](class/prop.handheld.md): 17 card(s) for it
-- [Small hand-held object, hard surfaces](class/prop.handheld.hard.md): 19 card(s) for it
-- [Small hand-held object, soft or round](class/prop.handheld.soft.md): 18 card(s) for it
-- [Weapon](class/prop.weapon.md): 18 card(s) for it
-- [Furniture](class/prop.furniture.md): 21 card(s) for it
-- [Machine or appliance](class/prop.machine.md): 20 card(s) for it
-- [Food](class/prop.food.md): 16 card(s) for it
+- [Object, any](class/prop.md): 17 card(s) for it
+- [Hand-held object](class/prop.handheld.md): 19 card(s) for it
+- [Small hand-held object, hard surfaces](class/prop.handheld.hard.md): 21 card(s) for it
+- [Small hand-held object, soft or round](class/prop.handheld.soft.md): 20 card(s) for it
+- [Weapon](class/prop.weapon.md): 20 card(s) for it
+- [Furniture](class/prop.furniture.md): 23 card(s) for it
+- [Machine or appliance](class/prop.machine.md): 22 card(s) for it
+- [Food](class/prop.food.md): 18 card(s) for it
 - [Plant](class/nature.plant.md): 4 card(s) for it
 - [Rock and ground](class/nature.rock.md): 3 card(s) for it
 - [Person](class/character.person.md): 13 card(s) for it
 - [Creature](class/character.creature.md): 19 card(s) for it
 - [Person with an object for a head](class/character.objecthead.md): 20 card(s) for it
-- [Clothes and things worn](class/character.wear.md): 16 card(s) for it
-- [Room or interior](class/place.room.md): 26 card(s) for it
-- [Outdoor place](class/place.outdoor.md): 25 card(s) for it
-- [Building parts that repeat](class/place.kit.md): 29 card(s) for it
-- [Repeating texture or material](class/surface.tiling.md): 4 card(s) for it
+- [Clothes and things worn](class/character.wear.md): 17 card(s) for it
+- [Room or interior](class/place.room.md): 27 card(s) for it
+- [Outdoor place](class/place.outdoor.md): 26 card(s) for it
+- [Building parts that repeat](class/place.kit.md): 30 card(s) for it
+- [Repeating texture or material](class/surface.tiling.md): 5 card(s) for it
 - [Screen, any](class/screen.md): 12 card(s) for it
 - [Screen during play](class/screen.hud.md): 14 card(s) for it
 - [Menu or window](class/screen.menu.md): 13 card(s) for it
 - [Icon or badge](class/graphic.icon.md): 12 card(s) for it
-- [Sign, label or poster in the world](class/graphic.sign.md): 13 card(s) for it
+- [Sign, label or poster in the world](class/graphic.sign.md): 14 card(s) for it
 - [Card or ticket](class/graphic.card.md): 11 card(s) for it
-- [Collectible card, often with foil](class/graphic.card.collectible.md): 12 card(s) for it
+- [Collectible card, often with foil](class/graphic.card.collectible.md): 13 card(s) for it
 - [Logo or store picture](class/graphic.logo.md): 10 card(s) for it
 - [Effect, any](class/effect.md): 11 card(s) for it
 - [Effect that happens once](class/effect.burst.md): 13 card(s) for it
@@ -75,7 +75,10 @@ For reading without Python. Choose the class; its page has the questions per sto
 **material**: What the surface is made of: roughness, metal, texture, wear, texture sharpness.
 - [Put foil only where the picture wants to shine](card/material.foil-follows-the-picture.md)
 - [Turn the grain with every board and part](card/material.grain-follows-the-cut.md)
+- [Give a label its own surface and shine](card/material.label-has-its-own-finish.md)
+- [Name where the rainbow lives before building it](card/material.name-where-the-rainbow-lives.md)
 - [Keep light and shadow out of the colour texture](card/material.no-light-in-paint.md)
+- [Let one material change across a big surface](card/material.one-material-still-varies.md)
 - [Tell materials apart by shine, not only by colour](card/material.roughness-tells.md)
 - [Put dirt and wear only where something causes it](card/material.wear-has-a-cause.md)
 

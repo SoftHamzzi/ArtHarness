@@ -44,8 +44,10 @@ Surfaces and textures on, seen as the player sees it.
 - [ ] With both pictures side by side from the same angle, is every listed feature present in the work? (reader, [process.compare-feature-list](../card/process.compare-feature-list.md))
 - [ ] At each joint, does the grain change direction or shift, and does its size fit the real board next to a hand? (reader, [material.grain-follows-the-cut](../card/material.grain-follows-the-cut.md))
 - [ ] With the lamp moved to the other side, do all shadows and highlights move with it? (reader, [material.no-light-in-paint](../card/material.no-light-in-paint.md))
+- [ ] On every big surface of one material, can you point at a broad change of colour or shine that the real thing has? (reader, [material.one-material-still-varies](../card/material.one-material-still-varies.md))
 - [ ] Can you name the cause of each visible mark, and is at least one protected area clean? (reader, [material.wear-has-a-cause](../card/material.wear-has-a-cause.md))
 - [ ] In the overlay with the last version, did only the named part move, and is the old version still kept? (reader, [process.one-change-overlay](../card/process.one-change-overlay.md))
+- [ ] Tilted under one lamp, does each label catch the light differently from what it is stuck on, with its text still readable? (reader, [material.label-has-its-own-finish](../card/material.label-has-its-own-finish.md))
 
 ## cohesion
 Beside approved work, in the real scene.
@@ -88,10 +90,13 @@ Beside approved work, in the real scene.
 | The window looks like a grey plate. The hole is painted on. | [model.real-opening](../card/model.real-opening.md) |
 | Everything looks like the same plastic. | [material.roughness-tells](../card/material.roughness-tells.md) |
 | The metal looks grey and dusty, or the paint looks like foil. | [material.roughness-tells](../card/material.roughness-tells.md) |
+| It stays flat however I change the colour. | [material.roughness-tells](../card/material.roughness-tells.md) |
 | Plain brown wood. It looks printed. | [material.grain-follows-the-cut](../card/material.grain-follows-the-cut.md) |
 | There is a shadow where there should be none. | [material.no-light-in-paint](../card/material.no-light-in-paint.md) |
+| It looks like one-colour plastic, like a toy. | [material.one-material-still-varies](../card/material.one-material-still-varies.md) |
 | It is dirty everywhere, like an old filter. | [material.wear-has-a-cause](../card/material.wear-has-a-cause.md) |
 | You fixed this but now the other thing is broken. | [process.one-change-overlay](../card/process.one-change-overlay.md) |
+| The sticker looks stamped into the object. | [material.label-has-its-own-finish](../card/material.label-has-its-own-finish.md) |
 | Well made, but it could be from any game. | [style.only-here](../card/style.only-here.md) |
 | It does not belong here. It looks bought or from another game. | [style.one-family](../card/style.one-family.md) |
 | It looks like cheap plastic toys. | [style.simple-shape-true-surface](../card/style.simple-shape-true-surface.md) |

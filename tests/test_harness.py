@@ -76,7 +76,7 @@ class Desk(unittest.TestCase):
     def yes(self, code=0):
         """Answer everything the present stop asks with yes, whatever cards the library has by now."""
         line = next(line for line in self.art("stop", "hand-lamp").splitlines() if line.startswith("NEXT: art.py answer "))
-        asked = [word.removesuffix("=yes") for word in line.split()[4:]]
+        asked = [word.split("=")[0] for word in line.split()[4:]]
         return self.art("answer", "hand-lamp", *[f'{i}=yes:"this one, 18 cm"' for i in asked], code=code)
 
     def taste(self, *args, code=0):
@@ -472,6 +472,54 @@ class Desk(unittest.TestCase):
         self.assertIn("not used until repaired", self.art("stop", "hand-lamp"))
         profile.write_text(profile.read_text("utf-8").replace("form.hand-scale.grip", "form.gone.grip"), "utf-8")
         self.assertIn("no card has this value", self.art("stop", "hand-lamp", code=1))
+
+    def settings(self, text):
+        with open(self.dir / "art-profile/profile.toml", "a", encoding="utf-8") as f:
+            f.write(text)
+
+    def test_a_projects_own_tool_stands_in_for_the_script_and_its_result_is_typed_with_a_note(self):
+        self.art("init")
+        self.art("make", "a hand lamp")
+        self.settings('[measured_by]\n"form.frozen-outline" = "tools/axis.py"\n')
+        self.yes()
+        self.method()
+        out = self.art("stop", "hand-lamp")
+        self.assertIn("Measured by this project's own tool: tools/axis.py", out)
+        self.assertNotIn("NEXT: outline.py", out)
+        self.assertIn('form.frozen-outline=yes:"<result>"', out)
+        for answer in ("yes", "no"):
+            self.assertIn("Add what it said", self.art("answer", "hand-lamp", f"form.frozen-outline={answer}", code=2))
+        self.assertIn("STOP mid", self.yes())
+        self.settings('"form.hand-scale" = "a ruler"\n')
+        self.assertIn("no script measures a card of this id", self.art("stop", "hand-lamp", code=1))
+
+    def test_taste_kept_elsewhere_closes_the_desk_and_leaves_no_ledger_line(self):
+        self.start()
+        self.taste("say", "chunky")  # asked before the project moved its taste: it must not block what cannot be answered here
+        ledger = self.dir / "art-profile/taste.jsonl"
+        ledger_before = ledger.read_bytes()
+        self.settings('[taste]\nkept_in = "the vault"\n')
+        for args in (("like", "ref.png", ""), ("refuse", "ref.png", ""), ("saved", "look", "ref.png"),
+                     ("thread", "round", "--without", "flat", "--seen-in", "ref.png"), ("ask",), ("scope", "round", "here"),
+                     ("infer", "rule", "--source", "x", "--steps", "edge=1"), ("say", "heavy"), ("mean", "chunky", "thick"), ("pair",),
+                     ("choose", "1", "A"), ("amplify", "hand-lamp"), ("fit", "hand-lamp", "pack", "--reads", "edge=1"),
+                     ("version", "hand-lamp", "built", "so", "--card", "model.edge-width", "--changed", "x")):
+            self.assertIn("This project keeps taste in the vault. Nothing is asked or recorded here.", self.taste(*args, code=2), args)
+        self.assertIn("TASTE: kept in the vault", self.art("make", "a hand lamp"))
+        self.assertIn("--source adapt", self.method(source="use", code=2))
+        self.assertIn("TASTE: kept in the vault", self.art("stop", "hand-lamp"))
+        self.method(source="adapt")
+        self.art("person", "hand-lamp", "pass", "the thick grip is fine")
+        out = self.art("person", "hand-lamp", "back", "blockout", "the screws make no sense", "--card", "form.detail-has-a-job")
+        self.assertNotIn("taste.py", out.split("STOP")[0])
+        self.assertEqual(ledger.read_bytes(), ledger_before)
+        self.assertNotIn("taste_entry", (self.dir / "art-profile/craft-misses.jsonl").read_text("utf-8"))
+        job = json.loads((self.dir / "art-profile/jobs/hand-lamp/job.json").read_text("utf-8"))
+        self.assertEqual([r["person"] for r in job["rounds"] if "person" in r], ["the thick grip is fine", "the screws make no sense"])
+        self.taste("keep", "form.hand-scale", "silly big", "--class", "prop.handheld")
+        out = self.taste("show")
+        self.assertIn("silly big", out)
+        self.assertNotIn("NEXT:", out)
 
     def test_a_strange_word_stops_the_work_until_the_person_explains_it(self):
         self.start()

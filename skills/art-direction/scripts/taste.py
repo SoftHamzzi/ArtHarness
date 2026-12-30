@@ -255,6 +255,12 @@ def cmd_choose(library, args):
 def cmd_show(library, args):
     need_profile(library)
     led, tax = library.ledger, library.tax["variables"]
+    if library.kept_in:
+        print(f"TASTE: kept in {library.kept_in}")
+        for e in led.entries:
+            if e["kind"] == "keep":
+                print(f"Their choice against craft ({e['card']}, {e['class']}): \"{e['said']}\"")
+        return
     print(f"What we know about their taste ({args.cls}). Read it to them; their correction wins.\nNEXT: taste.py mean \"...\" \"...\" --steps ...\n")
     known, open_ = led.known(tax, args.cls), []
     for v, p in known.items():
@@ -439,7 +445,10 @@ def main():
     s.add_argument("--changed", required=True)
     add("keep", cmd_keep, "they keep their way against a card", "card", "said")
     args = p.parse_args()
-    args.func(lib.Library(profile=args.profile), args)
+    library = lib.Library(profile=args.profile)
+    if library.kept_in and args.func not in (cmd_keep, cmd_show):
+        die(f"This project keeps taste in {library.kept_in}. Nothing is asked or recorded here.")
+    args.func(library, args)
 
 
 if __name__ == "__main__":

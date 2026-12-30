@@ -16,6 +16,7 @@ CRAFT `style.strong-outline-quiet-surface` | stop: cohesion | for: prop, charact
 
 **Clashes with** `material.roughness-tells`: Fine scratches and smudges in roughness bring back the noise this combination removes. Both wanted: Keep a different roughness per material, but only broad changes inside one; no fine wear.
 **Clashes with** `material.no-light-in-paint`: Some drawn styles paint light on purpose. Both wanted: Then paint it on every piece from the same side, and keep the scene light soft.
+**Clashes with** `material.one-material-still-varies`: That style keeps surfaces calm, and added change can turn into noise. Both wanted: Keep one broad change per material and no fine grain.
 
 **Evidence**
 1. B (first-hand): Valve on Team Fortress 2: leave out fine detail where possible, keep repetition and visual noise low, make outlines distinct. Painted textures also held up better close by than photo ones. One game, its makers' view. https://cdn.cloudflare.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf

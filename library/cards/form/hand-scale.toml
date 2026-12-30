@@ -16,7 +16,7 @@ keep = "Exaggerate everything the hand does not touch, and keep the grip at the 
 [check]
 ask = "Is the part the hand closes around inside the grip values, after the project's own hand size is applied?"
 by = "reader"
-view = "the width per band in cm printed by outline.py, at the height of the grip"
+view = "the measured width per band in cm, at the height of the grip"
 
 [[faults]]
 looks = "It looks like a toy, or too big for the hand."

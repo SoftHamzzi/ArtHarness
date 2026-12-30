@@ -320,6 +320,8 @@ class Library:
         self.cards, self.own = {**self.cards, **own}, set(own)
         names = {f"{c['id']}.{v['name']}" for c in self.cards.values() for v in c.get("values", [])}
         errors = [f"profile.toml [values] {k}: no card has this value" for k in self.profile.get("values", {}) if k not in names]
+        errors += [f"profile.toml [measured_by] {k}: no script measures a card of this id" for k in self.profile.get("measured_by", {})
+                   if self.cards.get(k, {}).get("check", {}).get("by") != "script"]
         if errors:
             sys.exit("The profile needs repair:\n" + "\n".join(errors))
         for miss in load_jsonl(inside(self.root, "craft-misses.jsonl")):
@@ -329,9 +331,24 @@ class Library:
         """A card id as it may stand in a NEXT line: the id of a project's own card is a word from the project."""
         return "<id>" if cid in self.own else cid
 
+    @property
+    def kept_in(self):
+        """Where the project keeps their taste when that is not the ledger here, or None."""
+        return self.profile.get("taste", {}).get("kept_in") or None
+
+    def measured_by(self, cid):
+        """The project's own tool that stands in for the script of this card, or None."""
+        return self.profile.get("measured_by", {}).get(cid) or None
+
     def taste(self, cls="any"):
-        """{variable: where they want it}, only what is known."""
+        """{variable: where they want it}, only what is known. Nothing when their taste is kept elsewhere."""
+        if self.kept_in:
+            return {}
         return {v: p["at"] for v, p in self.ledger.known(self.tax["variables"], cls).items()}
+
+    def open_words(self):
+        """Words nobody has asked them about yet. None when their taste is kept elsewhere: it could not be asked here."""
+        return [] if self.kept_in else self.ledger.open_words()
 
     def against(self, card, cls):
         """The variables on which this rule pushes against their known taste."""

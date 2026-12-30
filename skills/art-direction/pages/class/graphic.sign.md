@@ -38,6 +38,7 @@ Surfaces and textures on, seen as the player sees it.
 - [ ] With both pictures side by side from the same angle, is every listed feature present in the work? (reader, [process.compare-feature-list](../card/process.compare-feature-list.md))
 - [ ] Do text and icons reach the contrast below on the lightest, darkest and busiest frame? (person, [ui.contrast-on-worst-background](../card/ui.contrast-on-worst-background.md))
 - [ ] In the overlay with the last version, did only the named part move, and is the old version still kept? (reader, [process.one-change-overlay](../card/process.one-change-overlay.md))
+- [ ] Tilted under one lamp, does each label catch the light differently from what it is stuck on, with its text still readable? (reader, [material.label-has-its-own-finish](../card/material.label-has-its-own-finish.md))
 
 ## cohesion
 Beside approved work, in the real scene.
@@ -72,6 +73,7 @@ Beside approved work, in the real scene.
 | It floats. It does not sit in the room. | [space.visible-support](../card/space.visible-support.md) |
 | You fixed this but now the other thing is broken. | [process.one-change-overlay](../card/process.one-change-overlay.md) |
 | The letters vanish on a bright wall. | [ui.contrast-on-worst-background](../card/ui.contrast-on-worst-background.md) |
+| The sticker looks stamped into the object. | [material.label-has-its-own-finish](../card/material.label-has-its-own-finish.md) |
 | Well made, but it could be from any game. | [style.only-here](../card/style.only-here.md) |
 | It does not belong here. It looks bought or from another game. | [style.one-family](../card/style.one-family.md) |
 | Simple shapes with photo textures: it looks unsure of its style. | [style.strong-outline-quiet-surface](../card/style.strong-outline-quiet-surface.md) |

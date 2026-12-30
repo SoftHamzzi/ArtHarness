@@ -15,7 +15,7 @@
 An AI has little sense of design and no idea what you like. Left alone it makes the average. This package gives your agent two things and keeps them apart:
 
 - **Your taste**, collected from your own words, pictures and choices. Only you fill it.
-- **Craft**, as 97 small cards: a rule, the reason, the evidence, one yes/no question, the wrong method and the one that replaces it.
+- **Craft**, as 100 small cards: a rule, the reason, the evidence, one yes/no question, the wrong method and the one that replaces it.
 
 The agent uses craft to make *your* taste come out stronger. It stops before making when something is undecided, has to change the method when the same check fails twice under it at one stop after the brief, asks you when two methods have failed, and is told never to call something beautiful.
 
@@ -53,6 +53,19 @@ Then say: **"Set up art direction for this project with me."** That takes about 
 - **Before you publish your project:** `art-profile/` holds your words and the pictures you collected, often made by other people. Leave it out of a public repository.
 - **To update,** replace the folder with the new one; `VERSION` in it says which one you have. **To remove it,** delete the folder, and `art-profile/` too if you want your answers gone.
 
+If your project already has its own taste record or its own measuring tool, say so in `art-profile/profile.toml`. Both entries are optional:
+
+```toml
+[taste]
+kept_in = "docs/taste.md"
+
+[measured_by]
+"form.frozen-outline" = "python tools/axis_compare.py"
+```
+
+- **`[taste] kept_in`:** their taste is collected there, not here. `taste.py` then only records `keep` and answers `show`; every other command refuses. `art.py person` keeps their words in the record of that piece of work only. A ready thing cannot be recorded as `use`, because that needs `taste.py fit`: record it as `adapt`.
+- **`[measured_by]`:** for a card that a script checks, your tool does the measuring in place of the built-in one. Run it yourself and type the result: `art.py answer <work> <card id>=yes:"<result>"` or `=no:"<result>"`. The result text is required both ways. The tools never run your tool.
+
 ## What it can do today
 
 | Works | Not there yet |
@@ -83,8 +96,8 @@ The evidence line on a card says only what its source says; the rule drawn from 
 Release only from the git tree. A zip of your working folder can carry `private/`, `__pycache__/` or your own `art-profile/`.
 
 ```sh
-git ls-tree -r --name-only v0.1.0                                      # read the list first
-git archive --format=zip --prefix=ArtHarness/ -o ArtHarness-0.1.0.zip v0.1.0
+git ls-tree -r --name-only v0.1.1                                      # read the list first
+git archive --format=zip --prefix=ArtHarness/ -o ArtHarness-0.1.1.zip v0.1.1
 ```
 
 ## Licence and sources

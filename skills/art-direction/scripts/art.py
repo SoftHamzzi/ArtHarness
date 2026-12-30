@@ -106,6 +106,8 @@ def open_lines(library, cls, purpose=None):
 
 def taste_lines(library, cls, limit=4):
     """Their known taste for this class. Fixed: craft may strengthen it, not move it."""
+    if library.kept_in:
+        return f"TASTE: kept in {library.kept_in}"
     known = list(library.ledger.known(library.tax["variables"], cls).items())[:limit]
     if not known:
         return "TASTE (theirs): nothing known yet for this. Show them pairs first: taste.py pair"
@@ -117,7 +119,7 @@ def taste_lines(library, cls, limit=4):
 
 
 def warn_open_words(library):
-    for said in library.ledger.open_words():
+    for said in library.open_words():
         print(f"OPEN WORD \"{said}\": nobody asked them what it means. Do that first.\nNEXT: taste.py say \"<word>\"")
 
 
@@ -138,9 +140,10 @@ def show_stop(library, name, job):
     elif stage in ("brief", "method"):
         print(f"SITUATION first; the best design depends on it. What should it do for the player? {purposes(library.tax)}\n"
               f"NEXT: art.py brief {name} for=<one of these> situation=\"what happens just before and after, how often, seen from how far\"\n")
+    sources = "adapt|build" if library.kept_in else "use|adapt|build"  # "use" needs taste.py fit
     if job["state"] == "method-failed":
         print("The same method failed twice here. Do not polish it. Choose another one.\n"
-              f"NEXT: art.py method {name} <card or own words> --plan \"...\" --instead-of \"what failed\" --own \"...\" --source use|adapt|build")
+              f"NEXT: art.py method {name} <card or own words> --plan \"...\" --instead-of \"what failed\" --own \"...\" --source {sources}")
         return
     if job["state"] == "person":
         print("Two methods failed here. Show the person the best try, ask, and record the answer.\n"
@@ -155,14 +158,16 @@ def show_stop(library, name, job):
         lines = [c for c in open_lines(library, job["class"], job["brief"].get("for")) if c["id"] not in job["brief"]]
         fit = job.get("fit")
         print("\nIS THERE A READY THING (own library, shop, pack)? Do not assume that it fits."
-              + (f" Checked: {fit['thing']}: {fit['verdict']}." if fit else f" Compare it first.\nNEXT: taste.py fit {name} \"its name\" --reads ...")
-              + "\n  fits: use it. Does not: find out how it is made, then adapt it or build your own.")
+              + (f" Compare it with the taste kept in {library.kept_in}.\n  There is one: find out how it is made, then adapt it and say what you changed. None: build your own."
+                 if library.kept_in else
+                 (f" Checked: {fit['thing']}: {fit['verdict']}." if fit else f" Compare it first.\nNEXT: taste.py fit {name} \"its name\" --reads ...")
+                 + "\n  fits: use it. Does not: find out how it is made, then adapt it or build your own."))
         if lines:
             print("\nLeft open, an AI fills these with the average. Write each from the picture and their taste; where neither says, show them two pictures:")
             print("\n".join(f"- {c['id']}: {c['generic']['say']}" for c in lines))
             print(f"NEXT: art.py brief {name} " + f"{library.in_next(lines[0]['id'])}=\"...\" ...")
         print(f"\nThen choose and record, before making anything.\nNEXT: art.py method {name} <card id or own words> --plan \"parts and order of work\""
-              " --instead-of \"the other way, and why not\" --own \"what in it nobody else would have chosen\" --source use|adapt|build")
+              f" --instead-of \"the other way, and why not\" --own \"what in it nobody else would have chosen\" --source {sources}")
         return
     if not hits:
         print(f"No card asks anything here yet. Ask the person.\nNEXT: art.py person {name} pass \"their words\"")
@@ -174,14 +179,17 @@ def show_stop(library, name, job):
             print(f"  You wrote: {job['brief'][card['id']]}")
         for v in library.against(card, job["class"]):
             print(f"  Against their taste ({v}: {place(v, library.taste(job['class'])[v], library.tax)}). Do not decide it.\nNEXT: taste.py amplify {name}")
-        if check["by"] == "script":
+        if library.measured_by(card["id"]):
+            print(f"  Measured by this project's own tool: {library.measured_by(card['id'])}")
+        elif check["by"] == "script":
             if not job["frozen"]:
                 print(f"  First lock the chosen picture.\nNEXT: {check['tool']}.py freeze {name} --view front --ref <picture> --height <cm>")
             print(f"NEXT: {check['tool']}.py measure {name} --view front=<picture of the model>:<its real height in cm>")
         elif card.get("values"):
             print("  Values: " + "; ".join(f"{v['name']} {lib.amount(library.value(card['id'], v['name']))}" for v in card["values"]))
-    typed = [library.in_next(c["id"]) for c in hits if c["check"]["by"] != "script"]
-    print(f"NEXT: art.py answer {name} " + " ".join(f"{i}=yes" for i in typed) + "\n  (a no needs the place: id=no:\"left handle, lower end\"; "
+    typed = [library.in_next(c["id"]) + ("=yes:\"<result>\"" if library.measured_by(c["id"]) else "=yes")
+             for c in hits if c["check"]["by"] != "script" or library.measured_by(c["id"])]
+    print(f"NEXT: art.py answer {name} " + " ".join(typed) + "\n  (a no needs the place: id=no:\"left handle, lower end\"; "
           "a person's answer needs their words: id=yes:\"...\")")
 
 
@@ -251,7 +259,8 @@ def cmd_fix(library, args):
     meant = next((e for e in library.words if asked & set(e["words"])), None)
     if meant:
         word = next(w for w in meant["words"] if w in asked)
-        print(f"If these are their words: \"{word}\" can mean different things. Ask them.\nNEXT: taste.py say \"<word>\"")
+        print(f"If these are their words: \"{word}\" can mean different things. Ask them."
+              + ("" if library.kept_in else "\nNEXT: taste.py say \"<word>\""))
     if not found:
         print(f"No card knows these words. Go from big to small instead ({cls}):")
         for stage in stages[2:]:
@@ -315,13 +324,15 @@ def cmd_method(library, args):
         die("The brief stop is still open: agree on the picture and the size first.")
     if job["stage"] == "done" or job["state"] == "person":
         die("This is the person's decision now.\nNEXT: art.py person ...")
-    if library.ledger.open_words():
+    if library.open_words():
         warn_open_words(library)
         sys.exit(2)
     needed = ["for", "situation"] + [c["id"] for c in open_lines(library, job["class"], job["brief"].get("for"))]
     missing = [i for i in needed if i not in job["brief"]]
     if missing:
         die(f"Still open, and an AI would fill them with the average: {', '.join(missing)}\nNEXT: art.py brief {args.name} {library.in_next(missing[0])}=\"...\"")
+    if args.source == "use" and library.kept_in:
+        die(f"--source use needs taste.py fit, and their taste is kept in {library.kept_in}. Record it with --source adapt and say what you changed.")
     if args.source == "use" and job.get("fit", {}).get("verdict") != "fits":
         die(f"A ready thing is used only after it was compared with their taste.\nNEXT: taste.py fit {args.name} \"its name\" --reads ...")
     job["methods"].append({"method": args.method, "source": args.source, "plan": args.plan, "instead_of": args.instead_of, "own": args.own, "from": job["stage"]})
@@ -349,16 +360,18 @@ def cmd_answer(library, args):
         cid, answer, note = m[1], m[2], (m[3] or "").strip()
         if cid not in asked:
             die(f"{cid} is not asked at this stop ({', '.join(asked)})")
-        by = asked[cid]["check"]["by"]
-        if by == "script":
+        by, tool = asked[cid]["check"]["by"], library.measured_by(cid)
+        if by == "script" and not tool:
             die(f"{cid} is measured, not answered. Run {asked[cid]['check']['tool']}.py")
+        if tool and not note:
+            die(f"{cid} is the result of this project's own tool. Add what it said: {cid}={answer}:\"...\"")
         if by == "person" and not note:
             die(f"{cid} is the person's answer. Add their words: {cid}={answer}:\"...\"")
         if answer == "no" and not note:
             die(f"A no needs the place in the picture: {cid}=no:\"...\"")
         given[cid] = {"ok": answer == "yes", "note": note}
     for cid, card in asked.items():
-        if card["check"]["by"] == "script" and cid in job["measured"]:
+        if card["check"]["by"] == "script" and cid in job["measured"] and not library.measured_by(cid):
             given[cid] = job["measured"][cid]
     missing = [c for c in asked if c not in given]
     if missing:
@@ -395,7 +408,8 @@ def cmd_person(library, args):
     if args.verdict == "pass":
         if job["stage"] in ("method", "done"):
             die("Nothing to pass here.")
-        library.ledger.add("verdict", work=args.name, stage=job["stage"], verdict="pass", said=args.said, **{"class": job["class"]})
+        if not library.kept_in:
+            library.ledger.add("verdict", work=args.name, stage=job["stage"], verdict="pass", said=args.said, **{"class": job["class"]})
         job["rounds"].append({"stage": job["stage"], "method": len(job["methods"]), "person": args.said})
         job.update(state="open", measured={})
         next_stage(library, job)
@@ -408,10 +422,13 @@ def cmd_person(library, args):
         die(f"back needs a stop already reached: {', '.join(stages[:done + 1])}")
     if args.card and args.card not in library.cards:
         die(f"No card {args.card!r}")
-    entry = library.ledger.add("verdict", work=args.name, stage=job["stage"], verdict="back", said=args.said, **{"class": job["class"]})
+    entry = None if library.kept_in else library.ledger.add(
+        "verdict", work=args.name, stage=job["stage"], verdict="back", said=args.said, **{"class": job["class"]})
     if args.card:
         miss = {"card": args.card, "work": args.name, "class": job["class"], "stage": job["stage"],
-                "method": job["methods"][-1]["method"] if job["methods"] else None, "taste_entry": entry["n"]}
+                "method": job["methods"][-1]["method"] if job["methods"] else None}
+        if entry:
+            miss["taste_entry"] = entry["n"]
         with open(destination(library.root, "craft-misses.jsonl"), "a", encoding="utf-8", newline="\n") as f:
             f.write(json.dumps(miss, ensure_ascii=False) + "\n")
     job["rounds"].append({"stage": job["stage"], "method": len(job["methods"]), "person": args.said, "back_to": args.to})
@@ -419,12 +436,12 @@ def cmd_person(library, args):
     if args.to in ("brief", "method"):
         job["methods"] = []
     save_job(library, args.name, job)
-    print(f"Their words are in the taste ledger (entry {entry['n']}); back to {args.to}.")
+    print((f"Their words are in the taste ledger (entry {entry['n']})" if entry else "Their words are in this job's record") + f"; back to {args.to}.")
     if args.card:
         print(f"Craft miss: {args.card} is asked earlier in this project from now on.")
     else:
-        print("Do not turn their words into a rule yet. Ask what they mean. Then art.py fix; no card for it: art.py new <area>.<short-name>\n"
-              "NEXT: taste.py say \"<word>\"")
+        print("Do not turn their words into a rule yet. Ask what they mean. Then art.py fix; no card for it: art.py new <area>.<short-name>"
+              + ("" if library.kept_in else "\nNEXT: taste.py say \"<word>\""))
     show_stop(library, args.name, job)
 
 

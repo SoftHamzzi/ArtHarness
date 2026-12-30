@@ -13,6 +13,8 @@ CRAFT `material.foil-follows-the-picture` | stop: method, finish | for: graphic.
   - Wrong method: Painting the reflection into the picture.
   - Instead: Calculate it from the angle between view, card and light, and test it in the hand under a moving lamp.
 
+**Fits with** `material.name-where-the-rainbow-lives`: That card masks where colour moves; this one says first what kind of colour it is.
+
 **Evidence**
 1. B (first-hand): The artist of a digital card game's golden cards first cuts the picture into masks, then uses them to say where each effect shows. https://playhearthstone.com/en-us/blog/18053404/
 2. C (taught): A shader tutorial: the foil takes its colour from a repeating rainbow picture looked up by view direction, and is masked or weakened in parts so that the card stays readable. https://www.cyanilux.com/tutorials/holofoil-card-shader-breakdown/

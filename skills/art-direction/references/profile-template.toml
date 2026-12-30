@@ -16,3 +16,11 @@ rounds_per_method = 2     # failed rounds before the method must change
 # Own numbers in place of a card's starting value: "<card id>.<value name>" = { min = ..., max = ... }
 [values]
 # "form.hand-scale.grip-thickness" = { min = 4.0, max = 6.0 }
+
+# Only if this project records the person's taste somewhere else: taste.py then only takes `keep` and answers `show`.
+# [taste]
+# kept_in = "<where>"
+
+# Only if this project measures a script card with its own tool: "<card id>" = "<the tool>". Type its result with art.py answer.
+# [measured_by]
+# "form.frozen-outline" = "<the tool>"

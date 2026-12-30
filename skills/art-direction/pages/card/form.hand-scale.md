@@ -4,7 +4,7 @@ CRAFT `form.hand-scale` | stop: blockout | for: prop.handheld, prop.weapon
 
 **Do.** Decide which part the hand closes around and give that part the thickness and length of a real handle first. Scale the rest from it.
 **Why.** Players know hand size better than any other measure. A grip that is too thick or too thin makes the whole object read as a toy or as a giant's tool, however good the detail is.
-**Ask** (a picture-reading model answers; look at the width per band in cm printed by outline.py, at the height of the grip): Is the part the hand closes around inside the grip values, after the project's own hand size is applied?
+**Ask** (a picture-reading model answers; look at the measured width per band in cm, at the height of the grip): Is the part the hand closes around inside the grip values, after the project's own hand size is applied?
 
 - Looks like: "It looks like a toy, or too big for the hand."
   - Wrong method: Scaling the finished object by eye until its total height looks right.

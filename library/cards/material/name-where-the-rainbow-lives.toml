@@ -1,0 +1,42 @@
+id = "material.name-where-the-rainbow-lives"
+title = "Name where the rainbow lives before building it"
+applies = ["graphic.card.collectible"]
+stages = ["method"]
+weight = 3
+principle = "Say first where the colour comes from: reflected by a coating, split on its way through a clear body, or cast on something behind it. Then choose how to build or fake it."
+why = "A coating colours what is reflected, a clear body splits what passes through, and a prism throws colour onto other things. One gradient used for all three belongs to none of them."
+
+[check]
+ask = "Does the plan say whether the colour is reflected, passed through or cast on a receiver, and on which surface it is seen?"
+by = "reader"
+view = "the written plan beside a photo of the real effect"
+
+[[faults]]
+looks = "The same rainbow is on the glass, the foil and the light behind them."
+words = ["rainbow", "prism", "iridescent", "glass", "spectrum", "dispersion", "coating", "caustic"]
+wrong = "A rainbow gradient or colour fringe added before anyone said what causes it."
+right = "Coating: tint only the reflection, by view angle. Clear body: split colour only at cut edges. Cast light: put the patch on the fixed surface that receives it."
+
+[[evidence]]
+grade = "B"
+says = "Blender's manual: a thin film colours mainly the specular reflection, by view angle and thickness, and also affects transmission. Dispersion, in Cycles only, splits light into rainbow colours."
+url = "https://docs.blender.org/manual/en/5.3/render/shader_nodes/shader/principled.html"
+
+[[evidence]]
+grade = "C"
+says = "A Blender tutorial: dispersion comes from each colour bending by a different amount as light enters glass, seen at a cut stone's edges and inside it."
+url = "https://blog.tenp-kukan.com/7601/"
+
+[[evidence]]
+grade = "C"
+says = "The same maker draws the light pattern under a gem in the shader, on shadow rays, with red, green and blue shifted apart. They call it not physically correct, but light and easy to control."
+url = "https://blog.tenp-kukan.com/7684/"
+
+[[evidence]]
+grade = "B"
+says = "Unreal's manual shows refraction set by an index of refraction and describes no control for splitting colours. That a rainbow must then be painted or faked is our inference."
+url = "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-refraction-in-unreal-engine"
+
+[[fits]]
+id = "material.foil-follows-the-picture"
+why = "That card masks where colour moves; this one says first what kind of colour it is."

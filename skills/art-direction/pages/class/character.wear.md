@@ -40,6 +40,7 @@ Surfaces and textures on, seen as the player sees it.
 - [ ] With colour removed, can you still tell the materials apart by their highlights? (reader, [material.roughness-tells](../card/material.roughness-tells.md))
 - [ ] Does the model's outline match the frozen one in shape, width and real size? (script, [form.frozen-outline](../card/form.frozen-outline.md))
 - [ ] With both pictures side by side from the same angle, is every listed feature present in the work? (reader, [process.compare-feature-list](../card/process.compare-feature-list.md))
+- [ ] On every big surface of one material, can you point at a broad change of colour or shine that the real thing has? (reader, [material.one-material-still-varies](../card/material.one-material-still-varies.md))
 - [ ] Can you name the cause of each visible mark, and is at least one protected area clean? (reader, [material.wear-has-a-cause](../card/material.wear-has-a-cause.md))
 - [ ] With the lamp moved to the other side, do all shadows and highlights move with it? (reader, [material.no-light-in-paint](../card/material.no-light-in-paint.md))
 - [ ] In the overlay with the last version, did only the named part move, and is the old version still kept? (reader, [process.one-change-overlay](../card/process.one-change-overlay.md))
@@ -83,7 +84,9 @@ Beside approved work, in the real scene.
 | The curtain looks like wood or plaster. | [model.cloth-hangs-from-points](../card/model.cloth-hangs-from-points.md) |
 | Everything looks like the same plastic. | [material.roughness-tells](../card/material.roughness-tells.md) |
 | The metal looks grey and dusty, or the paint looks like foil. | [material.roughness-tells](../card/material.roughness-tells.md) |
+| It stays flat however I change the colour. | [material.roughness-tells](../card/material.roughness-tells.md) |
 | There is a shadow where there should be none. | [material.no-light-in-paint](../card/material.no-light-in-paint.md) |
+| It looks like one-colour plastic, like a toy. | [material.one-material-still-varies](../card/material.one-material-still-varies.md) |
 | It is dirty everywhere, like an old filter. | [material.wear-has-a-cause](../card/material.wear-has-a-cause.md) |
 | You fixed this but now the other thing is broken. | [process.one-change-overlay](../card/process.one-change-overlay.md) |
 | Well made, but it could be from any game. | [style.only-here](../card/style.only-here.md) |

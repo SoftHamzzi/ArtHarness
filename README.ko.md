@@ -15,7 +15,7 @@
 AI는 디자인 감각이 약하고 내가 무엇을 좋아하는지 모릅니다. 그냥 맡기면 평범한 것을 만듭니다. ArtHarness는 에이전트에게 두 가지를 주고, 둘을 섞지 않습니다.
 
 - **내 취향**: 내가 한 말, 보여 준 그림, 고른 것을 모읍니다. 나만 채울 수 있습니다.
-- **만드는 기술**: 작은 카드 97장입니다. 카드마다 규칙 하나와 이유, 근거, 예·아니요 질문, 잘못된 방법과 바꿀 방법이 있습니다.
+- **만드는 기술**: 작은 카드 100장입니다. 카드마다 규칙 하나와 이유, 근거, 예·아니요 질문, 잘못된 방법과 바꿀 방법이 있습니다.
 
 에이전트는 기술을 써서 **내 취향**이 더 잘 드러나게 합니다. 정하지 않은 것이 있으면 만들기 전에 멈추고, 그림과 크기를 정하는 첫 단계를 지난 뒤, 한 방법으로 같은 단계의 같은 확인을 두 번 통과하지 못하면 방법을 바꾸게 하고, 방법 두 개가 실패하면 당신에게 묻게 합니다. 「예쁘다」는 판정은 하지 않도록 정해 두었습니다.
 
@@ -56,6 +56,19 @@ python skills/art-direction/scripts/art.py make "a hand lamp"
 - **새 판으로 바꾸기**: 폴더를 새것으로 바꾸면 됩니다. 지금 판은 폴더 안의 `VERSION`에 적혀 있습니다.
 - **지우기**: 폴더를 지우면 됩니다. 내가 한 답까지 없애려면 `art-profile/`도 지우세요.
 
+프로젝트에 이미 취향을 적는 곳이나 직접 만든 측정 도구가 있으면 `art-profile/profile.toml`에 적어 두세요. 두 항목 모두 선택입니다.
+
+```toml
+[taste]
+kept_in = "docs/taste.md"
+
+[measured_by]
+"form.frozen-outline" = "python tools/axis_compare.py"
+```
+
+- **`[taste] kept_in`**: 취향은 여기가 아니라 그곳에 모읍니다. 그러면 `taste.py`는 `keep` 기록과 `show`만 받고 나머지 명령은 거절합니다. `art.py person`에 적은 말은 그 작업의 기록에만 남습니다. 이미 있는 것을 `use`로 기록할 수는 없습니다. `taste.py fit`이 필요하기 때문이니 `adapt`로 기록하세요.
+- **`[measured_by]`**: 스크립트가 확인하는 카드를 기본 도구 대신 내 도구로 잽니다. 도구는 직접 돌리고 결과를 적어 넣습니다. `art.py answer <작업> <카드 id>=yes:"<결과>"` 또는 `=no:"<결과>"`이며, 두 경우 모두 결과 글이 필요합니다. 이 도구들이 내 도구를 실행하는 일은 없습니다.
+
 ## 지금 되는 것
 
 | 되는 것 | 아직 안 되는 것 |
@@ -86,8 +99,8 @@ python -m unittest discover tests
 배포는 git에 담긴 파일로만 합니다. 작업 폴더를 그대로 압축하면 `private/`, `__pycache__/`, 내 `art-profile/`이 함께 들어갈 수 있습니다.
 
 ```sh
-git ls-tree -r --name-only v0.1.0                                      # 목록을 먼저 확인
-git archive --format=zip --prefix=ArtHarness/ -o ArtHarness-0.1.0.zip v0.1.0
+git ls-tree -r --name-only v0.1.1                                      # 목록을 먼저 확인
+git archive --format=zip --prefix=ArtHarness/ -o ArtHarness-0.1.1.zip v0.1.1
 ```
 
 ## 라이선스와 출처

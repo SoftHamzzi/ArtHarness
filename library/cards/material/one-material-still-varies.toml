@@ -1,0 +1,57 @@
+id = "material.one-material-still-varies"
+title = "Let one material change across a big surface"
+applies = ["prop", "place", "character.wear", "surface"]
+stages = ["finish"]
+weight = 2
+principle = "On every big surface of one material, let colour or shine change broadly as it does on the real thing, in a texture fixed to the object."
+why = "Real things fade, ripen, show grain and get handled unevenly. A large part with exactly one colour and one shine has none of that, so it reads as moulded plastic whatever it is meant to be."
+
+[when]
+realism = [0, 2]
+
+[moves]
+realism = 1
+
+[refused]
+cost = "Flat colour stays clean and cheap, but big parts read as plastic whatever they are meant to be."
+keep = "Keep the flat colour and vary only the shine, broadly."
+
+[generic]
+missing = "What colour and shine do across each big surface"
+gives = "One flat colour and one shine per part, like untextured plastic"
+say = "For each big surface: what changes across it on the real thing, from where to where"
+
+[check]
+ask = "On every big surface of one material, can you point at a broad change of colour or shine that the real thing has?"
+by = "reader"
+view = "the finished object beside a photo of the real thing, under the game's light"
+
+[[faults]]
+looks = "It looks like one-colour plastic, like a toy."
+words = ["flat", "plastic", "toy", "plain", "single", "solid", "untextured"]
+wrong = "One colour swatch and one roughness value for a whole part."
+right = "Give the surface a weak change the material has (fading, ripening, grain, handling) in a texture fixed to the object; keep painted light out."
+
+[[evidence]]
+grade = "C"
+says = "A tool maker's palette-texturing guide: a tree trunk fades from dark roots to warm highlights by stretching its UVs across a gradient strip. There the gradient stands in for shading, which this card does not take over."
+url = "https://savedpixel.com/blog/gradient-texturing-blender-complete-guide"
+
+[[evidence]]
+grade = "C"
+says = "A miniature-food maker colours baked food with a gradient node and a colour ramp turned along one axis, after painted textures did not carry to other items. A different scale can shift the colour range."
+url = "https://note.com/aoukiwa/n/n9f9959891506"
+
+[[evidence]]
+grade = "C"
+says = "A prop artist broke up a black plastic housing with cloudy colour variation so it would not feel flat, and added smudges and fingerprints around buttons and grips. One prop, their own judgement."
+url = "https://80.lv/articles/breakdown-modeling-texturing-realistic-aiming-laser-with-substance-3d"
+
+[[fits]]
+id = "material.no-light-in-paint"
+why = "The change belongs to the material; light and shadow still come from the engine."
+
+[[clashes]]
+id = "style.strong-outline-quiet-surface"
+why = "That style keeps surfaces calm, and added change can turn into noise."
+settle = "Keep one broad change per material and no fine grain."

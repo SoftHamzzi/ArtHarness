@@ -32,6 +32,12 @@ words = ["metal", "foil", "grey", "gray", "chrome", "dull", "paint"]
 wrong = "Half-metal values, or painted metal marked as metal."
 right = "Metal is 1 where bare metal shows and 0 everywhere else, paint included. Put the variation into roughness."
 
+[[faults]]
+looks = "It stays flat however I change the colour."
+words = ["flat", "colour", "color", "repaint", "highlight", "shape", "normal", "kink", "dent", "finish"]
+wrong = "Repainting before knowing whether shape or finish is at fault."
+right = "Sweep one long light across neighbouring faces: a kink on a broad face is a normal fault, the same highlight on two materials is a finish fault."
+
 [[evidence]]
 grade = "B"
 says = "Unreal documentation: roughness maps carry the physical variation of a surface; metallic is 0 or 1 for pure surfaces, and in between only for mixed ones such as corroded or dusty metal."
@@ -41,6 +47,11 @@ url = "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-ba
 grade = "B"
 says = "Marmoset's guide: reflectivity hardly changes within a material, so surface variation should generally go in the roughness or gloss map. Accurate materials also matter in stylized work."
 url = "https://marmoset.co/posts/physically-based-rendering-and-you-can-too/"
+
+[[evidence]]
+grade = "C"
+says = "A prop artist lit a finished machine with rect lights among others to bring out its specular detail. Reading faults so is our inference."
+url = "https://80.lv/articles/creating-a-rotor-machine-in-blender-substance-3d-painter-unreal-engine-5"
 
 [when]
 realism = [-1, 2]

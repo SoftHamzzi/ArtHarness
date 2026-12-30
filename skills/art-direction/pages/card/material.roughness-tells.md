@@ -13,6 +13,9 @@ CRAFT `material.roughness-tells` | stop: finish | for: prop, place, character.we
 - Looks like: "The metal looks grey and dusty, or the paint looks like foil."
   - Wrong method: Half-metal values, or painted metal marked as metal.
   - Instead: Metal is 1 where bare metal shows and 0 everywhere else, paint included. Put the variation into roughness.
+- Looks like: "It stays flat however I change the colour."
+  - Wrong method: Repainting before knowing whether shape or finish is at fault.
+  - Instead: Sweep one long light across neighbouring faces: a kink on a broad face is a normal fault, the same highlight on two materials is a finish fault.
 
 **Fits with** `model.edge-width`: The edge highlight is where a difference in roughness is seen first.
 **Clashes with** `style.strong-outline-quiet-surface`: Fine scratches and smudges in roughness bring back the noise this combination removes. Both wanted: Keep a different roughness per material, but only broad changes inside one; no fine wear.
@@ -20,3 +23,4 @@ CRAFT `material.roughness-tells` | stop: finish | for: prop, place, character.we
 **Evidence**
 1. B (first-hand): Unreal documentation: roughness maps carry the physical variation of a surface; metallic is 0 or 1 for pure surfaces, and in between only for mixed ones such as corroded or dusty metal. https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine
 2. B (first-hand): Marmoset's guide: reflectivity hardly changes within a material, so surface variation should generally go in the roughness or gloss map. Accurate materials also matter in stylized work. https://marmoset.co/posts/physically-based-rendering-and-you-can-too/
+3. C (taught): A prop artist lit a finished machine with rect lights among others to bring out its specular detail. Reading faults so is our inference. https://80.lv/articles/creating-a-rotor-machine-in-blender-substance-3d-painter-unreal-engine-5
