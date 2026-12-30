@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/icon.png" width="140" alt="ArtHarness icon: a paintbrush inside crop corners, on pink">
+
 # ArtHarness
 
 **Art direction for people who make game art with an AI agent and are not trained designers.**

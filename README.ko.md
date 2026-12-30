@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/icon.png" width="140" alt="ArtHarness 아이콘: 자르기 표시 안의 붓, 분홍 바탕">
+
 # ArtHarness
 
 **AI 에이전트와 게임 아트를 만드는, 디자인을 따로 배우지 않은 사람을 위한 아트 디렉션 도구입니다.**
