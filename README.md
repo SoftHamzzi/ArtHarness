@@ -10,6 +10,10 @@
 
 </div>
 
+![A nacre jewel box, a jewelled egg, a turntable, a tiara and a marble bust](docs/props.jpg)
+
+*Props from the game ArtHarness was built beside. They were finished before that game started using this version, so they show the level to aim for, not proof that it helps.*
+
 > **Experimental, version 0.1. Whether it helps has not been measured yet.** The tools run and are tested, and every card names its source. That it leads to better game art is still a hope, not a result. The planned test is in [DESIGN.md](DESIGN.md#9-proof-that-it-helps).
 
 An AI has little sense of design and no idea what you like. Left alone it makes the average. This package gives your agent two things and keeps them apart:
@@ -19,9 +23,9 @@ An AI has little sense of design and no idea what you like. Left alone it makes 
 
 The agent uses craft to make *your* taste come out stronger. It stops before making when something is undecided, has to change the method when the same check fails twice under it at one stop after the brief, asks you when two methods have failed, and is told never to call something beautiful.
 
-![Two lamps that differ only in the width of their edges](docs/pair-edge.png)
+![The same marble bust, whole and broken](docs/pair-broken.jpg)
 
-*A question it may ask you: "Which one would you rather hold?" The two differ in one thing only.*
+*A question it may ask you: "Which one would you rather find on a shelf?" The two differ in one thing only.*
 
 ## Try it in two minutes, without an agent
 
